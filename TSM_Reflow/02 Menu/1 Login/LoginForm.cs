@@ -27,7 +27,7 @@ namespace TSM_Reflow.Login
         private Dictionary<string, string> _operators;
         private Dictionary<string, string> _OperatorsEx;
         private Main _main;
-        private PREF _properties;
+        private PREF _properties; // private static string _filepath = "Settings\\Reflow.dat";
         private int usertype = 0;
 
         private IRF _iRf;
@@ -186,7 +186,7 @@ namespace TSM_Reflow.Login
 
             if (inputId != null && inputId.Length > 0)
             {
-                if (inputId.ToUpper().Equals(_properties.AdminID.ToUpper()) && inputPw.Equals(_properties.AdminPW))
+                if (inputId.ToUpper().Equals(_properties.AdminID.ToUpper()) && inputPw.Equals(_properties.AdminPW)) // 프로퍼티로 읽은 계정과 일치하면 loginPass 값을 true로 설정 이걸 향후 Login 변수값에 대입
                 {
                     usertype = USERTYPE_MANAGER;
                     loginPass = true;
@@ -201,7 +201,7 @@ namespace TSM_Reflow.Login
                             usertype = USERTYPE_MANAGER;
                             loginPass = true;
                         }
-                        else if (!useDeokilMesLogin)
+                        else if (!useDeokilMesLogin)  // TSM 과 덕일 계정이 다를 수 있기 때문에 TSM 이 틀리더라도 덕일산업이 로그인 되어있으면 진입 안하기 위함
                         {
                             MessageBox.Show(Langs.MESSAGE_USERNAME_OR_PASSWORD_IS_NOT_CORRECT, "TSM Reflow", System.Windows.Forms.MessageBoxButtons.OK, MessageBoxIcon.Warning);
                             uiTbx_PW.Focus();

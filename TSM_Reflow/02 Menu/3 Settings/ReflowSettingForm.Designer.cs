@@ -965,10 +965,10 @@ namespace TSM_Reflow.Setup
             // TabControl_Setup_BlowerFan
             // 
             this.TabControl_Setup_BlowerFan.Controls.Add(this.customPanel12);
-            this.TabControl_Setup_BlowerFan.Location = new System.Drawing.Point(4, 27);
+            this.TabControl_Setup_BlowerFan.Location = new System.Drawing.Point(4, 26);
             this.TabControl_Setup_BlowerFan.Name = "TabControl_Setup_BlowerFan";
             this.TabControl_Setup_BlowerFan.Padding = new System.Windows.Forms.Padding(3);
-            this.TabControl_Setup_BlowerFan.Size = new System.Drawing.Size(192, 69);
+            this.TabControl_Setup_BlowerFan.Size = new System.Drawing.Size(894, 559);
             this.TabControl_Setup_BlowerFan.TabIndex = 1;
             this.TabControl_Setup_BlowerFan.Text = "블로워 팬";
             this.TabControl_Setup_BlowerFan.UseVisualStyleBackColor = true;
@@ -1614,10 +1614,10 @@ namespace TSM_Reflow.Setup
             // TabControl_Setup_N2Air
             // 
             this.TabControl_Setup_N2Air.Controls.Add(this.customPanel25);
-            this.TabControl_Setup_N2Air.Location = new System.Drawing.Point(4, 27);
+            this.TabControl_Setup_N2Air.Location = new System.Drawing.Point(4, 26);
             this.TabControl_Setup_N2Air.Name = "TabControl_Setup_N2Air";
             this.TabControl_Setup_N2Air.Padding = new System.Windows.Forms.Padding(3);
-            this.TabControl_Setup_N2Air.Size = new System.Drawing.Size(192, 69);
+            this.TabControl_Setup_N2Air.Size = new System.Drawing.Size(894, 559);
             this.TabControl_Setup_N2Air.TabIndex = 3;
             this.TabControl_Setup_N2Air.Text = "질소/에어 모드";
             this.TabControl_Setup_N2Air.UseVisualStyleBackColor = true;
@@ -2246,10 +2246,10 @@ namespace TSM_Reflow.Setup
             // TabBuiltInPSA
             // 
             this.TabBuiltInPSA.Controls.Add(this.psaPanel1);
-            this.TabBuiltInPSA.Location = new System.Drawing.Point(4, 27);
+            this.TabBuiltInPSA.Location = new System.Drawing.Point(4, 26);
             this.TabBuiltInPSA.Name = "TabBuiltInPSA";
             this.TabBuiltInPSA.Padding = new System.Windows.Forms.Padding(3);
-            this.TabBuiltInPSA.Size = new System.Drawing.Size(192, 69);
+            this.TabBuiltInPSA.Size = new System.Drawing.Size(894, 559);
             this.TabBuiltInPSA.TabIndex = 5;
             this.TabBuiltInPSA.Text = "PSA";
             this.TabBuiltInPSA.UseVisualStyleBackColor = true;
@@ -2609,10 +2609,10 @@ namespace TSM_Reflow.Setup
             // tabPage1
             // 
             this.tabPage1.Controls.Add(this.customPanel15);
-            this.tabPage1.Location = new System.Drawing.Point(4, 27);
+            this.tabPage1.Location = new System.Drawing.Point(4, 26);
             this.tabPage1.Name = "tabPage1";
             this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage1.Size = new System.Drawing.Size(192, 69);
+            this.tabPage1.Size = new System.Drawing.Size(894, 559);
             this.tabPage1.TabIndex = 6;
             this.tabPage1.Text = "이름설정";
             this.tabPage1.UseVisualStyleBackColor = true;

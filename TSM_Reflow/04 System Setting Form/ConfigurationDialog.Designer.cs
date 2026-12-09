@@ -135,6 +135,7 @@ namespace TSM_Reflow
             this.uiMain_Chk_UPS = new System.Windows.Forms.CheckBox();
             this.uiMain_Lbl_LogSave = new System.Windows.Forms.Label();
             this.uiMain_Lbl_LogInterval = new System.Windows.Forms.Label();
+            this.uiMain_Thermo = new TSM_Reflow.Thermometer();
             this.uiMain_Btn_PVLog = new System.Windows.Forms.Button();
             this.uiMain_Chk_PVLog = new System.Windows.Forms.CheckBox();
             this.uiMain_Tbx_PVLog = new System.Windows.Forms.TextBox();
@@ -661,6 +662,16 @@ namespace TSM_Reflow
             this.label90 = new System.Windows.Forms.Label();
             this.label91 = new System.Windows.Forms.Label();
             this.label93 = new System.Windows.Forms.Label();
+            this.nFluxVoltageControl9 = new TSM_Reflow.NFluxVoltageControl();
+            this.nFluxVoltageControl10 = new TSM_Reflow.NFluxVoltageControl();
+            this.nFluxVoltageControl5 = new TSM_Reflow.NFluxVoltageControl();
+            this.nFluxVoltageControl6 = new TSM_Reflow.NFluxVoltageControl();
+            this.nFluxVoltageControl7 = new TSM_Reflow.NFluxVoltageControl();
+            this.nFluxVoltageControl8 = new TSM_Reflow.NFluxVoltageControl();
+            this.nFluxVoltageControl3 = new TSM_Reflow.NFluxVoltageControl();
+            this.nFluxVoltageControl4 = new TSM_Reflow.NFluxVoltageControl();
+            this.nFluxVoltageControl2 = new TSM_Reflow.NFluxVoltageControl();
+            this.nFluxVoltageControl1 = new TSM_Reflow.NFluxVoltageControl();
             this.TabSensors = new System.Windows.Forms.TabPage();
             this.uiSen_Cbx_UnitFlowrate = new System.Windows.Forms.ComboBox();
             this.uiSen_Lbl_UnitFlowrate = new System.Windows.Forms.Label();
@@ -723,10 +734,21 @@ namespace TSM_Reflow
             this.uiSSMC_Lbl_Port = new System.Windows.Forms.Label();
             this.TabOptions1 = new System.Windows.Forms.TabPage();
             this.uiOpt_Pnl = new System.Windows.Forms.TableLayoutPanel();
+            this.chkUseEcMonitorMotors = new TSM_Reflow.Controls.TCheckBox();
             this.tableLayoutPanel5 = new System.Windows.Forms.TableLayoutPanel();
             this.tableLayoutPanel6 = new System.Windows.Forms.TableLayoutPanel();
             this.label5 = new System.Windows.Forms.Label();
             this.uiOption_Txt_FdcBmsValue = new System.Windows.Forms.TextBox();
+            this.uiOpt_Chk_UseSecondLogInterval = new TSM_Reflow.Controls.TCheckBox();
+            this.uiOpt_Chk_NewHanyoungController = new TSM_Reflow.Controls.TCheckBox();
+            this.uiOpt_Cbx_EachTmpErr = new TSM_Reflow.Controls.TCheckBox();
+            this.uiOpt_Cbx_UseDigitTmp = new TSM_Reflow.Controls.TCheckBox();
+            this.uiOpt_Cbx_UseDigitBms = new TSM_Reflow.Controls.TCheckBox();
+            this.uiOpt_Cbx_UseTms = new TSM_Reflow.Controls.TCheckBox();
+            this.uiOpt_Cbx_UseRms = new TSM_Reflow.Controls.TCheckBox();
+            this.uiChkTestModeUsed = new TSM_Reflow.Controls.TCheckBox();
+            this.uiChkILNBUsed = new TSM_Reflow.Controls.TCheckBox();
+            this.uiChk_AutoAcwUsed = new TSM_Reflow.Controls.TCheckBox();
             this.tableLayoutPanel2 = new System.Windows.Forms.TableLayoutPanel();
             this.uiPnl_AutoAcwOrg = new System.Windows.Forms.TableLayoutPanel();
             this.uiLbl_AutoAcwOrg = new System.Windows.Forms.Label();
@@ -735,20 +757,60 @@ namespace TSM_Reflow
             this.uiPnl_AutoAcwName = new System.Windows.Forms.TableLayoutPanel();
             this.uiLbl_AutoAcvwName = new System.Windows.Forms.Label();
             this.uiTxt_AutoAcwName = new System.Windows.Forms.TextBox();
+            this.uiChk_EnableRSMS = new TSM_Reflow.Controls.TCheckBox();
+            this.uiChk_Options_OnlyUse1stCoolZone = new TSM_Reflow.Controls.TCheckBox();
+            this.uiChk_Options_HideEntranceZone = new TSM_Reflow.Controls.TCheckBox();
+            this.uiChk_Options_HideCoolZone = new TSM_Reflow.Controls.TCheckBox();
+            this.uiChk_Options_UseSuction = new TSM_Reflow.Controls.TCheckBox();
+            this.uiChk_Options_UseAutoRemovePcbIcon = new TSM_Reflow.Controls.TCheckBox();
             this.tableLayoutPanel3 = new System.Windows.Forms.TableLayoutPanel();
             this.tableLayoutPanel4 = new System.Windows.Forms.TableLayoutPanel();
             this.label4 = new System.Windows.Forms.Label();
             this.uiOption_Txt_FdcBmsName = new System.Windows.Forms.TextBox();
+            this.uiChk_Options_UseBarcodeSystem = new TSM_Reflow.Controls.TCheckBox();
+            this.uiChk_Options_UseFloatPointForN2 = new TSM_Reflow.Controls.TCheckBox();
+            this.uiChk_Options_UseHandScannerSystem = new TSM_Reflow.Controls.TCheckBox();
+            this.opt_chkDisableAutoStopWhenPcbExists = new TSM_Reflow.Controls.TCheckBox();
+            this.chkSleepModeEnabled = new TSM_Reflow.Controls.TCheckBox();
+            this.chkEnabledFlashingUI = new TSM_Reflow.Controls.TCheckBox();
+            this.chkEnabledDiaplayOutOfRange = new TSM_Reflow.Controls.TCheckBox();
+            this.chkEnableDisplay_SMEMA = new TSM_Reflow.Controls.TCheckBox();
+            this.chkEnableDisplay_TC = new TSM_Reflow.Controls.TCheckBox();
+            this.chkEnableDisplay_N2 = new TSM_Reflow.Controls.TCheckBox();
+            this.chkUseRPMS = new TSM_Reflow.Controls.TCheckBox();
+            this.chkHoMonitor = new TSM_Reflow.Controls.TCheckBox();
+            this.chkNoneBlinkMode = new TSM_Reflow.Controls.TCheckBox();
             this.tableLayoutPanel7 = new System.Windows.Forms.TableLayoutPanel();
             this.LblCvsTolerancePercent = new System.Windows.Forms.Label();
             this.NumCvsTolerancePercent = new System.Windows.Forms.NumericUpDown();
+            this.ChkUseMonitoringOfFmsCirculationTemperature = new TSM_Reflow.Controls.TCheckBox();
+            this.ChkNewPcbDropSettingsUsed = new TSM_Reflow.Controls.TCheckBox();
+            this.chkUseTurningOffTowerLampInManualMode = new TSM_Reflow.Controls.TCheckBox();
+            this.chkShowBigPcbIcon = new TSM_Reflow.Controls.TCheckBox();
+            this.chkUseAlarmLevels2 = new TSM_Reflow.Controls.TCheckBox();
             this.tableLayoutPanel8 = new System.Windows.Forms.TableLayoutPanel();
             this.label11 = new System.Windows.Forms.Label();
             this.numLogRetentionDays = new System.Windows.Forms.NumericUpDown();
+            this.chkUseDebugLog = new TSM_Reflow.Controls.TCheckBox();
+            this.chkUseFamecsAutoCvwChange = new TSM_Reflow.Controls.TCheckBox();
+            this.chkUseVerifyCvs = new TSM_Reflow.Controls.TCheckBox();
+            this.chkUseEcMonitorHeaters = new TSM_Reflow.Controls.TCheckBox();
+            this.uiChkOpt_UseYokokwaN2Ctrl = new TSM_Reflow.Controls.TCheckBox();
             this.TabOptions2 = new System.Windows.Forms.TabPage();
             this.tableLayoutPanel17 = new System.Windows.Forms.TableLayoutPanel();
+            this.ChkLockSequentialStartupSetting = new TSM_Reflow.Controls.TCheckBox();
+            this.chkUseRppmConnectAlarmTimer = new TSM_Reflow.Controls.TCheckBox();
+            this.chkUseRtpmConnectAlarmTimer = new TSM_Reflow.Controls.TCheckBox();
+            this.chkAutoN2Concentration = new TSM_Reflow.Controls.TCheckBox();
+            this.chkUseEuninInterface = new TSM_Reflow.Controls.TCheckBox();
+            this.chkUseTsmStandardSecsGem = new TSM_Reflow.Controls.TCheckBox();
             this.tableLayoutPanel18 = new System.Windows.Forms.TableLayoutPanel();
+            this.chkUseNewLogRemove = new TSM_Reflow.Controls.TCheckBox();
             this.numNewLogRetentionDays = new System.Windows.Forms.NumericUpDown();
+            this.chkUseAlarmGuide = new TSM_Reflow.Controls.TCheckBox();
+            this.chkUseN2BalanceMode = new TSM_Reflow.Controls.TCheckBox();
+            this.chkUseAutoOilLubrication = new TSM_Reflow.Controls.TCheckBox();
+            this.ChkUseInterlockMessageBoxSuctionType = new TSM_Reflow.Controls.TCheckBox();
             this.TabOptions3 = new System.Windows.Forms.TabPage();
             this.tableLayoutPanel9 = new System.Windows.Forms.TableLayoutPanel();
             this.ChkEnabledPlc2 = new System.Windows.Forms.CheckBox();
@@ -851,68 +913,6 @@ namespace TSM_Reflow
             this.tLabelCheck2 = new TsmReference.UI.TLabelCheck();
             this.tLabelCheck3 = new TsmReference.UI.TLabelCheck();
             this.tLabelCheck4 = new TsmReference.UI.TLabelCheck();
-            this.uiMain_Thermo = new TSM_Reflow.Thermometer();
-            this.nFluxVoltageControl9 = new TSM_Reflow.NFluxVoltageControl();
-            this.nFluxVoltageControl10 = new TSM_Reflow.NFluxVoltageControl();
-            this.nFluxVoltageControl5 = new TSM_Reflow.NFluxVoltageControl();
-            this.nFluxVoltageControl6 = new TSM_Reflow.NFluxVoltageControl();
-            this.nFluxVoltageControl7 = new TSM_Reflow.NFluxVoltageControl();
-            this.nFluxVoltageControl8 = new TSM_Reflow.NFluxVoltageControl();
-            this.nFluxVoltageControl3 = new TSM_Reflow.NFluxVoltageControl();
-            this.nFluxVoltageControl4 = new TSM_Reflow.NFluxVoltageControl();
-            this.nFluxVoltageControl2 = new TSM_Reflow.NFluxVoltageControl();
-            this.nFluxVoltageControl1 = new TSM_Reflow.NFluxVoltageControl();
-            this.chkUseEcMonitorMotors = new TSM_Reflow.Controls.TCheckBox();
-            this.uiOpt_Chk_UseSecondLogInterval = new TSM_Reflow.Controls.TCheckBox();
-            this.uiOpt_Chk_NewHanyoungController = new TSM_Reflow.Controls.TCheckBox();
-            this.uiOpt_Cbx_EachTmpErr = new TSM_Reflow.Controls.TCheckBox();
-            this.uiOpt_Cbx_UseDigitTmp = new TSM_Reflow.Controls.TCheckBox();
-            this.uiOpt_Cbx_UseDigitBms = new TSM_Reflow.Controls.TCheckBox();
-            this.uiOpt_Cbx_UseTms = new TSM_Reflow.Controls.TCheckBox();
-            this.uiOpt_Cbx_UseRms = new TSM_Reflow.Controls.TCheckBox();
-            this.uiChkTestModeUsed = new TSM_Reflow.Controls.TCheckBox();
-            this.uiChkILNBUsed = new TSM_Reflow.Controls.TCheckBox();
-            this.uiChk_AutoAcwUsed = new TSM_Reflow.Controls.TCheckBox();
-            this.uiChk_EnableRSMS = new TSM_Reflow.Controls.TCheckBox();
-            this.uiChk_Options_OnlyUse1stCoolZone = new TSM_Reflow.Controls.TCheckBox();
-            this.uiChk_Options_HideEntranceZone = new TSM_Reflow.Controls.TCheckBox();
-            this.uiChk_Options_HideCoolZone = new TSM_Reflow.Controls.TCheckBox();
-            this.uiChk_Options_UseSuction = new TSM_Reflow.Controls.TCheckBox();
-            this.uiChk_Options_UseAutoRemovePcbIcon = new TSM_Reflow.Controls.TCheckBox();
-            this.uiChk_Options_UseBarcodeSystem = new TSM_Reflow.Controls.TCheckBox();
-            this.uiChk_Options_UseFloatPointForN2 = new TSM_Reflow.Controls.TCheckBox();
-            this.uiChk_Options_UseHandScannerSystem = new TSM_Reflow.Controls.TCheckBox();
-            this.opt_chkDisableAutoStopWhenPcbExists = new TSM_Reflow.Controls.TCheckBox();
-            this.chkSleepModeEnabled = new TSM_Reflow.Controls.TCheckBox();
-            this.chkEnabledFlashingUI = new TSM_Reflow.Controls.TCheckBox();
-            this.chkEnabledDiaplayOutOfRange = new TSM_Reflow.Controls.TCheckBox();
-            this.chkEnableDisplay_SMEMA = new TSM_Reflow.Controls.TCheckBox();
-            this.chkEnableDisplay_TC = new TSM_Reflow.Controls.TCheckBox();
-            this.chkEnableDisplay_N2 = new TSM_Reflow.Controls.TCheckBox();
-            this.chkUseRPMS = new TSM_Reflow.Controls.TCheckBox();
-            this.chkHoMonitor = new TSM_Reflow.Controls.TCheckBox();
-            this.chkNoneBlinkMode = new TSM_Reflow.Controls.TCheckBox();
-            this.ChkUseMonitoringOfFmsCirculationTemperature = new TSM_Reflow.Controls.TCheckBox();
-            this.ChkNewPcbDropSettingsUsed = new TSM_Reflow.Controls.TCheckBox();
-            this.chkUseTurningOffTowerLampInManualMode = new TSM_Reflow.Controls.TCheckBox();
-            this.chkShowBigPcbIcon = new TSM_Reflow.Controls.TCheckBox();
-            this.chkUseAlarmLevels2 = new TSM_Reflow.Controls.TCheckBox();
-            this.chkUseDebugLog = new TSM_Reflow.Controls.TCheckBox();
-            this.chkUseFamecsAutoCvwChange = new TSM_Reflow.Controls.TCheckBox();
-            this.chkUseVerifyCvs = new TSM_Reflow.Controls.TCheckBox();
-            this.chkUseEcMonitorHeaters = new TSM_Reflow.Controls.TCheckBox();
-            this.uiChkOpt_UseYokokwaN2Ctrl = new TSM_Reflow.Controls.TCheckBox();
-            this.ChkLockSequentialStartupSetting = new TSM_Reflow.Controls.TCheckBox();
-            this.chkUseRppmConnectAlarmTimer = new TSM_Reflow.Controls.TCheckBox();
-            this.chkUseRtpmConnectAlarmTimer = new TSM_Reflow.Controls.TCheckBox();
-            this.chkAutoN2Concentration = new TSM_Reflow.Controls.TCheckBox();
-            this.chkUseEuninInterface = new TSM_Reflow.Controls.TCheckBox();
-            this.chkUseTsmStandardSecsGem = new TSM_Reflow.Controls.TCheckBox();
-            this.chkUseNewLogRemove = new TSM_Reflow.Controls.TCheckBox();
-            this.chkUseAlarmGuide = new TSM_Reflow.Controls.TCheckBox();
-            this.chkUseN2BalanceMode = new TSM_Reflow.Controls.TCheckBox();
-            this.chkUseAutoOilLubrication = new TSM_Reflow.Controls.TCheckBox();
-            this.ChkUseInterlockMessageBoxSuctionType = new TSM_Reflow.Controls.TCheckBox();
             this.TabMain.SuspendLayout();
             this.TabBasicPage.SuspendLayout();
             this.uiMain_Gbx_TmpOffset.SuspendLayout();
@@ -2850,6 +2850,40 @@ namespace TSM_Reflow
             this.uiMain_Lbl_LogInterval.TabIndex = 199;
             this.uiMain_Lbl_LogInterval.Text = "저장 주기(분)";
             this.uiMain_Lbl_LogInterval.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // uiMain_Thermo
+            // 
+            this.uiMain_Thermo.BackColor = System.Drawing.Color.Transparent;
+            this.uiMain_Thermo.EndColor = System.Drawing.Color.OrangeRed;
+            this.uiMain_Thermo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
+            this.uiMain_Thermo.FrameColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(63)))), ((int)(((byte)(102)))));
+            this.uiMain_Thermo.GradientMode = System.Drawing.Drawing2D.LinearGradientMode.Horizontal;
+            this.uiMain_Thermo.HidePresentValue = false;
+            this.uiMain_Thermo.HideSettingValue = false;
+            this.uiMain_Thermo.ID = 0;
+            this.uiMain_Thermo.ImageType = TSM_Reflow.ImageType.TYPE1;
+            this.uiMain_Thermo.Location = new System.Drawing.Point(684, 467);
+            this.uiMain_Thermo.Maximum = 430;
+            this.uiMain_Thermo.Name = "uiMain_Thermo";
+            this.uiMain_Thermo.PV = 280;
+            this.uiMain_Thermo.SensorExists = true;
+            this.uiMain_Thermo.SetAlarmLowerLimit = 10;
+            this.uiMain_Thermo.SetAlarmUpperLimit = 10;
+            this.uiMain_Thermo.SetDrawImage = false;
+            this.uiMain_Thermo.SetErrorLowerLimit = 0;
+            this.uiMain_Thermo.SetErrorUpperLimit = 0;
+            this.uiMain_Thermo.SetHeating = false;
+            this.uiMain_Thermo.SetLegend = false;
+            this.uiMain_Thermo.SetRunMode = 0;
+            this.uiMain_Thermo.SetTempOK = false;
+            this.uiMain_Thermo.Size = new System.Drawing.Size(75, 190);
+            this.uiMain_Thermo.StartColor = System.Drawing.Color.LimeGreen;
+            this.uiMain_Thermo.SV = 300;
+            this.uiMain_Thermo.SvBackColor = System.Drawing.Color.Empty;
+            this.uiMain_Thermo.TabIndex = 198;
+            this.uiMain_Thermo.TabStop = false;
+            this.uiMain_Thermo.Text = "thermometer";
+            this.uiMain_Thermo.TextAlignment = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // uiMain_Btn_PVLog
             // 
@@ -11021,9 +11055,9 @@ namespace TSM_Reflow
             // 
             this.ErrorMessagePage2.BackColor = System.Drawing.SystemColors.ButtonShadow;
             this.ErrorMessagePage2.Controls.Add(this.buttonErrorMessageDefault2);
-            this.ErrorMessagePage2.Location = new System.Drawing.Point(4, 22);
+            this.ErrorMessagePage2.Location = new System.Drawing.Point(4, 24);
             this.ErrorMessagePage2.Name = "ErrorMessagePage2";
-            this.ErrorMessagePage2.Size = new System.Drawing.Size(633, 673);
+            this.ErrorMessagePage2.Size = new System.Drawing.Size(633, 671);
             this.ErrorMessagePage2.TabIndex = 11;
             this.ErrorMessagePage2.Text = "Error Message2";
             // 
@@ -11061,10 +11095,10 @@ namespace TSM_Reflow
             this.MaintenancePage.Controls.Add(this.uiTbx_MT08);
             this.MaintenancePage.Controls.Add(this.uiTbx_MT09);
             this.MaintenancePage.Controls.Add(this.uiTbx_MT10);
-            this.MaintenancePage.Location = new System.Drawing.Point(4, 22);
+            this.MaintenancePage.Location = new System.Drawing.Point(4, 24);
             this.MaintenancePage.Name = "MaintenancePage";
             this.MaintenancePage.Padding = new System.Windows.Forms.Padding(3);
-            this.MaintenancePage.Size = new System.Drawing.Size(633, 673);
+            this.MaintenancePage.Size = new System.Drawing.Size(633, 671);
             this.MaintenancePage.TabIndex = 2;
             this.MaintenancePage.Text = "Maintenance Message";
             // 
@@ -11410,6 +11444,236 @@ namespace TSM_Reflow
             this.label93.TabIndex = 15;
             this.label93.Text = "번호";
             this.label93.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // nFluxVoltageControl9
+            // 
+            this.nFluxVoltageControl9.BackColor = System.Drawing.SystemColors.ControlDark;
+            this.nFluxVoltageControl9.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.nFluxVoltageControl9.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.nFluxVoltageControl9.CycleTime = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.nFluxVoltageControl9.Flux = 0F;
+            this.nFluxVoltageControl9.Flux1 = "";
+            this.nFluxVoltageControl9.Flux2 = "";
+            this.nFluxVoltageControl9.Location = new System.Drawing.Point(43, 296);
+            this.nFluxVoltageControl9.Margin = new System.Windows.Forms.Padding(0);
+            this.nFluxVoltageControl9.Name = "nFluxVoltageControl9";
+            this.nFluxVoltageControl9.Number = "10";
+            this.nFluxVoltageControl9.O2Level = 0F;
+            this.nFluxVoltageControl9.PSASwingTime = 0;
+            this.nFluxVoltageControl9.Size = new System.Drawing.Size(687, 28);
+            this.nFluxVoltageControl9.TabIndex = 9;
+            this.nFluxVoltageControl9.Use = false;
+            // 
+            // nFluxVoltageControl10
+            // 
+            this.nFluxVoltageControl10.BackColor = System.Drawing.SystemColors.ControlDark;
+            this.nFluxVoltageControl10.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.nFluxVoltageControl10.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.nFluxVoltageControl10.CycleTime = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.nFluxVoltageControl10.Flux = 0F;
+            this.nFluxVoltageControl10.Flux1 = "";
+            this.nFluxVoltageControl10.Flux2 = "";
+            this.nFluxVoltageControl10.Location = new System.Drawing.Point(43, 325);
+            this.nFluxVoltageControl10.Margin = new System.Windows.Forms.Padding(0);
+            this.nFluxVoltageControl10.Name = "nFluxVoltageControl10";
+            this.nFluxVoltageControl10.Number = "9";
+            this.nFluxVoltageControl10.O2Level = 0F;
+            this.nFluxVoltageControl10.PSASwingTime = 0;
+            this.nFluxVoltageControl10.Size = new System.Drawing.Size(687, 28);
+            this.nFluxVoltageControl10.TabIndex = 8;
+            this.nFluxVoltageControl10.Use = false;
+            // 
+            // nFluxVoltageControl5
+            // 
+            this.nFluxVoltageControl5.BackColor = System.Drawing.SystemColors.ControlDark;
+            this.nFluxVoltageControl5.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.nFluxVoltageControl5.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.nFluxVoltageControl5.CycleTime = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.nFluxVoltageControl5.Flux = 0F;
+            this.nFluxVoltageControl5.Flux1 = "";
+            this.nFluxVoltageControl5.Flux2 = "";
+            this.nFluxVoltageControl5.Location = new System.Drawing.Point(43, 180);
+            this.nFluxVoltageControl5.Margin = new System.Windows.Forms.Padding(0);
+            this.nFluxVoltageControl5.Name = "nFluxVoltageControl5";
+            this.nFluxVoltageControl5.Number = "8";
+            this.nFluxVoltageControl5.O2Level = 0F;
+            this.nFluxVoltageControl5.PSASwingTime = 0;
+            this.nFluxVoltageControl5.Size = new System.Drawing.Size(687, 28);
+            this.nFluxVoltageControl5.TabIndex = 7;
+            this.nFluxVoltageControl5.Use = false;
+            // 
+            // nFluxVoltageControl6
+            // 
+            this.nFluxVoltageControl6.BackColor = System.Drawing.SystemColors.ControlDark;
+            this.nFluxVoltageControl6.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.nFluxVoltageControl6.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.nFluxVoltageControl6.CycleTime = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.nFluxVoltageControl6.Flux = 0F;
+            this.nFluxVoltageControl6.Flux1 = "";
+            this.nFluxVoltageControl6.Flux2 = "";
+            this.nFluxVoltageControl6.Location = new System.Drawing.Point(43, 209);
+            this.nFluxVoltageControl6.Margin = new System.Windows.Forms.Padding(0);
+            this.nFluxVoltageControl6.Name = "nFluxVoltageControl6";
+            this.nFluxVoltageControl6.Number = "7";
+            this.nFluxVoltageControl6.O2Level = 0F;
+            this.nFluxVoltageControl6.PSASwingTime = 0;
+            this.nFluxVoltageControl6.Size = new System.Drawing.Size(687, 28);
+            this.nFluxVoltageControl6.TabIndex = 6;
+            this.nFluxVoltageControl6.Use = false;
+            // 
+            // nFluxVoltageControl7
+            // 
+            this.nFluxVoltageControl7.BackColor = System.Drawing.SystemColors.ControlDark;
+            this.nFluxVoltageControl7.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.nFluxVoltageControl7.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.nFluxVoltageControl7.CycleTime = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.nFluxVoltageControl7.Flux = 0F;
+            this.nFluxVoltageControl7.Flux1 = "";
+            this.nFluxVoltageControl7.Flux2 = "";
+            this.nFluxVoltageControl7.Location = new System.Drawing.Point(43, 238);
+            this.nFluxVoltageControl7.Margin = new System.Windows.Forms.Padding(0);
+            this.nFluxVoltageControl7.Name = "nFluxVoltageControl7";
+            this.nFluxVoltageControl7.Number = "6";
+            this.nFluxVoltageControl7.O2Level = 0F;
+            this.nFluxVoltageControl7.PSASwingTime = 0;
+            this.nFluxVoltageControl7.Size = new System.Drawing.Size(687, 28);
+            this.nFluxVoltageControl7.TabIndex = 5;
+            this.nFluxVoltageControl7.Use = false;
+            // 
+            // nFluxVoltageControl8
+            // 
+            this.nFluxVoltageControl8.BackColor = System.Drawing.SystemColors.ControlDark;
+            this.nFluxVoltageControl8.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.nFluxVoltageControl8.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.nFluxVoltageControl8.CycleTime = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.nFluxVoltageControl8.Flux = 0F;
+            this.nFluxVoltageControl8.Flux1 = "";
+            this.nFluxVoltageControl8.Flux2 = "";
+            this.nFluxVoltageControl8.Location = new System.Drawing.Point(43, 267);
+            this.nFluxVoltageControl8.Margin = new System.Windows.Forms.Padding(0);
+            this.nFluxVoltageControl8.Name = "nFluxVoltageControl8";
+            this.nFluxVoltageControl8.Number = "5";
+            this.nFluxVoltageControl8.O2Level = 0F;
+            this.nFluxVoltageControl8.PSASwingTime = 0;
+            this.nFluxVoltageControl8.Size = new System.Drawing.Size(687, 28);
+            this.nFluxVoltageControl8.TabIndex = 4;
+            this.nFluxVoltageControl8.Use = false;
+            // 
+            // nFluxVoltageControl3
+            // 
+            this.nFluxVoltageControl3.BackColor = System.Drawing.SystemColors.ControlDark;
+            this.nFluxVoltageControl3.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.nFluxVoltageControl3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.nFluxVoltageControl3.CycleTime = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.nFluxVoltageControl3.Flux = 0F;
+            this.nFluxVoltageControl3.Flux1 = "";
+            this.nFluxVoltageControl3.Flux2 = "";
+            this.nFluxVoltageControl3.Location = new System.Drawing.Point(43, 122);
+            this.nFluxVoltageControl3.Margin = new System.Windows.Forms.Padding(0);
+            this.nFluxVoltageControl3.Name = "nFluxVoltageControl3";
+            this.nFluxVoltageControl3.Number = "4";
+            this.nFluxVoltageControl3.O2Level = 0F;
+            this.nFluxVoltageControl3.PSASwingTime = 0;
+            this.nFluxVoltageControl3.Size = new System.Drawing.Size(687, 28);
+            this.nFluxVoltageControl3.TabIndex = 3;
+            this.nFluxVoltageControl3.Use = false;
+            // 
+            // nFluxVoltageControl4
+            // 
+            this.nFluxVoltageControl4.BackColor = System.Drawing.SystemColors.ControlDark;
+            this.nFluxVoltageControl4.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.nFluxVoltageControl4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.nFluxVoltageControl4.CycleTime = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.nFluxVoltageControl4.Flux = 0F;
+            this.nFluxVoltageControl4.Flux1 = "";
+            this.nFluxVoltageControl4.Flux2 = "";
+            this.nFluxVoltageControl4.Location = new System.Drawing.Point(43, 151);
+            this.nFluxVoltageControl4.Margin = new System.Windows.Forms.Padding(0);
+            this.nFluxVoltageControl4.Name = "nFluxVoltageControl4";
+            this.nFluxVoltageControl4.Number = "3";
+            this.nFluxVoltageControl4.O2Level = 0F;
+            this.nFluxVoltageControl4.PSASwingTime = 0;
+            this.nFluxVoltageControl4.Size = new System.Drawing.Size(687, 28);
+            this.nFluxVoltageControl4.TabIndex = 2;
+            this.nFluxVoltageControl4.Use = false;
+            // 
+            // nFluxVoltageControl2
+            // 
+            this.nFluxVoltageControl2.BackColor = System.Drawing.SystemColors.ControlDark;
+            this.nFluxVoltageControl2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.nFluxVoltageControl2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.nFluxVoltageControl2.CycleTime = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.nFluxVoltageControl2.Flux = 0F;
+            this.nFluxVoltageControl2.Flux1 = "";
+            this.nFluxVoltageControl2.Flux2 = "";
+            this.nFluxVoltageControl2.Location = new System.Drawing.Point(43, 93);
+            this.nFluxVoltageControl2.Margin = new System.Windows.Forms.Padding(0);
+            this.nFluxVoltageControl2.Name = "nFluxVoltageControl2";
+            this.nFluxVoltageControl2.Number = "2";
+            this.nFluxVoltageControl2.O2Level = 0F;
+            this.nFluxVoltageControl2.PSASwingTime = 0;
+            this.nFluxVoltageControl2.Size = new System.Drawing.Size(687, 28);
+            this.nFluxVoltageControl2.TabIndex = 1;
+            this.nFluxVoltageControl2.Use = false;
+            // 
+            // nFluxVoltageControl1
+            // 
+            this.nFluxVoltageControl1.BackColor = System.Drawing.SystemColors.ControlDark;
+            this.nFluxVoltageControl1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.nFluxVoltageControl1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.nFluxVoltageControl1.CycleTime = new decimal(new int[] {
+            0,
+            0,
+            0,
+            0});
+            this.nFluxVoltageControl1.Flux = 0F;
+            this.nFluxVoltageControl1.Flux1 = "";
+            this.nFluxVoltageControl1.Flux2 = "";
+            this.nFluxVoltageControl1.Location = new System.Drawing.Point(43, 64);
+            this.nFluxVoltageControl1.Margin = new System.Windows.Forms.Padding(0);
+            this.nFluxVoltageControl1.Name = "nFluxVoltageControl1";
+            this.nFluxVoltageControl1.Number = "1";
+            this.nFluxVoltageControl1.O2Level = 0F;
+            this.nFluxVoltageControl1.PSASwingTime = 0;
+            this.nFluxVoltageControl1.Size = new System.Drawing.Size(687, 28);
+            this.nFluxVoltageControl1.TabIndex = 0;
+            this.nFluxVoltageControl1.Use = false;
             // 
             // TabSensors
             // 
@@ -12304,6 +12568,18 @@ namespace TSM_Reflow
             this.uiOpt_Pnl.Size = new System.Drawing.Size(743, 691);
             this.uiOpt_Pnl.TabIndex = 0;
             // 
+            // chkUseEcMonitorMotors
+            // 
+            this.chkUseEcMonitorMotors.BackColor = System.Drawing.Color.Transparent;
+            this.chkUseEcMonitorMotors.Checked = false;
+            this.chkUseEcMonitorMotors.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkUseEcMonitorMotors.Location = new System.Drawing.Point(371, 480);
+            this.chkUseEcMonitorMotors.Margin = new System.Windows.Forms.Padding(0);
+            this.chkUseEcMonitorMotors.Name = "chkUseEcMonitorMotors";
+            this.chkUseEcMonitorMotors.Size = new System.Drawing.Size(372, 30);
+            this.chkUseEcMonitorMotors.TabIndex = 32;
+            this.chkUseEcMonitorMotors.Title = "Use [EC Monitor - Motors]";
+            // 
             // tableLayoutPanel5
             // 
             this.tableLayoutPanel5.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
@@ -12358,6 +12634,126 @@ namespace TSM_Reflow
             this.uiOption_Txt_FdcBmsValue.Name = "uiOption_Txt_FdcBmsValue";
             this.uiOption_Txt_FdcBmsValue.Size = new System.Drawing.Size(231, 23);
             this.uiOption_Txt_FdcBmsValue.TabIndex = 12;
+            // 
+            // uiOpt_Chk_UseSecondLogInterval
+            // 
+            this.uiOpt_Chk_UseSecondLogInterval.BackColor = System.Drawing.Color.Transparent;
+            this.uiOpt_Chk_UseSecondLogInterval.Checked = false;
+            this.uiOpt_Chk_UseSecondLogInterval.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiOpt_Chk_UseSecondLogInterval.Location = new System.Drawing.Point(0, 180);
+            this.uiOpt_Chk_UseSecondLogInterval.Margin = new System.Windows.Forms.Padding(0);
+            this.uiOpt_Chk_UseSecondLogInterval.Name = "uiOpt_Chk_UseSecondLogInterval";
+            this.uiOpt_Chk_UseSecondLogInterval.Size = new System.Drawing.Size(371, 30);
+            this.uiOpt_Chk_UseSecondLogInterval.TabIndex = 7;
+            this.uiOpt_Chk_UseSecondLogInterval.Title = "Use Second Log Interval";
+            // 
+            // uiOpt_Chk_NewHanyoungController
+            // 
+            this.uiOpt_Chk_NewHanyoungController.BackColor = System.Drawing.Color.Transparent;
+            this.uiOpt_Chk_NewHanyoungController.Checked = false;
+            this.uiOpt_Chk_NewHanyoungController.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiOpt_Chk_NewHanyoungController.Location = new System.Drawing.Point(0, 150);
+            this.uiOpt_Chk_NewHanyoungController.Margin = new System.Windows.Forms.Padding(0);
+            this.uiOpt_Chk_NewHanyoungController.Name = "uiOpt_Chk_NewHanyoungController";
+            this.uiOpt_Chk_NewHanyoungController.Size = new System.Drawing.Size(371, 30);
+            this.uiOpt_Chk_NewHanyoungController.TabIndex = 6;
+            this.uiOpt_Chk_NewHanyoungController.Title = "Use New Hanyoung Controller";
+            // 
+            // uiOpt_Cbx_EachTmpErr
+            // 
+            this.uiOpt_Cbx_EachTmpErr.BackColor = System.Drawing.Color.Transparent;
+            this.uiOpt_Cbx_EachTmpErr.Checked = false;
+            this.uiOpt_Cbx_EachTmpErr.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiOpt_Cbx_EachTmpErr.Location = new System.Drawing.Point(0, 0);
+            this.uiOpt_Cbx_EachTmpErr.Margin = new System.Windows.Forms.Padding(0);
+            this.uiOpt_Cbx_EachTmpErr.Name = "uiOpt_Cbx_EachTmpErr";
+            this.uiOpt_Cbx_EachTmpErr.Size = new System.Drawing.Size(371, 30);
+            this.uiOpt_Cbx_EachTmpErr.TabIndex = 0;
+            this.uiOpt_Cbx_EachTmpErr.Title = "Use Each Temperature Error and Warning Setup";
+            // 
+            // uiOpt_Cbx_UseDigitTmp
+            // 
+            this.uiOpt_Cbx_UseDigitTmp.BackColor = System.Drawing.Color.Transparent;
+            this.uiOpt_Cbx_UseDigitTmp.Checked = false;
+            this.uiOpt_Cbx_UseDigitTmp.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiOpt_Cbx_UseDigitTmp.Location = new System.Drawing.Point(0, 30);
+            this.uiOpt_Cbx_UseDigitTmp.Margin = new System.Windows.Forms.Padding(0);
+            this.uiOpt_Cbx_UseDigitTmp.Name = "uiOpt_Cbx_UseDigitTmp";
+            this.uiOpt_Cbx_UseDigitTmp.Size = new System.Drawing.Size(371, 30);
+            this.uiOpt_Cbx_UseDigitTmp.TabIndex = 2;
+            this.uiOpt_Cbx_UseDigitTmp.Title = "Use Temperature with decimal point";
+            // 
+            // uiOpt_Cbx_UseDigitBms
+            // 
+            this.uiOpt_Cbx_UseDigitBms.BackColor = System.Drawing.Color.Transparent;
+            this.uiOpt_Cbx_UseDigitBms.Checked = false;
+            this.uiOpt_Cbx_UseDigitBms.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiOpt_Cbx_UseDigitBms.Location = new System.Drawing.Point(0, 60);
+            this.uiOpt_Cbx_UseDigitBms.Margin = new System.Windows.Forms.Padding(0);
+            this.uiOpt_Cbx_UseDigitBms.Name = "uiOpt_Cbx_UseDigitBms";
+            this.uiOpt_Cbx_UseDigitBms.Size = new System.Drawing.Size(371, 30);
+            this.uiOpt_Cbx_UseDigitBms.TabIndex = 3;
+            this.uiOpt_Cbx_UseDigitBms.Title = "Use Blow Motor Speed with decimal point";
+            // 
+            // uiOpt_Cbx_UseTms
+            // 
+            this.uiOpt_Cbx_UseTms.BackColor = System.Drawing.Color.Transparent;
+            this.uiOpt_Cbx_UseTms.Checked = false;
+            this.uiOpt_Cbx_UseTms.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiOpt_Cbx_UseTms.Location = new System.Drawing.Point(0, 90);
+            this.uiOpt_Cbx_UseTms.Margin = new System.Windows.Forms.Padding(0);
+            this.uiOpt_Cbx_UseTms.Name = "uiOpt_Cbx_UseTms";
+            this.uiOpt_Cbx_UseTms.Size = new System.Drawing.Size(371, 30);
+            this.uiOpt_Cbx_UseTms.TabIndex = 4;
+            this.uiOpt_Cbx_UseTms.Title = "Use TMS (TSM Mobile Survice)";
+            // 
+            // uiOpt_Cbx_UseRms
+            // 
+            this.uiOpt_Cbx_UseRms.BackColor = System.Drawing.Color.Transparent;
+            this.uiOpt_Cbx_UseRms.Checked = false;
+            this.uiOpt_Cbx_UseRms.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiOpt_Cbx_UseRms.Location = new System.Drawing.Point(0, 120);
+            this.uiOpt_Cbx_UseRms.Margin = new System.Windows.Forms.Padding(0);
+            this.uiOpt_Cbx_UseRms.Name = "uiOpt_Cbx_UseRms";
+            this.uiOpt_Cbx_UseRms.Size = new System.Drawing.Size(371, 30);
+            this.uiOpt_Cbx_UseRms.TabIndex = 5;
+            this.uiOpt_Cbx_UseRms.Title = "Use ITRMS (Reflow Monitoring Survice)";
+            // 
+            // uiChkTestModeUsed
+            // 
+            this.uiChkTestModeUsed.BackColor = System.Drawing.Color.Transparent;
+            this.uiChkTestModeUsed.Checked = false;
+            this.uiChkTestModeUsed.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiChkTestModeUsed.Location = new System.Drawing.Point(371, 0);
+            this.uiChkTestModeUsed.Margin = new System.Windows.Forms.Padding(0);
+            this.uiChkTestModeUsed.Name = "uiChkTestModeUsed";
+            this.uiChkTestModeUsed.Size = new System.Drawing.Size(372, 30);
+            this.uiChkTestModeUsed.TabIndex = 8;
+            this.uiChkTestModeUsed.Title = "Use Test Mode";
+            // 
+            // uiChkILNBUsed
+            // 
+            this.uiChkILNBUsed.BackColor = System.Drawing.Color.Transparent;
+            this.uiChkILNBUsed.Checked = false;
+            this.uiChkILNBUsed.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiChkILNBUsed.Location = new System.Drawing.Point(0, 210);
+            this.uiChkILNBUsed.Margin = new System.Windows.Forms.Padding(0);
+            this.uiChkILNBUsed.Name = "uiChkILNBUsed";
+            this.uiChkILNBUsed.Size = new System.Drawing.Size(371, 30);
+            this.uiChkILNBUsed.TabIndex = 10;
+            this.uiChkILNBUsed.Title = "Use iLNB";
+            // 
+            // uiChk_AutoAcwUsed
+            // 
+            this.uiChk_AutoAcwUsed.BackColor = System.Drawing.Color.Transparent;
+            this.uiChk_AutoAcwUsed.Checked = false;
+            this.uiChk_AutoAcwUsed.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiChk_AutoAcwUsed.Location = new System.Drawing.Point(371, 30);
+            this.uiChk_AutoAcwUsed.Margin = new System.Windows.Forms.Padding(0);
+            this.uiChk_AutoAcwUsed.Name = "uiChk_AutoAcwUsed";
+            this.uiChk_AutoAcwUsed.Size = new System.Drawing.Size(372, 30);
+            this.uiChk_AutoAcwUsed.TabIndex = 12;
+            this.uiChk_AutoAcwUsed.Title = "Use Auto Control of Anti Conveyor Width";
             // 
             // tableLayoutPanel2
             // 
@@ -12471,6 +12867,78 @@ namespace TSM_Reflow
             this.uiTxt_AutoAcwName.Size = new System.Drawing.Size(232, 23);
             this.uiTxt_AutoAcwName.TabIndex = 12;
             // 
+            // uiChk_EnableRSMS
+            // 
+            this.uiChk_EnableRSMS.BackColor = System.Drawing.Color.Transparent;
+            this.uiChk_EnableRSMS.Checked = false;
+            this.uiChk_EnableRSMS.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiChk_EnableRSMS.Location = new System.Drawing.Point(0, 240);
+            this.uiChk_EnableRSMS.Margin = new System.Windows.Forms.Padding(0);
+            this.uiChk_EnableRSMS.Name = "uiChk_EnableRSMS";
+            this.uiChk_EnableRSMS.Size = new System.Drawing.Size(371, 30);
+            this.uiChk_EnableRSMS.TabIndex = 18;
+            this.uiChk_EnableRSMS.Title = "Use TSM Suction Monitor";
+            // 
+            // uiChk_Options_OnlyUse1stCoolZone
+            // 
+            this.uiChk_Options_OnlyUse1stCoolZone.BackColor = System.Drawing.Color.Transparent;
+            this.uiChk_Options_OnlyUse1stCoolZone.Checked = false;
+            this.uiChk_Options_OnlyUse1stCoolZone.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiChk_Options_OnlyUse1stCoolZone.Location = new System.Drawing.Point(0, 270);
+            this.uiChk_Options_OnlyUse1stCoolZone.Margin = new System.Windows.Forms.Padding(0);
+            this.uiChk_Options_OnlyUse1stCoolZone.Name = "uiChk_Options_OnlyUse1stCoolZone";
+            this.uiChk_Options_OnlyUse1stCoolZone.Size = new System.Drawing.Size(371, 30);
+            this.uiChk_Options_OnlyUse1stCoolZone.TabIndex = 19;
+            this.uiChk_Options_OnlyUse1stCoolZone.Title = "Use Only 1 Cool Zone";
+            // 
+            // uiChk_Options_HideEntranceZone
+            // 
+            this.uiChk_Options_HideEntranceZone.BackColor = System.Drawing.Color.Transparent;
+            this.uiChk_Options_HideEntranceZone.Checked = false;
+            this.uiChk_Options_HideEntranceZone.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiChk_Options_HideEntranceZone.Location = new System.Drawing.Point(0, 300);
+            this.uiChk_Options_HideEntranceZone.Margin = new System.Windows.Forms.Padding(0);
+            this.uiChk_Options_HideEntranceZone.Name = "uiChk_Options_HideEntranceZone";
+            this.uiChk_Options_HideEntranceZone.Size = new System.Drawing.Size(371, 30);
+            this.uiChk_Options_HideEntranceZone.TabIndex = 20;
+            this.uiChk_Options_HideEntranceZone.Title = "Hide Entrance Zone";
+            // 
+            // uiChk_Options_HideCoolZone
+            // 
+            this.uiChk_Options_HideCoolZone.BackColor = System.Drawing.Color.Transparent;
+            this.uiChk_Options_HideCoolZone.Checked = false;
+            this.uiChk_Options_HideCoolZone.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiChk_Options_HideCoolZone.Location = new System.Drawing.Point(0, 330);
+            this.uiChk_Options_HideCoolZone.Margin = new System.Windows.Forms.Padding(0);
+            this.uiChk_Options_HideCoolZone.Name = "uiChk_Options_HideCoolZone";
+            this.uiChk_Options_HideCoolZone.Size = new System.Drawing.Size(371, 30);
+            this.uiChk_Options_HideCoolZone.TabIndex = 21;
+            this.uiChk_Options_HideCoolZone.Title = "Hide Cool Zone";
+            // 
+            // uiChk_Options_UseSuction
+            // 
+            this.uiChk_Options_UseSuction.BackColor = System.Drawing.Color.Transparent;
+            this.uiChk_Options_UseSuction.Checked = false;
+            this.uiChk_Options_UseSuction.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiChk_Options_UseSuction.Location = new System.Drawing.Point(0, 360);
+            this.uiChk_Options_UseSuction.Margin = new System.Windows.Forms.Padding(0);
+            this.uiChk_Options_UseSuction.Name = "uiChk_Options_UseSuction";
+            this.uiChk_Options_UseSuction.Size = new System.Drawing.Size(371, 30);
+            this.uiChk_Options_UseSuction.TabIndex = 22;
+            this.uiChk_Options_UseSuction.Title = "Use RTSM Link";
+            // 
+            // uiChk_Options_UseAutoRemovePcbIcon
+            // 
+            this.uiChk_Options_UseAutoRemovePcbIcon.BackColor = System.Drawing.Color.Transparent;
+            this.uiChk_Options_UseAutoRemovePcbIcon.Checked = false;
+            this.uiChk_Options_UseAutoRemovePcbIcon.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiChk_Options_UseAutoRemovePcbIcon.Location = new System.Drawing.Point(0, 390);
+            this.uiChk_Options_UseAutoRemovePcbIcon.Margin = new System.Windows.Forms.Padding(0);
+            this.uiChk_Options_UseAutoRemovePcbIcon.Name = "uiChk_Options_UseAutoRemovePcbIcon";
+            this.uiChk_Options_UseAutoRemovePcbIcon.Size = new System.Drawing.Size(371, 30);
+            this.uiChk_Options_UseAutoRemovePcbIcon.TabIndex = 23;
+            this.uiChk_Options_UseAutoRemovePcbIcon.Title = "Use Auto Remove PCB Icon";
+            // 
             // tableLayoutPanel3
             // 
             this.tableLayoutPanel3.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
@@ -12526,6 +12994,175 @@ namespace TSM_Reflow
             this.uiOption_Txt_FdcBmsName.Size = new System.Drawing.Size(231, 23);
             this.uiOption_Txt_FdcBmsName.TabIndex = 12;
             // 
+            // uiChk_Options_UseBarcodeSystem
+            // 
+            this.uiChk_Options_UseBarcodeSystem.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.uiChk_Options_UseBarcodeSystem.BackColor = System.Drawing.Color.Transparent;
+            this.uiChk_Options_UseBarcodeSystem.Checked = false;
+            this.uiChk_Options_UseBarcodeSystem.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiChk_Options_UseBarcodeSystem.Location = new System.Drawing.Point(0, 450);
+            this.uiChk_Options_UseBarcodeSystem.Margin = new System.Windows.Forms.Padding(0);
+            this.uiChk_Options_UseBarcodeSystem.Name = "uiChk_Options_UseBarcodeSystem";
+            this.uiChk_Options_UseBarcodeSystem.Size = new System.Drawing.Size(371, 30);
+            this.uiChk_Options_UseBarcodeSystem.TabIndex = 23;
+            this.uiChk_Options_UseBarcodeSystem.Title = "Use Barcode System";
+            // 
+            // uiChk_Options_UseFloatPointForN2
+            // 
+            this.uiChk_Options_UseFloatPointForN2.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.uiChk_Options_UseFloatPointForN2.BackColor = System.Drawing.Color.Transparent;
+            this.uiChk_Options_UseFloatPointForN2.Checked = false;
+            this.uiChk_Options_UseFloatPointForN2.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiChk_Options_UseFloatPointForN2.Location = new System.Drawing.Point(0, 480);
+            this.uiChk_Options_UseFloatPointForN2.Margin = new System.Windows.Forms.Padding(0);
+            this.uiChk_Options_UseFloatPointForN2.Name = "uiChk_Options_UseFloatPointForN2";
+            this.uiChk_Options_UseFloatPointForN2.Size = new System.Drawing.Size(371, 30);
+            this.uiChk_Options_UseFloatPointForN2.TabIndex = 23;
+            this.uiChk_Options_UseFloatPointForN2.Title = "Use Float Point for N2";
+            // 
+            // uiChk_Options_UseHandScannerSystem
+            // 
+            this.uiChk_Options_UseHandScannerSystem.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.uiChk_Options_UseHandScannerSystem.BackColor = System.Drawing.Color.Transparent;
+            this.uiChk_Options_UseHandScannerSystem.Checked = false;
+            this.uiChk_Options_UseHandScannerSystem.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiChk_Options_UseHandScannerSystem.Location = new System.Drawing.Point(0, 510);
+            this.uiChk_Options_UseHandScannerSystem.Margin = new System.Windows.Forms.Padding(0);
+            this.uiChk_Options_UseHandScannerSystem.Name = "uiChk_Options_UseHandScannerSystem";
+            this.uiChk_Options_UseHandScannerSystem.Size = new System.Drawing.Size(371, 30);
+            this.uiChk_Options_UseHandScannerSystem.TabIndex = 23;
+            this.uiChk_Options_UseHandScannerSystem.Title = "Use Hand Scanner System";
+            // 
+            // opt_chkDisableAutoStopWhenPcbExists
+            // 
+            this.opt_chkDisableAutoStopWhenPcbExists.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.opt_chkDisableAutoStopWhenPcbExists.BackColor = System.Drawing.Color.Transparent;
+            this.opt_chkDisableAutoStopWhenPcbExists.Checked = false;
+            this.opt_chkDisableAutoStopWhenPcbExists.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.opt_chkDisableAutoStopWhenPcbExists.Location = new System.Drawing.Point(0, 540);
+            this.opt_chkDisableAutoStopWhenPcbExists.Margin = new System.Windows.Forms.Padding(0);
+            this.opt_chkDisableAutoStopWhenPcbExists.Name = "opt_chkDisableAutoStopWhenPcbExists";
+            this.opt_chkDisableAutoStopWhenPcbExists.Size = new System.Drawing.Size(371, 30);
+            this.opt_chkDisableAutoStopWhenPcbExists.TabIndex = 23;
+            this.opt_chkDisableAutoStopWhenPcbExists.Title = "Disable Auto Stop When PCB Exists";
+            // 
+            // chkSleepModeEnabled
+            // 
+            this.chkSleepModeEnabled.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.chkSleepModeEnabled.BackColor = System.Drawing.Color.Transparent;
+            this.chkSleepModeEnabled.Checked = false;
+            this.chkSleepModeEnabled.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkSleepModeEnabled.Location = new System.Drawing.Point(0, 570);
+            this.chkSleepModeEnabled.Margin = new System.Windows.Forms.Padding(0);
+            this.chkSleepModeEnabled.Name = "chkSleepModeEnabled";
+            this.chkSleepModeEnabled.Size = new System.Drawing.Size(371, 30);
+            this.chkSleepModeEnabled.TabIndex = 23;
+            this.chkSleepModeEnabled.Title = "Sleep Mode Enabled";
+            // 
+            // chkEnabledFlashingUI
+            // 
+            this.chkEnabledFlashingUI.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.chkEnabledFlashingUI.BackColor = System.Drawing.Color.Transparent;
+            this.chkEnabledFlashingUI.Checked = false;
+            this.chkEnabledFlashingUI.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkEnabledFlashingUI.Location = new System.Drawing.Point(371, 120);
+            this.chkEnabledFlashingUI.Margin = new System.Windows.Forms.Padding(0);
+            this.chkEnabledFlashingUI.Name = "chkEnabledFlashingUI";
+            this.chkEnabledFlashingUI.Size = new System.Drawing.Size(372, 30);
+            this.chkEnabledFlashingUI.TabIndex = 23;
+            this.chkEnabledFlashingUI.Title = "Flashing UI Enabled";
+            // 
+            // chkEnabledDiaplayOutOfRange
+            // 
+            this.chkEnabledDiaplayOutOfRange.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.chkEnabledDiaplayOutOfRange.BackColor = System.Drawing.Color.Transparent;
+            this.chkEnabledDiaplayOutOfRange.Checked = false;
+            this.chkEnabledDiaplayOutOfRange.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkEnabledDiaplayOutOfRange.Location = new System.Drawing.Point(371, 150);
+            this.chkEnabledDiaplayOutOfRange.Margin = new System.Windows.Forms.Padding(0);
+            this.chkEnabledDiaplayOutOfRange.Name = "chkEnabledDiaplayOutOfRange";
+            this.chkEnabledDiaplayOutOfRange.Size = new System.Drawing.Size(372, 30);
+            this.chkEnabledDiaplayOutOfRange.TabIndex = 23;
+            this.chkEnabledDiaplayOutOfRange.Title = "Use the display of the out of range";
+            // 
+            // chkEnableDisplay_SMEMA
+            // 
+            this.chkEnableDisplay_SMEMA.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.chkEnableDisplay_SMEMA.BackColor = System.Drawing.Color.Transparent;
+            this.chkEnableDisplay_SMEMA.Checked = false;
+            this.chkEnableDisplay_SMEMA.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkEnableDisplay_SMEMA.Location = new System.Drawing.Point(371, 180);
+            this.chkEnableDisplay_SMEMA.Margin = new System.Windows.Forms.Padding(0);
+            this.chkEnableDisplay_SMEMA.Name = "chkEnableDisplay_SMEMA";
+            this.chkEnableDisplay_SMEMA.Size = new System.Drawing.Size(372, 30);
+            this.chkEnableDisplay_SMEMA.TabIndex = 23;
+            this.chkEnableDisplay_SMEMA.Title = "Use the display of SMEMA";
+            // 
+            // chkEnableDisplay_TC
+            // 
+            this.chkEnableDisplay_TC.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.chkEnableDisplay_TC.BackColor = System.Drawing.Color.Transparent;
+            this.chkEnableDisplay_TC.Checked = false;
+            this.chkEnableDisplay_TC.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkEnableDisplay_TC.Location = new System.Drawing.Point(371, 210);
+            this.chkEnableDisplay_TC.Margin = new System.Windows.Forms.Padding(0);
+            this.chkEnableDisplay_TC.Name = "chkEnableDisplay_TC";
+            this.chkEnableDisplay_TC.Size = new System.Drawing.Size(372, 30);
+            this.chkEnableDisplay_TC.TabIndex = 23;
+            this.chkEnableDisplay_TC.Title = "Use the display of the TC stabilization";
+            // 
+            // chkEnableDisplay_N2
+            // 
+            this.chkEnableDisplay_N2.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.chkEnableDisplay_N2.BackColor = System.Drawing.Color.Transparent;
+            this.chkEnableDisplay_N2.Checked = false;
+            this.chkEnableDisplay_N2.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkEnableDisplay_N2.Location = new System.Drawing.Point(371, 240);
+            this.chkEnableDisplay_N2.Margin = new System.Windows.Forms.Padding(0);
+            this.chkEnableDisplay_N2.Name = "chkEnableDisplay_N2";
+            this.chkEnableDisplay_N2.Size = new System.Drawing.Size(372, 30);
+            this.chkEnableDisplay_N2.TabIndex = 23;
+            this.chkEnableDisplay_N2.Title = "Use the display of the N2 stabilization";
+            // 
+            // chkUseRPMS
+            // 
+            this.chkUseRPMS.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.chkUseRPMS.BackColor = System.Drawing.Color.Transparent;
+            this.chkUseRPMS.Checked = false;
+            this.chkUseRPMS.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkUseRPMS.Location = new System.Drawing.Point(371, 270);
+            this.chkUseRPMS.Margin = new System.Windows.Forms.Padding(0);
+            this.chkUseRPMS.Name = "chkUseRPMS";
+            this.chkUseRPMS.Size = new System.Drawing.Size(372, 30);
+            this.chkUseRPMS.TabIndex = 23;
+            this.chkUseRPMS.Title = "Use RPMS";
+            // 
+            // chkHoMonitor
+            // 
+            this.chkHoMonitor.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.chkHoMonitor.BackColor = System.Drawing.Color.Transparent;
+            this.chkHoMonitor.Checked = false;
+            this.chkHoMonitor.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkHoMonitor.Location = new System.Drawing.Point(371, 300);
+            this.chkHoMonitor.Margin = new System.Windows.Forms.Padding(0);
+            this.chkHoMonitor.Name = "chkHoMonitor";
+            this.chkHoMonitor.Size = new System.Drawing.Size(372, 30);
+            this.chkHoMonitor.TabIndex = 23;
+            this.chkHoMonitor.Title = "Use Heater Output Monitor";
+            // 
+            // chkNoneBlinkMode
+            // 
+            this.chkNoneBlinkMode.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.chkNoneBlinkMode.BackColor = System.Drawing.Color.Transparent;
+            this.chkNoneBlinkMode.Checked = false;
+            this.chkNoneBlinkMode.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkNoneBlinkMode.Location = new System.Drawing.Point(371, 330);
+            this.chkNoneBlinkMode.Margin = new System.Windows.Forms.Padding(0);
+            this.chkNoneBlinkMode.Name = "chkNoneBlinkMode";
+            this.chkNoneBlinkMode.Size = new System.Drawing.Size(372, 30);
+            this.chkNoneBlinkMode.TabIndex = 23;
+            this.chkNoneBlinkMode.Title = "Use Samsung Tower Lamp";
+            // 
             // tableLayoutPanel7
             // 
             this.tableLayoutPanel7.ColumnCount = 2;
@@ -12569,6 +13206,71 @@ namespace TSM_Reflow
             0,
             0});
             // 
+            // ChkUseMonitoringOfFmsCirculationTemperature
+            // 
+            this.ChkUseMonitoringOfFmsCirculationTemperature.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.ChkUseMonitoringOfFmsCirculationTemperature.BackColor = System.Drawing.Color.Transparent;
+            this.ChkUseMonitoringOfFmsCirculationTemperature.Checked = false;
+            this.ChkUseMonitoringOfFmsCirculationTemperature.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.ChkUseMonitoringOfFmsCirculationTemperature.Location = new System.Drawing.Point(0, 600);
+            this.ChkUseMonitoringOfFmsCirculationTemperature.Margin = new System.Windows.Forms.Padding(0);
+            this.ChkUseMonitoringOfFmsCirculationTemperature.Name = "ChkUseMonitoringOfFmsCirculationTemperature";
+            this.ChkUseMonitoringOfFmsCirculationTemperature.Size = new System.Drawing.Size(371, 30);
+            this.ChkUseMonitoringOfFmsCirculationTemperature.TabIndex = 23;
+            this.ChkUseMonitoringOfFmsCirculationTemperature.Title = "Use Monitoring of FMS Circulation Temperature";
+            // 
+            // ChkNewPcbDropSettingsUsed
+            // 
+            this.ChkNewPcbDropSettingsUsed.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.ChkNewPcbDropSettingsUsed.BackColor = System.Drawing.Color.Transparent;
+            this.ChkNewPcbDropSettingsUsed.Checked = false;
+            this.ChkNewPcbDropSettingsUsed.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.ChkNewPcbDropSettingsUsed.Location = new System.Drawing.Point(371, 540);
+            this.ChkNewPcbDropSettingsUsed.Margin = new System.Windows.Forms.Padding(0);
+            this.ChkNewPcbDropSettingsUsed.Name = "ChkNewPcbDropSettingsUsed";
+            this.ChkNewPcbDropSettingsUsed.Size = new System.Drawing.Size(372, 30);
+            this.ChkNewPcbDropSettingsUsed.TabIndex = 23;
+            this.ChkNewPcbDropSettingsUsed.Title = "Use New PCB Drop Settings";
+            // 
+            // chkUseTurningOffTowerLampInManualMode
+            // 
+            this.chkUseTurningOffTowerLampInManualMode.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.chkUseTurningOffTowerLampInManualMode.BackColor = System.Drawing.Color.Transparent;
+            this.chkUseTurningOffTowerLampInManualMode.Checked = false;
+            this.chkUseTurningOffTowerLampInManualMode.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkUseTurningOffTowerLampInManualMode.Location = new System.Drawing.Point(371, 360);
+            this.chkUseTurningOffTowerLampInManualMode.Margin = new System.Windows.Forms.Padding(0);
+            this.chkUseTurningOffTowerLampInManualMode.Name = "chkUseTurningOffTowerLampInManualMode";
+            this.chkUseTurningOffTowerLampInManualMode.Size = new System.Drawing.Size(372, 30);
+            this.chkUseTurningOffTowerLampInManualMode.TabIndex = 23;
+            this.chkUseTurningOffTowerLampInManualMode.Title = "Use turning off tower lamp in manual mode";
+            // 
+            // chkShowBigPcbIcon
+            // 
+            this.chkShowBigPcbIcon.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.chkShowBigPcbIcon.BackColor = System.Drawing.Color.Transparent;
+            this.chkShowBigPcbIcon.Checked = false;
+            this.chkShowBigPcbIcon.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkShowBigPcbIcon.Location = new System.Drawing.Point(371, 630);
+            this.chkShowBigPcbIcon.Margin = new System.Windows.Forms.Padding(0);
+            this.chkShowBigPcbIcon.Name = "chkShowBigPcbIcon";
+            this.chkShowBigPcbIcon.Size = new System.Drawing.Size(372, 30);
+            this.chkShowBigPcbIcon.TabIndex = 23;
+            this.chkShowBigPcbIcon.Title = "Show Big Pcb Icon";
+            // 
+            // chkUseAlarmLevels2
+            // 
+            this.chkUseAlarmLevels2.BackColor = System.Drawing.Color.Transparent;
+            this.chkUseAlarmLevels2.Checked = false;
+            this.chkUseAlarmLevels2.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkUseAlarmLevels2.Font = new System.Drawing.Font("맑은 고딕", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
+            this.chkUseAlarmLevels2.Location = new System.Drawing.Point(371, 570);
+            this.chkUseAlarmLevels2.Margin = new System.Windows.Forms.Padding(0);
+            this.chkUseAlarmLevels2.Name = "chkUseAlarmLevels2";
+            this.chkUseAlarmLevels2.Size = new System.Drawing.Size(372, 30);
+            this.chkUseAlarmLevels2.TabIndex = 27;
+            this.chkUseAlarmLevels2.Title = "Use Alarm Levels 2";
+            // 
             // tableLayoutPanel8
             // 
             this.tableLayoutPanel8.ColumnCount = 2;
@@ -12611,6 +13313,68 @@ namespace TSM_Reflow
             this.numLogRetentionDays.Name = "numLogRetentionDays";
             this.numLogRetentionDays.Size = new System.Drawing.Size(180, 23);
             this.numLogRetentionDays.TabIndex = 2;
+            // 
+            // chkUseDebugLog
+            // 
+            this.chkUseDebugLog.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.chkUseDebugLog.BackColor = System.Drawing.Color.Transparent;
+            this.chkUseDebugLog.Checked = false;
+            this.chkUseDebugLog.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkUseDebugLog.Location = new System.Drawing.Point(371, 390);
+            this.chkUseDebugLog.Margin = new System.Windows.Forms.Padding(0);
+            this.chkUseDebugLog.Name = "chkUseDebugLog";
+            this.chkUseDebugLog.Size = new System.Drawing.Size(372, 30);
+            this.chkUseDebugLog.TabIndex = 23;
+            this.chkUseDebugLog.Title = "Use Debug Log";
+            // 
+            // chkUseFamecsAutoCvwChange
+            // 
+            this.chkUseFamecsAutoCvwChange.BackColor = System.Drawing.Color.Transparent;
+            this.chkUseFamecsAutoCvwChange.Checked = false;
+            this.chkUseFamecsAutoCvwChange.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkUseFamecsAutoCvwChange.Location = new System.Drawing.Point(0, 420);
+            this.chkUseFamecsAutoCvwChange.Margin = new System.Windows.Forms.Padding(0);
+            this.chkUseFamecsAutoCvwChange.Name = "chkUseFamecsAutoCvwChange";
+            this.chkUseFamecsAutoCvwChange.Size = new System.Drawing.Size(371, 30);
+            this.chkUseFamecsAutoCvwChange.TabIndex = 23;
+            this.chkUseFamecsAutoCvwChange.Title = "Use [FAMECS Auto CVW Change]";
+            // 
+            // chkUseVerifyCvs
+            // 
+            this.chkUseVerifyCvs.BackColor = System.Drawing.Color.Transparent;
+            this.chkUseVerifyCvs.Checked = false;
+            this.chkUseVerifyCvs.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkUseVerifyCvs.Location = new System.Drawing.Point(371, 420);
+            this.chkUseVerifyCvs.Margin = new System.Windows.Forms.Padding(0);
+            this.chkUseVerifyCvs.Name = "chkUseVerifyCvs";
+            this.chkUseVerifyCvs.Size = new System.Drawing.Size(372, 30);
+            this.chkUseVerifyCvs.TabIndex = 29;
+            this.chkUseVerifyCvs.Title = "Use [Verify Conveyor Speed]";
+            // 
+            // chkUseEcMonitorHeaters
+            // 
+            this.chkUseEcMonitorHeaters.BackColor = System.Drawing.Color.Transparent;
+            this.chkUseEcMonitorHeaters.Checked = false;
+            this.chkUseEcMonitorHeaters.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkUseEcMonitorHeaters.Location = new System.Drawing.Point(371, 450);
+            this.chkUseEcMonitorHeaters.Margin = new System.Windows.Forms.Padding(0);
+            this.chkUseEcMonitorHeaters.Name = "chkUseEcMonitorHeaters";
+            this.chkUseEcMonitorHeaters.Size = new System.Drawing.Size(372, 30);
+            this.chkUseEcMonitorHeaters.TabIndex = 30;
+            this.chkUseEcMonitorHeaters.Title = "Use [EC Monitor - Heaters]";
+            // 
+            // uiChkOpt_UseYokokwaN2Ctrl
+            // 
+            this.uiChkOpt_UseYokokwaN2Ctrl.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.uiChkOpt_UseYokokwaN2Ctrl.BackColor = System.Drawing.Color.Transparent;
+            this.uiChkOpt_UseYokokwaN2Ctrl.Checked = false;
+            this.uiChkOpt_UseYokokwaN2Ctrl.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiChkOpt_UseYokokwaN2Ctrl.Location = new System.Drawing.Point(371, 510);
+            this.uiChkOpt_UseYokokwaN2Ctrl.Margin = new System.Windows.Forms.Padding(0);
+            this.uiChkOpt_UseYokokwaN2Ctrl.Name = "uiChkOpt_UseYokokwaN2Ctrl";
+            this.uiChkOpt_UseYokokwaN2Ctrl.Size = new System.Drawing.Size(372, 30);
+            this.uiChkOpt_UseYokokwaN2Ctrl.TabIndex = 23;
+            this.uiChkOpt_UseYokokwaN2Ctrl.Title = "Use Yokokawa N2 Controller";
             // 
             // TabOptions2
             // 
@@ -12670,6 +13434,78 @@ namespace TSM_Reflow
             this.tableLayoutPanel17.Size = new System.Drawing.Size(743, 691);
             this.tableLayoutPanel17.TabIndex = 1;
             // 
+            // ChkLockSequentialStartupSetting
+            // 
+            this.ChkLockSequentialStartupSetting.BackColor = System.Drawing.Color.Transparent;
+            this.ChkLockSequentialStartupSetting.Checked = false;
+            this.ChkLockSequentialStartupSetting.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.ChkLockSequentialStartupSetting.Location = new System.Drawing.Point(0, 210);
+            this.ChkLockSequentialStartupSetting.Margin = new System.Windows.Forms.Padding(0);
+            this.ChkLockSequentialStartupSetting.Name = "ChkLockSequentialStartupSetting";
+            this.ChkLockSequentialStartupSetting.Size = new System.Drawing.Size(371, 30);
+            this.ChkLockSequentialStartupSetting.TabIndex = 31;
+            this.ChkLockSequentialStartupSetting.Title = "Lock Sequential Startup Setting";
+            // 
+            // chkUseRppmConnectAlarmTimer
+            // 
+            this.chkUseRppmConnectAlarmTimer.BackColor = System.Drawing.Color.Transparent;
+            this.chkUseRppmConnectAlarmTimer.Checked = false;
+            this.chkUseRppmConnectAlarmTimer.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkUseRppmConnectAlarmTimer.Location = new System.Drawing.Point(0, 90);
+            this.chkUseRppmConnectAlarmTimer.Margin = new System.Windows.Forms.Padding(0);
+            this.chkUseRppmConnectAlarmTimer.Name = "chkUseRppmConnectAlarmTimer";
+            this.chkUseRppmConnectAlarmTimer.Size = new System.Drawing.Size(371, 30);
+            this.chkUseRppmConnectAlarmTimer.TabIndex = 3;
+            this.chkUseRppmConnectAlarmTimer.Title = "Use RPPM Connect Alarm Timer";
+            // 
+            // chkUseRtpmConnectAlarmTimer
+            // 
+            this.chkUseRtpmConnectAlarmTimer.BackColor = System.Drawing.Color.Transparent;
+            this.chkUseRtpmConnectAlarmTimer.Checked = false;
+            this.chkUseRtpmConnectAlarmTimer.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkUseRtpmConnectAlarmTimer.Location = new System.Drawing.Point(0, 60);
+            this.chkUseRtpmConnectAlarmTimer.Margin = new System.Windows.Forms.Padding(0);
+            this.chkUseRtpmConnectAlarmTimer.Name = "chkUseRtpmConnectAlarmTimer";
+            this.chkUseRtpmConnectAlarmTimer.Size = new System.Drawing.Size(371, 30);
+            this.chkUseRtpmConnectAlarmTimer.TabIndex = 2;
+            this.chkUseRtpmConnectAlarmTimer.Title = "Use RTPM Connect Alarm Timer";
+            // 
+            // chkAutoN2Concentration
+            // 
+            this.chkAutoN2Concentration.BackColor = System.Drawing.Color.Transparent;
+            this.chkAutoN2Concentration.Checked = false;
+            this.chkAutoN2Concentration.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkAutoN2Concentration.Location = new System.Drawing.Point(0, 0);
+            this.chkAutoN2Concentration.Margin = new System.Windows.Forms.Padding(0);
+            this.chkAutoN2Concentration.Name = "chkAutoN2Concentration";
+            this.chkAutoN2Concentration.Size = new System.Drawing.Size(371, 30);
+            this.chkAutoN2Concentration.TabIndex = 0;
+            this.chkAutoN2Concentration.Title = "Auto N2 Concentration";
+            // 
+            // chkUseEuninInterface
+            // 
+            this.chkUseEuninInterface.BackColor = System.Drawing.Color.Transparent;
+            this.chkUseEuninInterface.Checked = false;
+            this.chkUseEuninInterface.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkUseEuninInterface.Location = new System.Drawing.Point(0, 30);
+            this.chkUseEuninInterface.Margin = new System.Windows.Forms.Padding(0);
+            this.chkUseEuninInterface.Name = "chkUseEuninInterface";
+            this.chkUseEuninInterface.Size = new System.Drawing.Size(371, 30);
+            this.chkUseEuninInterface.TabIndex = 1;
+            this.chkUseEuninInterface.Title = "USE EunilInterface";
+            // 
+            // chkUseTsmStandardSecsGem
+            // 
+            this.chkUseTsmStandardSecsGem.BackColor = System.Drawing.Color.Transparent;
+            this.chkUseTsmStandardSecsGem.Checked = false;
+            this.chkUseTsmStandardSecsGem.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkUseTsmStandardSecsGem.Location = new System.Drawing.Point(0, 120);
+            this.chkUseTsmStandardSecsGem.Margin = new System.Windows.Forms.Padding(0);
+            this.chkUseTsmStandardSecsGem.Name = "chkUseTsmStandardSecsGem";
+            this.chkUseTsmStandardSecsGem.Size = new System.Drawing.Size(371, 30);
+            this.chkUseTsmStandardSecsGem.TabIndex = 4;
+            this.chkUseTsmStandardSecsGem.Title = "Use TSM Standard SECS/GEM";
+            // 
             // tableLayoutPanel18
             // 
             this.tableLayoutPanel18.ColumnCount = 2;
@@ -12686,6 +13522,18 @@ namespace TSM_Reflow
             this.tableLayoutPanel18.Size = new System.Drawing.Size(371, 30);
             this.tableLayoutPanel18.TabIndex = 29;
             // 
+            // chkUseNewLogRemove
+            // 
+            this.chkUseNewLogRemove.BackColor = System.Drawing.Color.Transparent;
+            this.chkUseNewLogRemove.Checked = false;
+            this.chkUseNewLogRemove.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkUseNewLogRemove.Location = new System.Drawing.Point(0, 0);
+            this.chkUseNewLogRemove.Margin = new System.Windows.Forms.Padding(0);
+            this.chkUseNewLogRemove.Name = "chkUseNewLogRemove";
+            this.chkUseNewLogRemove.Size = new System.Drawing.Size(185, 30);
+            this.chkUseNewLogRemove.TabIndex = 5;
+            this.chkUseNewLogRemove.Title = "Use Log Retention Days";
+            // 
             // numNewLogRetentionDays
             // 
             this.numNewLogRetentionDays.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -12698,6 +13546,54 @@ namespace TSM_Reflow
             this.numNewLogRetentionDays.Name = "numNewLogRetentionDays";
             this.numNewLogRetentionDays.Size = new System.Drawing.Size(180, 23);
             this.numNewLogRetentionDays.TabIndex = 2;
+            // 
+            // chkUseAlarmGuide
+            // 
+            this.chkUseAlarmGuide.BackColor = System.Drawing.Color.Transparent;
+            this.chkUseAlarmGuide.Checked = false;
+            this.chkUseAlarmGuide.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkUseAlarmGuide.Location = new System.Drawing.Point(0, 180);
+            this.chkUseAlarmGuide.Margin = new System.Windows.Forms.Padding(0);
+            this.chkUseAlarmGuide.Name = "chkUseAlarmGuide";
+            this.chkUseAlarmGuide.Size = new System.Drawing.Size(371, 30);
+            this.chkUseAlarmGuide.TabIndex = 30;
+            this.chkUseAlarmGuide.Title = "Use Alarm Cause and Action";
+            // 
+            // chkUseN2BalanceMode
+            // 
+            this.chkUseN2BalanceMode.BackColor = System.Drawing.Color.Transparent;
+            this.chkUseN2BalanceMode.Checked = false;
+            this.chkUseN2BalanceMode.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkUseN2BalanceMode.Location = new System.Drawing.Point(0, 240);
+            this.chkUseN2BalanceMode.Margin = new System.Windows.Forms.Padding(0);
+            this.chkUseN2BalanceMode.Name = "chkUseN2BalanceMode";
+            this.chkUseN2BalanceMode.Size = new System.Drawing.Size(371, 30);
+            this.chkUseN2BalanceMode.TabIndex = 32;
+            this.chkUseN2BalanceMode.Title = "Use N2 Balace Mode";
+            // 
+            // chkUseAutoOilLubrication
+            // 
+            this.chkUseAutoOilLubrication.BackColor = System.Drawing.Color.Transparent;
+            this.chkUseAutoOilLubrication.Checked = false;
+            this.chkUseAutoOilLubrication.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chkUseAutoOilLubrication.Location = new System.Drawing.Point(0, 270);
+            this.chkUseAutoOilLubrication.Margin = new System.Windows.Forms.Padding(0);
+            this.chkUseAutoOilLubrication.Name = "chkUseAutoOilLubrication";
+            this.chkUseAutoOilLubrication.Size = new System.Drawing.Size(371, 30);
+            this.chkUseAutoOilLubrication.TabIndex = 33;
+            this.chkUseAutoOilLubrication.Title = "Use Auto Oil Lubrication";
+            // 
+            // ChkUseInterlockMessageBoxSuctionType
+            // 
+            this.ChkUseInterlockMessageBoxSuctionType.BackColor = System.Drawing.Color.Transparent;
+            this.ChkUseInterlockMessageBoxSuctionType.Checked = false;
+            this.ChkUseInterlockMessageBoxSuctionType.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.ChkUseInterlockMessageBoxSuctionType.Location = new System.Drawing.Point(0, 300);
+            this.ChkUseInterlockMessageBoxSuctionType.Margin = new System.Windows.Forms.Padding(0);
+            this.ChkUseInterlockMessageBoxSuctionType.Name = "ChkUseInterlockMessageBoxSuctionType";
+            this.ChkUseInterlockMessageBoxSuctionType.Size = new System.Drawing.Size(371, 30);
+            this.ChkUseInterlockMessageBoxSuctionType.TabIndex = 33;
+            this.ChkUseInterlockMessageBoxSuctionType.Title = "Use Interlock Message Box (Suction Type)";
             // 
             // TabOptions3
             // 
@@ -14263,902 +15159,6 @@ namespace TSM_Reflow
             this.tLabelCheck4.TabIndex = 0;
             this.tLabelCheck4.Title = "Title";
             this.tLabelCheck4.Value = false;
-            // 
-            // uiMain_Thermo
-            // 
-            this.uiMain_Thermo.BackColor = System.Drawing.Color.Transparent;
-            this.uiMain_Thermo.EndColor = System.Drawing.Color.OrangeRed;
-            this.uiMain_Thermo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
-            this.uiMain_Thermo.FrameColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(63)))), ((int)(((byte)(102)))));
-            this.uiMain_Thermo.GradientMode = System.Drawing.Drawing2D.LinearGradientMode.Horizontal;
-            this.uiMain_Thermo.HidePresentValue = false;
-            this.uiMain_Thermo.HideSettingValue = false;
-            this.uiMain_Thermo.ID = 0;
-            this.uiMain_Thermo.ImageType = TSM_Reflow.ImageType.TYPE1;
-            this.uiMain_Thermo.Location = new System.Drawing.Point(684, 467);
-            this.uiMain_Thermo.Maximum = 430;
-            this.uiMain_Thermo.Name = "uiMain_Thermo";
-            this.uiMain_Thermo.PV = 280;
-            this.uiMain_Thermo.SensorExists = true;
-            this.uiMain_Thermo.SetAlarmLowerLimit = 10;
-            this.uiMain_Thermo.SetAlarmUpperLimit = 10;
-            this.uiMain_Thermo.SetDrawImage = false;
-            this.uiMain_Thermo.SetErrorLowerLimit = 0;
-            this.uiMain_Thermo.SetErrorUpperLimit = 0;
-            this.uiMain_Thermo.SetHeating = false;
-            this.uiMain_Thermo.SetLegend = false;
-            this.uiMain_Thermo.SetRunMode = 0;
-            this.uiMain_Thermo.SetTempOK = false;
-            this.uiMain_Thermo.Size = new System.Drawing.Size(75, 190);
-            this.uiMain_Thermo.StartColor = System.Drawing.Color.LimeGreen;
-            this.uiMain_Thermo.SV = 300;
-            this.uiMain_Thermo.SvBackColor = System.Drawing.Color.Empty;
-            this.uiMain_Thermo.TabIndex = 198;
-            this.uiMain_Thermo.TabStop = false;
-            this.uiMain_Thermo.Text = "thermometer";
-            this.uiMain_Thermo.TextAlignment = System.Drawing.ContentAlignment.MiddleLeft;
-            // 
-            // nFluxVoltageControl9
-            // 
-            this.nFluxVoltageControl9.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.nFluxVoltageControl9.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.nFluxVoltageControl9.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.nFluxVoltageControl9.CycleTime = new decimal(new int[] {
-            0,
-            0,
-            0,
-            0});
-            this.nFluxVoltageControl9.Flux = 0F;
-            this.nFluxVoltageControl9.Flux1 = "";
-            this.nFluxVoltageControl9.Flux2 = "";
-            this.nFluxVoltageControl9.Location = new System.Drawing.Point(43, 296);
-            this.nFluxVoltageControl9.Margin = new System.Windows.Forms.Padding(0);
-            this.nFluxVoltageControl9.Name = "nFluxVoltageControl9";
-            this.nFluxVoltageControl9.Number = "10";
-            this.nFluxVoltageControl9.O2Level = 0F;
-            this.nFluxVoltageControl9.PSASwingTime = 0;
-            this.nFluxVoltageControl9.Size = new System.Drawing.Size(687, 28);
-            this.nFluxVoltageControl9.TabIndex = 9;
-            this.nFluxVoltageControl9.Use = false;
-            // 
-            // nFluxVoltageControl10
-            // 
-            this.nFluxVoltageControl10.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.nFluxVoltageControl10.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.nFluxVoltageControl10.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.nFluxVoltageControl10.CycleTime = new decimal(new int[] {
-            0,
-            0,
-            0,
-            0});
-            this.nFluxVoltageControl10.Flux = 0F;
-            this.nFluxVoltageControl10.Flux1 = "";
-            this.nFluxVoltageControl10.Flux2 = "";
-            this.nFluxVoltageControl10.Location = new System.Drawing.Point(43, 325);
-            this.nFluxVoltageControl10.Margin = new System.Windows.Forms.Padding(0);
-            this.nFluxVoltageControl10.Name = "nFluxVoltageControl10";
-            this.nFluxVoltageControl10.Number = "9";
-            this.nFluxVoltageControl10.O2Level = 0F;
-            this.nFluxVoltageControl10.PSASwingTime = 0;
-            this.nFluxVoltageControl10.Size = new System.Drawing.Size(687, 28);
-            this.nFluxVoltageControl10.TabIndex = 8;
-            this.nFluxVoltageControl10.Use = false;
-            // 
-            // nFluxVoltageControl5
-            // 
-            this.nFluxVoltageControl5.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.nFluxVoltageControl5.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.nFluxVoltageControl5.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.nFluxVoltageControl5.CycleTime = new decimal(new int[] {
-            0,
-            0,
-            0,
-            0});
-            this.nFluxVoltageControl5.Flux = 0F;
-            this.nFluxVoltageControl5.Flux1 = "";
-            this.nFluxVoltageControl5.Flux2 = "";
-            this.nFluxVoltageControl5.Location = new System.Drawing.Point(43, 180);
-            this.nFluxVoltageControl5.Margin = new System.Windows.Forms.Padding(0);
-            this.nFluxVoltageControl5.Name = "nFluxVoltageControl5";
-            this.nFluxVoltageControl5.Number = "8";
-            this.nFluxVoltageControl5.O2Level = 0F;
-            this.nFluxVoltageControl5.PSASwingTime = 0;
-            this.nFluxVoltageControl5.Size = new System.Drawing.Size(687, 28);
-            this.nFluxVoltageControl5.TabIndex = 7;
-            this.nFluxVoltageControl5.Use = false;
-            // 
-            // nFluxVoltageControl6
-            // 
-            this.nFluxVoltageControl6.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.nFluxVoltageControl6.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.nFluxVoltageControl6.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.nFluxVoltageControl6.CycleTime = new decimal(new int[] {
-            0,
-            0,
-            0,
-            0});
-            this.nFluxVoltageControl6.Flux = 0F;
-            this.nFluxVoltageControl6.Flux1 = "";
-            this.nFluxVoltageControl6.Flux2 = "";
-            this.nFluxVoltageControl6.Location = new System.Drawing.Point(43, 209);
-            this.nFluxVoltageControl6.Margin = new System.Windows.Forms.Padding(0);
-            this.nFluxVoltageControl6.Name = "nFluxVoltageControl6";
-            this.nFluxVoltageControl6.Number = "7";
-            this.nFluxVoltageControl6.O2Level = 0F;
-            this.nFluxVoltageControl6.PSASwingTime = 0;
-            this.nFluxVoltageControl6.Size = new System.Drawing.Size(687, 28);
-            this.nFluxVoltageControl6.TabIndex = 6;
-            this.nFluxVoltageControl6.Use = false;
-            // 
-            // nFluxVoltageControl7
-            // 
-            this.nFluxVoltageControl7.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.nFluxVoltageControl7.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.nFluxVoltageControl7.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.nFluxVoltageControl7.CycleTime = new decimal(new int[] {
-            0,
-            0,
-            0,
-            0});
-            this.nFluxVoltageControl7.Flux = 0F;
-            this.nFluxVoltageControl7.Flux1 = "";
-            this.nFluxVoltageControl7.Flux2 = "";
-            this.nFluxVoltageControl7.Location = new System.Drawing.Point(43, 238);
-            this.nFluxVoltageControl7.Margin = new System.Windows.Forms.Padding(0);
-            this.nFluxVoltageControl7.Name = "nFluxVoltageControl7";
-            this.nFluxVoltageControl7.Number = "6";
-            this.nFluxVoltageControl7.O2Level = 0F;
-            this.nFluxVoltageControl7.PSASwingTime = 0;
-            this.nFluxVoltageControl7.Size = new System.Drawing.Size(687, 28);
-            this.nFluxVoltageControl7.TabIndex = 5;
-            this.nFluxVoltageControl7.Use = false;
-            // 
-            // nFluxVoltageControl8
-            // 
-            this.nFluxVoltageControl8.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.nFluxVoltageControl8.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.nFluxVoltageControl8.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.nFluxVoltageControl8.CycleTime = new decimal(new int[] {
-            0,
-            0,
-            0,
-            0});
-            this.nFluxVoltageControl8.Flux = 0F;
-            this.nFluxVoltageControl8.Flux1 = "";
-            this.nFluxVoltageControl8.Flux2 = "";
-            this.nFluxVoltageControl8.Location = new System.Drawing.Point(43, 267);
-            this.nFluxVoltageControl8.Margin = new System.Windows.Forms.Padding(0);
-            this.nFluxVoltageControl8.Name = "nFluxVoltageControl8";
-            this.nFluxVoltageControl8.Number = "5";
-            this.nFluxVoltageControl8.O2Level = 0F;
-            this.nFluxVoltageControl8.PSASwingTime = 0;
-            this.nFluxVoltageControl8.Size = new System.Drawing.Size(687, 28);
-            this.nFluxVoltageControl8.TabIndex = 4;
-            this.nFluxVoltageControl8.Use = false;
-            // 
-            // nFluxVoltageControl3
-            // 
-            this.nFluxVoltageControl3.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.nFluxVoltageControl3.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.nFluxVoltageControl3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.nFluxVoltageControl3.CycleTime = new decimal(new int[] {
-            0,
-            0,
-            0,
-            0});
-            this.nFluxVoltageControl3.Flux = 0F;
-            this.nFluxVoltageControl3.Flux1 = "";
-            this.nFluxVoltageControl3.Flux2 = "";
-            this.nFluxVoltageControl3.Location = new System.Drawing.Point(43, 122);
-            this.nFluxVoltageControl3.Margin = new System.Windows.Forms.Padding(0);
-            this.nFluxVoltageControl3.Name = "nFluxVoltageControl3";
-            this.nFluxVoltageControl3.Number = "4";
-            this.nFluxVoltageControl3.O2Level = 0F;
-            this.nFluxVoltageControl3.PSASwingTime = 0;
-            this.nFluxVoltageControl3.Size = new System.Drawing.Size(687, 28);
-            this.nFluxVoltageControl3.TabIndex = 3;
-            this.nFluxVoltageControl3.Use = false;
-            // 
-            // nFluxVoltageControl4
-            // 
-            this.nFluxVoltageControl4.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.nFluxVoltageControl4.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.nFluxVoltageControl4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.nFluxVoltageControl4.CycleTime = new decimal(new int[] {
-            0,
-            0,
-            0,
-            0});
-            this.nFluxVoltageControl4.Flux = 0F;
-            this.nFluxVoltageControl4.Flux1 = "";
-            this.nFluxVoltageControl4.Flux2 = "";
-            this.nFluxVoltageControl4.Location = new System.Drawing.Point(43, 151);
-            this.nFluxVoltageControl4.Margin = new System.Windows.Forms.Padding(0);
-            this.nFluxVoltageControl4.Name = "nFluxVoltageControl4";
-            this.nFluxVoltageControl4.Number = "3";
-            this.nFluxVoltageControl4.O2Level = 0F;
-            this.nFluxVoltageControl4.PSASwingTime = 0;
-            this.nFluxVoltageControl4.Size = new System.Drawing.Size(687, 28);
-            this.nFluxVoltageControl4.TabIndex = 2;
-            this.nFluxVoltageControl4.Use = false;
-            // 
-            // nFluxVoltageControl2
-            // 
-            this.nFluxVoltageControl2.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.nFluxVoltageControl2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.nFluxVoltageControl2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.nFluxVoltageControl2.CycleTime = new decimal(new int[] {
-            0,
-            0,
-            0,
-            0});
-            this.nFluxVoltageControl2.Flux = 0F;
-            this.nFluxVoltageControl2.Flux1 = "";
-            this.nFluxVoltageControl2.Flux2 = "";
-            this.nFluxVoltageControl2.Location = new System.Drawing.Point(43, 93);
-            this.nFluxVoltageControl2.Margin = new System.Windows.Forms.Padding(0);
-            this.nFluxVoltageControl2.Name = "nFluxVoltageControl2";
-            this.nFluxVoltageControl2.Number = "2";
-            this.nFluxVoltageControl2.O2Level = 0F;
-            this.nFluxVoltageControl2.PSASwingTime = 0;
-            this.nFluxVoltageControl2.Size = new System.Drawing.Size(687, 28);
-            this.nFluxVoltageControl2.TabIndex = 1;
-            this.nFluxVoltageControl2.Use = false;
-            // 
-            // nFluxVoltageControl1
-            // 
-            this.nFluxVoltageControl1.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.nFluxVoltageControl1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.nFluxVoltageControl1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.nFluxVoltageControl1.CycleTime = new decimal(new int[] {
-            0,
-            0,
-            0,
-            0});
-            this.nFluxVoltageControl1.Flux = 0F;
-            this.nFluxVoltageControl1.Flux1 = "";
-            this.nFluxVoltageControl1.Flux2 = "";
-            this.nFluxVoltageControl1.Location = new System.Drawing.Point(43, 64);
-            this.nFluxVoltageControl1.Margin = new System.Windows.Forms.Padding(0);
-            this.nFluxVoltageControl1.Name = "nFluxVoltageControl1";
-            this.nFluxVoltageControl1.Number = "1";
-            this.nFluxVoltageControl1.O2Level = 0F;
-            this.nFluxVoltageControl1.PSASwingTime = 0;
-            this.nFluxVoltageControl1.Size = new System.Drawing.Size(687, 28);
-            this.nFluxVoltageControl1.TabIndex = 0;
-            this.nFluxVoltageControl1.Use = false;
-            // 
-            // chkUseEcMonitorMotors
-            // 
-            this.chkUseEcMonitorMotors.BackColor = System.Drawing.Color.Transparent;
-            this.chkUseEcMonitorMotors.Checked = false;
-            this.chkUseEcMonitorMotors.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkUseEcMonitorMotors.Location = new System.Drawing.Point(371, 480);
-            this.chkUseEcMonitorMotors.Margin = new System.Windows.Forms.Padding(0);
-            this.chkUseEcMonitorMotors.Name = "chkUseEcMonitorMotors";
-            this.chkUseEcMonitorMotors.Size = new System.Drawing.Size(372, 30);
-            this.chkUseEcMonitorMotors.TabIndex = 32;
-            this.chkUseEcMonitorMotors.Title = "Use [EC Monitor - Motors]";
-            // 
-            // uiOpt_Chk_UseSecondLogInterval
-            // 
-            this.uiOpt_Chk_UseSecondLogInterval.BackColor = System.Drawing.Color.Transparent;
-            this.uiOpt_Chk_UseSecondLogInterval.Checked = false;
-            this.uiOpt_Chk_UseSecondLogInterval.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiOpt_Chk_UseSecondLogInterval.Location = new System.Drawing.Point(0, 180);
-            this.uiOpt_Chk_UseSecondLogInterval.Margin = new System.Windows.Forms.Padding(0);
-            this.uiOpt_Chk_UseSecondLogInterval.Name = "uiOpt_Chk_UseSecondLogInterval";
-            this.uiOpt_Chk_UseSecondLogInterval.Size = new System.Drawing.Size(371, 30);
-            this.uiOpt_Chk_UseSecondLogInterval.TabIndex = 7;
-            this.uiOpt_Chk_UseSecondLogInterval.Title = "Use Second Log Interval";
-            // 
-            // uiOpt_Chk_NewHanyoungController
-            // 
-            this.uiOpt_Chk_NewHanyoungController.BackColor = System.Drawing.Color.Transparent;
-            this.uiOpt_Chk_NewHanyoungController.Checked = false;
-            this.uiOpt_Chk_NewHanyoungController.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiOpt_Chk_NewHanyoungController.Location = new System.Drawing.Point(0, 150);
-            this.uiOpt_Chk_NewHanyoungController.Margin = new System.Windows.Forms.Padding(0);
-            this.uiOpt_Chk_NewHanyoungController.Name = "uiOpt_Chk_NewHanyoungController";
-            this.uiOpt_Chk_NewHanyoungController.Size = new System.Drawing.Size(371, 30);
-            this.uiOpt_Chk_NewHanyoungController.TabIndex = 6;
-            this.uiOpt_Chk_NewHanyoungController.Title = "Use New Hanyoung Controller";
-            // 
-            // uiOpt_Cbx_EachTmpErr
-            // 
-            this.uiOpt_Cbx_EachTmpErr.BackColor = System.Drawing.Color.Transparent;
-            this.uiOpt_Cbx_EachTmpErr.Checked = false;
-            this.uiOpt_Cbx_EachTmpErr.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiOpt_Cbx_EachTmpErr.Location = new System.Drawing.Point(0, 0);
-            this.uiOpt_Cbx_EachTmpErr.Margin = new System.Windows.Forms.Padding(0);
-            this.uiOpt_Cbx_EachTmpErr.Name = "uiOpt_Cbx_EachTmpErr";
-            this.uiOpt_Cbx_EachTmpErr.Size = new System.Drawing.Size(371, 30);
-            this.uiOpt_Cbx_EachTmpErr.TabIndex = 0;
-            this.uiOpt_Cbx_EachTmpErr.Title = "Use Each Temperature Error and Warning Setup";
-            // 
-            // uiOpt_Cbx_UseDigitTmp
-            // 
-            this.uiOpt_Cbx_UseDigitTmp.BackColor = System.Drawing.Color.Transparent;
-            this.uiOpt_Cbx_UseDigitTmp.Checked = false;
-            this.uiOpt_Cbx_UseDigitTmp.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiOpt_Cbx_UseDigitTmp.Location = new System.Drawing.Point(0, 30);
-            this.uiOpt_Cbx_UseDigitTmp.Margin = new System.Windows.Forms.Padding(0);
-            this.uiOpt_Cbx_UseDigitTmp.Name = "uiOpt_Cbx_UseDigitTmp";
-            this.uiOpt_Cbx_UseDigitTmp.Size = new System.Drawing.Size(371, 30);
-            this.uiOpt_Cbx_UseDigitTmp.TabIndex = 2;
-            this.uiOpt_Cbx_UseDigitTmp.Title = "Use Temperature with decimal point";
-            // 
-            // uiOpt_Cbx_UseDigitBms
-            // 
-            this.uiOpt_Cbx_UseDigitBms.BackColor = System.Drawing.Color.Transparent;
-            this.uiOpt_Cbx_UseDigitBms.Checked = false;
-            this.uiOpt_Cbx_UseDigitBms.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiOpt_Cbx_UseDigitBms.Location = new System.Drawing.Point(0, 60);
-            this.uiOpt_Cbx_UseDigitBms.Margin = new System.Windows.Forms.Padding(0);
-            this.uiOpt_Cbx_UseDigitBms.Name = "uiOpt_Cbx_UseDigitBms";
-            this.uiOpt_Cbx_UseDigitBms.Size = new System.Drawing.Size(371, 30);
-            this.uiOpt_Cbx_UseDigitBms.TabIndex = 3;
-            this.uiOpt_Cbx_UseDigitBms.Title = "Use Blow Motor Speed with decimal point";
-            // 
-            // uiOpt_Cbx_UseTms
-            // 
-            this.uiOpt_Cbx_UseTms.BackColor = System.Drawing.Color.Transparent;
-            this.uiOpt_Cbx_UseTms.Checked = false;
-            this.uiOpt_Cbx_UseTms.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiOpt_Cbx_UseTms.Location = new System.Drawing.Point(0, 90);
-            this.uiOpt_Cbx_UseTms.Margin = new System.Windows.Forms.Padding(0);
-            this.uiOpt_Cbx_UseTms.Name = "uiOpt_Cbx_UseTms";
-            this.uiOpt_Cbx_UseTms.Size = new System.Drawing.Size(371, 30);
-            this.uiOpt_Cbx_UseTms.TabIndex = 4;
-            this.uiOpt_Cbx_UseTms.Title = "Use TMS (TSM Mobile Survice)";
-            // 
-            // uiOpt_Cbx_UseRms
-            // 
-            this.uiOpt_Cbx_UseRms.BackColor = System.Drawing.Color.Transparent;
-            this.uiOpt_Cbx_UseRms.Checked = false;
-            this.uiOpt_Cbx_UseRms.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiOpt_Cbx_UseRms.Location = new System.Drawing.Point(0, 120);
-            this.uiOpt_Cbx_UseRms.Margin = new System.Windows.Forms.Padding(0);
-            this.uiOpt_Cbx_UseRms.Name = "uiOpt_Cbx_UseRms";
-            this.uiOpt_Cbx_UseRms.Size = new System.Drawing.Size(371, 30);
-            this.uiOpt_Cbx_UseRms.TabIndex = 5;
-            this.uiOpt_Cbx_UseRms.Title = "Use ITRMS (Reflow Monitoring Survice)";
-            // 
-            // uiChkTestModeUsed
-            // 
-            this.uiChkTestModeUsed.BackColor = System.Drawing.Color.Transparent;
-            this.uiChkTestModeUsed.Checked = false;
-            this.uiChkTestModeUsed.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiChkTestModeUsed.Location = new System.Drawing.Point(371, 0);
-            this.uiChkTestModeUsed.Margin = new System.Windows.Forms.Padding(0);
-            this.uiChkTestModeUsed.Name = "uiChkTestModeUsed";
-            this.uiChkTestModeUsed.Size = new System.Drawing.Size(372, 30);
-            this.uiChkTestModeUsed.TabIndex = 8;
-            this.uiChkTestModeUsed.Title = "Use Test Mode";
-            // 
-            // uiChkILNBUsed
-            // 
-            this.uiChkILNBUsed.BackColor = System.Drawing.Color.Transparent;
-            this.uiChkILNBUsed.Checked = false;
-            this.uiChkILNBUsed.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiChkILNBUsed.Location = new System.Drawing.Point(0, 210);
-            this.uiChkILNBUsed.Margin = new System.Windows.Forms.Padding(0);
-            this.uiChkILNBUsed.Name = "uiChkILNBUsed";
-            this.uiChkILNBUsed.Size = new System.Drawing.Size(371, 30);
-            this.uiChkILNBUsed.TabIndex = 10;
-            this.uiChkILNBUsed.Title = "Use iLNB";
-            // 
-            // uiChk_AutoAcwUsed
-            // 
-            this.uiChk_AutoAcwUsed.BackColor = System.Drawing.Color.Transparent;
-            this.uiChk_AutoAcwUsed.Checked = false;
-            this.uiChk_AutoAcwUsed.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiChk_AutoAcwUsed.Location = new System.Drawing.Point(371, 30);
-            this.uiChk_AutoAcwUsed.Margin = new System.Windows.Forms.Padding(0);
-            this.uiChk_AutoAcwUsed.Name = "uiChk_AutoAcwUsed";
-            this.uiChk_AutoAcwUsed.Size = new System.Drawing.Size(372, 30);
-            this.uiChk_AutoAcwUsed.TabIndex = 12;
-            this.uiChk_AutoAcwUsed.Title = "Use Auto Control of Anti Conveyor Width";
-            // 
-            // uiChk_EnableRSMS
-            // 
-            this.uiChk_EnableRSMS.BackColor = System.Drawing.Color.Transparent;
-            this.uiChk_EnableRSMS.Checked = false;
-            this.uiChk_EnableRSMS.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiChk_EnableRSMS.Location = new System.Drawing.Point(0, 240);
-            this.uiChk_EnableRSMS.Margin = new System.Windows.Forms.Padding(0);
-            this.uiChk_EnableRSMS.Name = "uiChk_EnableRSMS";
-            this.uiChk_EnableRSMS.Size = new System.Drawing.Size(371, 30);
-            this.uiChk_EnableRSMS.TabIndex = 18;
-            this.uiChk_EnableRSMS.Title = "Use TSM Suction Monitor";
-            // 
-            // uiChk_Options_OnlyUse1stCoolZone
-            // 
-            this.uiChk_Options_OnlyUse1stCoolZone.BackColor = System.Drawing.Color.Transparent;
-            this.uiChk_Options_OnlyUse1stCoolZone.Checked = false;
-            this.uiChk_Options_OnlyUse1stCoolZone.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiChk_Options_OnlyUse1stCoolZone.Location = new System.Drawing.Point(0, 270);
-            this.uiChk_Options_OnlyUse1stCoolZone.Margin = new System.Windows.Forms.Padding(0);
-            this.uiChk_Options_OnlyUse1stCoolZone.Name = "uiChk_Options_OnlyUse1stCoolZone";
-            this.uiChk_Options_OnlyUse1stCoolZone.Size = new System.Drawing.Size(371, 30);
-            this.uiChk_Options_OnlyUse1stCoolZone.TabIndex = 19;
-            this.uiChk_Options_OnlyUse1stCoolZone.Title = "Use Only 1 Cool Zone";
-            // 
-            // uiChk_Options_HideEntranceZone
-            // 
-            this.uiChk_Options_HideEntranceZone.BackColor = System.Drawing.Color.Transparent;
-            this.uiChk_Options_HideEntranceZone.Checked = false;
-            this.uiChk_Options_HideEntranceZone.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiChk_Options_HideEntranceZone.Location = new System.Drawing.Point(0, 300);
-            this.uiChk_Options_HideEntranceZone.Margin = new System.Windows.Forms.Padding(0);
-            this.uiChk_Options_HideEntranceZone.Name = "uiChk_Options_HideEntranceZone";
-            this.uiChk_Options_HideEntranceZone.Size = new System.Drawing.Size(371, 30);
-            this.uiChk_Options_HideEntranceZone.TabIndex = 20;
-            this.uiChk_Options_HideEntranceZone.Title = "Hide Entrance Zone";
-            // 
-            // uiChk_Options_HideCoolZone
-            // 
-            this.uiChk_Options_HideCoolZone.BackColor = System.Drawing.Color.Transparent;
-            this.uiChk_Options_HideCoolZone.Checked = false;
-            this.uiChk_Options_HideCoolZone.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiChk_Options_HideCoolZone.Location = new System.Drawing.Point(0, 330);
-            this.uiChk_Options_HideCoolZone.Margin = new System.Windows.Forms.Padding(0);
-            this.uiChk_Options_HideCoolZone.Name = "uiChk_Options_HideCoolZone";
-            this.uiChk_Options_HideCoolZone.Size = new System.Drawing.Size(371, 30);
-            this.uiChk_Options_HideCoolZone.TabIndex = 21;
-            this.uiChk_Options_HideCoolZone.Title = "Hide Cool Zone";
-            // 
-            // uiChk_Options_UseSuction
-            // 
-            this.uiChk_Options_UseSuction.BackColor = System.Drawing.Color.Transparent;
-            this.uiChk_Options_UseSuction.Checked = false;
-            this.uiChk_Options_UseSuction.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiChk_Options_UseSuction.Location = new System.Drawing.Point(0, 360);
-            this.uiChk_Options_UseSuction.Margin = new System.Windows.Forms.Padding(0);
-            this.uiChk_Options_UseSuction.Name = "uiChk_Options_UseSuction";
-            this.uiChk_Options_UseSuction.Size = new System.Drawing.Size(371, 30);
-            this.uiChk_Options_UseSuction.TabIndex = 22;
-            this.uiChk_Options_UseSuction.Title = "Use RTSM Link";
-            // 
-            // uiChk_Options_UseAutoRemovePcbIcon
-            // 
-            this.uiChk_Options_UseAutoRemovePcbIcon.BackColor = System.Drawing.Color.Transparent;
-            this.uiChk_Options_UseAutoRemovePcbIcon.Checked = false;
-            this.uiChk_Options_UseAutoRemovePcbIcon.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiChk_Options_UseAutoRemovePcbIcon.Location = new System.Drawing.Point(0, 390);
-            this.uiChk_Options_UseAutoRemovePcbIcon.Margin = new System.Windows.Forms.Padding(0);
-            this.uiChk_Options_UseAutoRemovePcbIcon.Name = "uiChk_Options_UseAutoRemovePcbIcon";
-            this.uiChk_Options_UseAutoRemovePcbIcon.Size = new System.Drawing.Size(371, 30);
-            this.uiChk_Options_UseAutoRemovePcbIcon.TabIndex = 23;
-            this.uiChk_Options_UseAutoRemovePcbIcon.Title = "Use Auto Remove PCB Icon";
-            // 
-            // uiChk_Options_UseBarcodeSystem
-            // 
-            this.uiChk_Options_UseBarcodeSystem.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.uiChk_Options_UseBarcodeSystem.BackColor = System.Drawing.Color.Transparent;
-            this.uiChk_Options_UseBarcodeSystem.Checked = false;
-            this.uiChk_Options_UseBarcodeSystem.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiChk_Options_UseBarcodeSystem.Location = new System.Drawing.Point(0, 450);
-            this.uiChk_Options_UseBarcodeSystem.Margin = new System.Windows.Forms.Padding(0);
-            this.uiChk_Options_UseBarcodeSystem.Name = "uiChk_Options_UseBarcodeSystem";
-            this.uiChk_Options_UseBarcodeSystem.Size = new System.Drawing.Size(371, 30);
-            this.uiChk_Options_UseBarcodeSystem.TabIndex = 23;
-            this.uiChk_Options_UseBarcodeSystem.Title = "Use Barcode System";
-            // 
-            // uiChk_Options_UseFloatPointForN2
-            // 
-            this.uiChk_Options_UseFloatPointForN2.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.uiChk_Options_UseFloatPointForN2.BackColor = System.Drawing.Color.Transparent;
-            this.uiChk_Options_UseFloatPointForN2.Checked = false;
-            this.uiChk_Options_UseFloatPointForN2.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiChk_Options_UseFloatPointForN2.Location = new System.Drawing.Point(0, 480);
-            this.uiChk_Options_UseFloatPointForN2.Margin = new System.Windows.Forms.Padding(0);
-            this.uiChk_Options_UseFloatPointForN2.Name = "uiChk_Options_UseFloatPointForN2";
-            this.uiChk_Options_UseFloatPointForN2.Size = new System.Drawing.Size(371, 30);
-            this.uiChk_Options_UseFloatPointForN2.TabIndex = 23;
-            this.uiChk_Options_UseFloatPointForN2.Title = "Use Float Point for N2";
-            // 
-            // uiChk_Options_UseHandScannerSystem
-            // 
-            this.uiChk_Options_UseHandScannerSystem.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.uiChk_Options_UseHandScannerSystem.BackColor = System.Drawing.Color.Transparent;
-            this.uiChk_Options_UseHandScannerSystem.Checked = false;
-            this.uiChk_Options_UseHandScannerSystem.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiChk_Options_UseHandScannerSystem.Location = new System.Drawing.Point(0, 510);
-            this.uiChk_Options_UseHandScannerSystem.Margin = new System.Windows.Forms.Padding(0);
-            this.uiChk_Options_UseHandScannerSystem.Name = "uiChk_Options_UseHandScannerSystem";
-            this.uiChk_Options_UseHandScannerSystem.Size = new System.Drawing.Size(371, 30);
-            this.uiChk_Options_UseHandScannerSystem.TabIndex = 23;
-            this.uiChk_Options_UseHandScannerSystem.Title = "Use Hand Scanner System";
-            // 
-            // opt_chkDisableAutoStopWhenPcbExists
-            // 
-            this.opt_chkDisableAutoStopWhenPcbExists.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.opt_chkDisableAutoStopWhenPcbExists.BackColor = System.Drawing.Color.Transparent;
-            this.opt_chkDisableAutoStopWhenPcbExists.Checked = false;
-            this.opt_chkDisableAutoStopWhenPcbExists.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.opt_chkDisableAutoStopWhenPcbExists.Location = new System.Drawing.Point(0, 540);
-            this.opt_chkDisableAutoStopWhenPcbExists.Margin = new System.Windows.Forms.Padding(0);
-            this.opt_chkDisableAutoStopWhenPcbExists.Name = "opt_chkDisableAutoStopWhenPcbExists";
-            this.opt_chkDisableAutoStopWhenPcbExists.Size = new System.Drawing.Size(371, 30);
-            this.opt_chkDisableAutoStopWhenPcbExists.TabIndex = 23;
-            this.opt_chkDisableAutoStopWhenPcbExists.Title = "Disable Auto Stop When PCB Exists";
-            // 
-            // chkSleepModeEnabled
-            // 
-            this.chkSleepModeEnabled.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.chkSleepModeEnabled.BackColor = System.Drawing.Color.Transparent;
-            this.chkSleepModeEnabled.Checked = false;
-            this.chkSleepModeEnabled.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkSleepModeEnabled.Location = new System.Drawing.Point(0, 570);
-            this.chkSleepModeEnabled.Margin = new System.Windows.Forms.Padding(0);
-            this.chkSleepModeEnabled.Name = "chkSleepModeEnabled";
-            this.chkSleepModeEnabled.Size = new System.Drawing.Size(371, 30);
-            this.chkSleepModeEnabled.TabIndex = 23;
-            this.chkSleepModeEnabled.Title = "Sleep Mode Enabled";
-            // 
-            // chkEnabledFlashingUI
-            // 
-            this.chkEnabledFlashingUI.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.chkEnabledFlashingUI.BackColor = System.Drawing.Color.Transparent;
-            this.chkEnabledFlashingUI.Checked = false;
-            this.chkEnabledFlashingUI.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkEnabledFlashingUI.Location = new System.Drawing.Point(371, 120);
-            this.chkEnabledFlashingUI.Margin = new System.Windows.Forms.Padding(0);
-            this.chkEnabledFlashingUI.Name = "chkEnabledFlashingUI";
-            this.chkEnabledFlashingUI.Size = new System.Drawing.Size(372, 30);
-            this.chkEnabledFlashingUI.TabIndex = 23;
-            this.chkEnabledFlashingUI.Title = "Flashing UI Enabled";
-            // 
-            // chkEnabledDiaplayOutOfRange
-            // 
-            this.chkEnabledDiaplayOutOfRange.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.chkEnabledDiaplayOutOfRange.BackColor = System.Drawing.Color.Transparent;
-            this.chkEnabledDiaplayOutOfRange.Checked = false;
-            this.chkEnabledDiaplayOutOfRange.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkEnabledDiaplayOutOfRange.Location = new System.Drawing.Point(371, 150);
-            this.chkEnabledDiaplayOutOfRange.Margin = new System.Windows.Forms.Padding(0);
-            this.chkEnabledDiaplayOutOfRange.Name = "chkEnabledDiaplayOutOfRange";
-            this.chkEnabledDiaplayOutOfRange.Size = new System.Drawing.Size(372, 30);
-            this.chkEnabledDiaplayOutOfRange.TabIndex = 23;
-            this.chkEnabledDiaplayOutOfRange.Title = "Use the display of the out of range";
-            // 
-            // chkEnableDisplay_SMEMA
-            // 
-            this.chkEnableDisplay_SMEMA.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.chkEnableDisplay_SMEMA.BackColor = System.Drawing.Color.Transparent;
-            this.chkEnableDisplay_SMEMA.Checked = false;
-            this.chkEnableDisplay_SMEMA.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkEnableDisplay_SMEMA.Location = new System.Drawing.Point(371, 180);
-            this.chkEnableDisplay_SMEMA.Margin = new System.Windows.Forms.Padding(0);
-            this.chkEnableDisplay_SMEMA.Name = "chkEnableDisplay_SMEMA";
-            this.chkEnableDisplay_SMEMA.Size = new System.Drawing.Size(372, 30);
-            this.chkEnableDisplay_SMEMA.TabIndex = 23;
-            this.chkEnableDisplay_SMEMA.Title = "Use the display of SMEMA";
-            // 
-            // chkEnableDisplay_TC
-            // 
-            this.chkEnableDisplay_TC.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.chkEnableDisplay_TC.BackColor = System.Drawing.Color.Transparent;
-            this.chkEnableDisplay_TC.Checked = false;
-            this.chkEnableDisplay_TC.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkEnableDisplay_TC.Location = new System.Drawing.Point(371, 210);
-            this.chkEnableDisplay_TC.Margin = new System.Windows.Forms.Padding(0);
-            this.chkEnableDisplay_TC.Name = "chkEnableDisplay_TC";
-            this.chkEnableDisplay_TC.Size = new System.Drawing.Size(372, 30);
-            this.chkEnableDisplay_TC.TabIndex = 23;
-            this.chkEnableDisplay_TC.Title = "Use the display of the TC stabilization";
-            // 
-            // chkEnableDisplay_N2
-            // 
-            this.chkEnableDisplay_N2.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.chkEnableDisplay_N2.BackColor = System.Drawing.Color.Transparent;
-            this.chkEnableDisplay_N2.Checked = false;
-            this.chkEnableDisplay_N2.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkEnableDisplay_N2.Location = new System.Drawing.Point(371, 240);
-            this.chkEnableDisplay_N2.Margin = new System.Windows.Forms.Padding(0);
-            this.chkEnableDisplay_N2.Name = "chkEnableDisplay_N2";
-            this.chkEnableDisplay_N2.Size = new System.Drawing.Size(372, 30);
-            this.chkEnableDisplay_N2.TabIndex = 23;
-            this.chkEnableDisplay_N2.Title = "Use the display of the N2 stabilization";
-            // 
-            // chkUseRPMS
-            // 
-            this.chkUseRPMS.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.chkUseRPMS.BackColor = System.Drawing.Color.Transparent;
-            this.chkUseRPMS.Checked = false;
-            this.chkUseRPMS.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkUseRPMS.Location = new System.Drawing.Point(371, 270);
-            this.chkUseRPMS.Margin = new System.Windows.Forms.Padding(0);
-            this.chkUseRPMS.Name = "chkUseRPMS";
-            this.chkUseRPMS.Size = new System.Drawing.Size(372, 30);
-            this.chkUseRPMS.TabIndex = 23;
-            this.chkUseRPMS.Title = "Use RPMS";
-            // 
-            // chkHoMonitor
-            // 
-            this.chkHoMonitor.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.chkHoMonitor.BackColor = System.Drawing.Color.Transparent;
-            this.chkHoMonitor.Checked = false;
-            this.chkHoMonitor.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkHoMonitor.Location = new System.Drawing.Point(371, 300);
-            this.chkHoMonitor.Margin = new System.Windows.Forms.Padding(0);
-            this.chkHoMonitor.Name = "chkHoMonitor";
-            this.chkHoMonitor.Size = new System.Drawing.Size(372, 30);
-            this.chkHoMonitor.TabIndex = 23;
-            this.chkHoMonitor.Title = "Use Heater Output Monitor";
-            // 
-            // chkNoneBlinkMode
-            // 
-            this.chkNoneBlinkMode.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.chkNoneBlinkMode.BackColor = System.Drawing.Color.Transparent;
-            this.chkNoneBlinkMode.Checked = false;
-            this.chkNoneBlinkMode.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkNoneBlinkMode.Location = new System.Drawing.Point(371, 330);
-            this.chkNoneBlinkMode.Margin = new System.Windows.Forms.Padding(0);
-            this.chkNoneBlinkMode.Name = "chkNoneBlinkMode";
-            this.chkNoneBlinkMode.Size = new System.Drawing.Size(372, 30);
-            this.chkNoneBlinkMode.TabIndex = 23;
-            this.chkNoneBlinkMode.Title = "Use Samsung Tower Lamp";
-            // 
-            // ChkUseMonitoringOfFmsCirculationTemperature
-            // 
-            this.ChkUseMonitoringOfFmsCirculationTemperature.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.ChkUseMonitoringOfFmsCirculationTemperature.BackColor = System.Drawing.Color.Transparent;
-            this.ChkUseMonitoringOfFmsCirculationTemperature.Checked = false;
-            this.ChkUseMonitoringOfFmsCirculationTemperature.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.ChkUseMonitoringOfFmsCirculationTemperature.Location = new System.Drawing.Point(0, 600);
-            this.ChkUseMonitoringOfFmsCirculationTemperature.Margin = new System.Windows.Forms.Padding(0);
-            this.ChkUseMonitoringOfFmsCirculationTemperature.Name = "ChkUseMonitoringOfFmsCirculationTemperature";
-            this.ChkUseMonitoringOfFmsCirculationTemperature.Size = new System.Drawing.Size(371, 30);
-            this.ChkUseMonitoringOfFmsCirculationTemperature.TabIndex = 23;
-            this.ChkUseMonitoringOfFmsCirculationTemperature.Title = "Use Monitoring of FMS Circulation Temperature";
-            // 
-            // ChkNewPcbDropSettingsUsed
-            // 
-            this.ChkNewPcbDropSettingsUsed.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.ChkNewPcbDropSettingsUsed.BackColor = System.Drawing.Color.Transparent;
-            this.ChkNewPcbDropSettingsUsed.Checked = false;
-            this.ChkNewPcbDropSettingsUsed.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.ChkNewPcbDropSettingsUsed.Location = new System.Drawing.Point(371, 540);
-            this.ChkNewPcbDropSettingsUsed.Margin = new System.Windows.Forms.Padding(0);
-            this.ChkNewPcbDropSettingsUsed.Name = "ChkNewPcbDropSettingsUsed";
-            this.ChkNewPcbDropSettingsUsed.Size = new System.Drawing.Size(372, 30);
-            this.ChkNewPcbDropSettingsUsed.TabIndex = 23;
-            this.ChkNewPcbDropSettingsUsed.Title = "Use New PCB Drop Settings";
-            // 
-            // chkUseTurningOffTowerLampInManualMode
-            // 
-            this.chkUseTurningOffTowerLampInManualMode.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.chkUseTurningOffTowerLampInManualMode.BackColor = System.Drawing.Color.Transparent;
-            this.chkUseTurningOffTowerLampInManualMode.Checked = false;
-            this.chkUseTurningOffTowerLampInManualMode.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkUseTurningOffTowerLampInManualMode.Location = new System.Drawing.Point(371, 360);
-            this.chkUseTurningOffTowerLampInManualMode.Margin = new System.Windows.Forms.Padding(0);
-            this.chkUseTurningOffTowerLampInManualMode.Name = "chkUseTurningOffTowerLampInManualMode";
-            this.chkUseTurningOffTowerLampInManualMode.Size = new System.Drawing.Size(372, 30);
-            this.chkUseTurningOffTowerLampInManualMode.TabIndex = 23;
-            this.chkUseTurningOffTowerLampInManualMode.Title = "Use turning off tower lamp in manual mode";
-            // 
-            // chkShowBigPcbIcon
-            // 
-            this.chkShowBigPcbIcon.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.chkShowBigPcbIcon.BackColor = System.Drawing.Color.Transparent;
-            this.chkShowBigPcbIcon.Checked = false;
-            this.chkShowBigPcbIcon.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkShowBigPcbIcon.Location = new System.Drawing.Point(371, 630);
-            this.chkShowBigPcbIcon.Margin = new System.Windows.Forms.Padding(0);
-            this.chkShowBigPcbIcon.Name = "chkShowBigPcbIcon";
-            this.chkShowBigPcbIcon.Size = new System.Drawing.Size(372, 30);
-            this.chkShowBigPcbIcon.TabIndex = 23;
-            this.chkShowBigPcbIcon.Title = "Show Big Pcb Icon";
-            // 
-            // chkUseAlarmLevels2
-            // 
-            this.chkUseAlarmLevels2.BackColor = System.Drawing.Color.Transparent;
-            this.chkUseAlarmLevels2.Checked = false;
-            this.chkUseAlarmLevels2.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkUseAlarmLevels2.Font = new System.Drawing.Font("맑은 고딕", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
-            this.chkUseAlarmLevels2.Location = new System.Drawing.Point(371, 570);
-            this.chkUseAlarmLevels2.Margin = new System.Windows.Forms.Padding(0);
-            this.chkUseAlarmLevels2.Name = "chkUseAlarmLevels2";
-            this.chkUseAlarmLevels2.Size = new System.Drawing.Size(372, 30);
-            this.chkUseAlarmLevels2.TabIndex = 27;
-            this.chkUseAlarmLevels2.Title = "Use Alarm Levels 2";
-            // 
-            // chkUseDebugLog
-            // 
-            this.chkUseDebugLog.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.chkUseDebugLog.BackColor = System.Drawing.Color.Transparent;
-            this.chkUseDebugLog.Checked = false;
-            this.chkUseDebugLog.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkUseDebugLog.Location = new System.Drawing.Point(371, 390);
-            this.chkUseDebugLog.Margin = new System.Windows.Forms.Padding(0);
-            this.chkUseDebugLog.Name = "chkUseDebugLog";
-            this.chkUseDebugLog.Size = new System.Drawing.Size(372, 30);
-            this.chkUseDebugLog.TabIndex = 23;
-            this.chkUseDebugLog.Title = "Use Debug Log";
-            // 
-            // chkUseFamecsAutoCvwChange
-            // 
-            this.chkUseFamecsAutoCvwChange.BackColor = System.Drawing.Color.Transparent;
-            this.chkUseFamecsAutoCvwChange.Checked = false;
-            this.chkUseFamecsAutoCvwChange.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkUseFamecsAutoCvwChange.Location = new System.Drawing.Point(0, 420);
-            this.chkUseFamecsAutoCvwChange.Margin = new System.Windows.Forms.Padding(0);
-            this.chkUseFamecsAutoCvwChange.Name = "chkUseFamecsAutoCvwChange";
-            this.chkUseFamecsAutoCvwChange.Size = new System.Drawing.Size(371, 30);
-            this.chkUseFamecsAutoCvwChange.TabIndex = 23;
-            this.chkUseFamecsAutoCvwChange.Title = "Use [FAMECS Auto CVW Change]";
-            // 
-            // chkUseVerifyCvs
-            // 
-            this.chkUseVerifyCvs.BackColor = System.Drawing.Color.Transparent;
-            this.chkUseVerifyCvs.Checked = false;
-            this.chkUseVerifyCvs.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkUseVerifyCvs.Location = new System.Drawing.Point(371, 420);
-            this.chkUseVerifyCvs.Margin = new System.Windows.Forms.Padding(0);
-            this.chkUseVerifyCvs.Name = "chkUseVerifyCvs";
-            this.chkUseVerifyCvs.Size = new System.Drawing.Size(372, 30);
-            this.chkUseVerifyCvs.TabIndex = 29;
-            this.chkUseVerifyCvs.Title = "Use [Verify Conveyor Speed]";
-            // 
-            // chkUseEcMonitorHeaters
-            // 
-            this.chkUseEcMonitorHeaters.BackColor = System.Drawing.Color.Transparent;
-            this.chkUseEcMonitorHeaters.Checked = false;
-            this.chkUseEcMonitorHeaters.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkUseEcMonitorHeaters.Location = new System.Drawing.Point(371, 450);
-            this.chkUseEcMonitorHeaters.Margin = new System.Windows.Forms.Padding(0);
-            this.chkUseEcMonitorHeaters.Name = "chkUseEcMonitorHeaters";
-            this.chkUseEcMonitorHeaters.Size = new System.Drawing.Size(372, 30);
-            this.chkUseEcMonitorHeaters.TabIndex = 30;
-            this.chkUseEcMonitorHeaters.Title = "Use [EC Monitor - Heaters]";
-            // 
-            // uiChkOpt_UseYokokwaN2Ctrl
-            // 
-            this.uiChkOpt_UseYokokwaN2Ctrl.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.uiChkOpt_UseYokokwaN2Ctrl.BackColor = System.Drawing.Color.Transparent;
-            this.uiChkOpt_UseYokokwaN2Ctrl.Checked = false;
-            this.uiChkOpt_UseYokokwaN2Ctrl.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiChkOpt_UseYokokwaN2Ctrl.Location = new System.Drawing.Point(371, 510);
-            this.uiChkOpt_UseYokokwaN2Ctrl.Margin = new System.Windows.Forms.Padding(0);
-            this.uiChkOpt_UseYokokwaN2Ctrl.Name = "uiChkOpt_UseYokokwaN2Ctrl";
-            this.uiChkOpt_UseYokokwaN2Ctrl.Size = new System.Drawing.Size(372, 30);
-            this.uiChkOpt_UseYokokwaN2Ctrl.TabIndex = 23;
-            this.uiChkOpt_UseYokokwaN2Ctrl.Title = "Use Yokokawa N2 Controller";
-            // 
-            // ChkLockSequentialStartupSetting
-            // 
-            this.ChkLockSequentialStartupSetting.BackColor = System.Drawing.Color.Transparent;
-            this.ChkLockSequentialStartupSetting.Checked = false;
-            this.ChkLockSequentialStartupSetting.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.ChkLockSequentialStartupSetting.Location = new System.Drawing.Point(0, 210);
-            this.ChkLockSequentialStartupSetting.Margin = new System.Windows.Forms.Padding(0);
-            this.ChkLockSequentialStartupSetting.Name = "ChkLockSequentialStartupSetting";
-            this.ChkLockSequentialStartupSetting.Size = new System.Drawing.Size(371, 30);
-            this.ChkLockSequentialStartupSetting.TabIndex = 31;
-            this.ChkLockSequentialStartupSetting.Title = "Lock Sequential Startup Setting";
-            // 
-            // chkUseRppmConnectAlarmTimer
-            // 
-            this.chkUseRppmConnectAlarmTimer.BackColor = System.Drawing.Color.Transparent;
-            this.chkUseRppmConnectAlarmTimer.Checked = false;
-            this.chkUseRppmConnectAlarmTimer.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkUseRppmConnectAlarmTimer.Location = new System.Drawing.Point(0, 90);
-            this.chkUseRppmConnectAlarmTimer.Margin = new System.Windows.Forms.Padding(0);
-            this.chkUseRppmConnectAlarmTimer.Name = "chkUseRppmConnectAlarmTimer";
-            this.chkUseRppmConnectAlarmTimer.Size = new System.Drawing.Size(371, 30);
-            this.chkUseRppmConnectAlarmTimer.TabIndex = 3;
-            this.chkUseRppmConnectAlarmTimer.Title = "Use RPPM Connect Alarm Timer";
-            // 
-            // chkUseRtpmConnectAlarmTimer
-            // 
-            this.chkUseRtpmConnectAlarmTimer.BackColor = System.Drawing.Color.Transparent;
-            this.chkUseRtpmConnectAlarmTimer.Checked = false;
-            this.chkUseRtpmConnectAlarmTimer.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkUseRtpmConnectAlarmTimer.Location = new System.Drawing.Point(0, 60);
-            this.chkUseRtpmConnectAlarmTimer.Margin = new System.Windows.Forms.Padding(0);
-            this.chkUseRtpmConnectAlarmTimer.Name = "chkUseRtpmConnectAlarmTimer";
-            this.chkUseRtpmConnectAlarmTimer.Size = new System.Drawing.Size(371, 30);
-            this.chkUseRtpmConnectAlarmTimer.TabIndex = 2;
-            this.chkUseRtpmConnectAlarmTimer.Title = "Use RTPM Connect Alarm Timer";
-            // 
-            // chkAutoN2Concentration
-            // 
-            this.chkAutoN2Concentration.BackColor = System.Drawing.Color.Transparent;
-            this.chkAutoN2Concentration.Checked = false;
-            this.chkAutoN2Concentration.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkAutoN2Concentration.Location = new System.Drawing.Point(0, 0);
-            this.chkAutoN2Concentration.Margin = new System.Windows.Forms.Padding(0);
-            this.chkAutoN2Concentration.Name = "chkAutoN2Concentration";
-            this.chkAutoN2Concentration.Size = new System.Drawing.Size(371, 30);
-            this.chkAutoN2Concentration.TabIndex = 0;
-            this.chkAutoN2Concentration.Title = "Auto N2 Concentration";
-            // 
-            // chkUseEuninInterface
-            // 
-            this.chkUseEuninInterface.BackColor = System.Drawing.Color.Transparent;
-            this.chkUseEuninInterface.Checked = false;
-            this.chkUseEuninInterface.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkUseEuninInterface.Location = new System.Drawing.Point(0, 30);
-            this.chkUseEuninInterface.Margin = new System.Windows.Forms.Padding(0);
-            this.chkUseEuninInterface.Name = "chkUseEuninInterface";
-            this.chkUseEuninInterface.Size = new System.Drawing.Size(371, 30);
-            this.chkUseEuninInterface.TabIndex = 1;
-            this.chkUseEuninInterface.Title = "USE EunilInterface";
-            // 
-            // chkUseTsmStandardSecsGem
-            // 
-            this.chkUseTsmStandardSecsGem.BackColor = System.Drawing.Color.Transparent;
-            this.chkUseTsmStandardSecsGem.Checked = false;
-            this.chkUseTsmStandardSecsGem.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkUseTsmStandardSecsGem.Location = new System.Drawing.Point(0, 120);
-            this.chkUseTsmStandardSecsGem.Margin = new System.Windows.Forms.Padding(0);
-            this.chkUseTsmStandardSecsGem.Name = "chkUseTsmStandardSecsGem";
-            this.chkUseTsmStandardSecsGem.Size = new System.Drawing.Size(371, 30);
-            this.chkUseTsmStandardSecsGem.TabIndex = 4;
-            this.chkUseTsmStandardSecsGem.Title = "Use TSM Standard SECS/GEM";
-            // 
-            // chkUseNewLogRemove
-            // 
-            this.chkUseNewLogRemove.BackColor = System.Drawing.Color.Transparent;
-            this.chkUseNewLogRemove.Checked = false;
-            this.chkUseNewLogRemove.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkUseNewLogRemove.Location = new System.Drawing.Point(0, 0);
-            this.chkUseNewLogRemove.Margin = new System.Windows.Forms.Padding(0);
-            this.chkUseNewLogRemove.Name = "chkUseNewLogRemove";
-            this.chkUseNewLogRemove.Size = new System.Drawing.Size(185, 30);
-            this.chkUseNewLogRemove.TabIndex = 5;
-            this.chkUseNewLogRemove.Title = "Use Log Retention Days";
-            // 
-            // chkUseAlarmGuide
-            // 
-            this.chkUseAlarmGuide.BackColor = System.Drawing.Color.Transparent;
-            this.chkUseAlarmGuide.Checked = false;
-            this.chkUseAlarmGuide.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkUseAlarmGuide.Location = new System.Drawing.Point(0, 180);
-            this.chkUseAlarmGuide.Margin = new System.Windows.Forms.Padding(0);
-            this.chkUseAlarmGuide.Name = "chkUseAlarmGuide";
-            this.chkUseAlarmGuide.Size = new System.Drawing.Size(371, 30);
-            this.chkUseAlarmGuide.TabIndex = 30;
-            this.chkUseAlarmGuide.Title = "Use Alarm Cause and Action";
-            // 
-            // chkUseN2BalanceMode
-            // 
-            this.chkUseN2BalanceMode.BackColor = System.Drawing.Color.Transparent;
-            this.chkUseN2BalanceMode.Checked = false;
-            this.chkUseN2BalanceMode.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkUseN2BalanceMode.Location = new System.Drawing.Point(0, 240);
-            this.chkUseN2BalanceMode.Margin = new System.Windows.Forms.Padding(0);
-            this.chkUseN2BalanceMode.Name = "chkUseN2BalanceMode";
-            this.chkUseN2BalanceMode.Size = new System.Drawing.Size(371, 30);
-            this.chkUseN2BalanceMode.TabIndex = 32;
-            this.chkUseN2BalanceMode.Title = "Use N2 Balace Mode";
-            // 
-            // chkUseAutoOilLubrication
-            // 
-            this.chkUseAutoOilLubrication.BackColor = System.Drawing.Color.Transparent;
-            this.chkUseAutoOilLubrication.Checked = false;
-            this.chkUseAutoOilLubrication.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkUseAutoOilLubrication.Location = new System.Drawing.Point(0, 270);
-            this.chkUseAutoOilLubrication.Margin = new System.Windows.Forms.Padding(0);
-            this.chkUseAutoOilLubrication.Name = "chkUseAutoOilLubrication";
-            this.chkUseAutoOilLubrication.Size = new System.Drawing.Size(371, 30);
-            this.chkUseAutoOilLubrication.TabIndex = 33;
-            this.chkUseAutoOilLubrication.Title = "Use Auto Oil Lubrication";
-            // 
-            // ChkUseInterlockMessageBoxSuctionType
-            // 
-            this.ChkUseInterlockMessageBoxSuctionType.BackColor = System.Drawing.Color.Transparent;
-            this.ChkUseInterlockMessageBoxSuctionType.Checked = false;
-            this.ChkUseInterlockMessageBoxSuctionType.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.ChkUseInterlockMessageBoxSuctionType.Location = new System.Drawing.Point(0, 300);
-            this.ChkUseInterlockMessageBoxSuctionType.Margin = new System.Windows.Forms.Padding(0);
-            this.ChkUseInterlockMessageBoxSuctionType.Name = "ChkUseInterlockMessageBoxSuctionType";
-            this.ChkUseInterlockMessageBoxSuctionType.Size = new System.Drawing.Size(371, 30);
-            this.ChkUseInterlockMessageBoxSuctionType.TabIndex = 33;
-            this.ChkUseInterlockMessageBoxSuctionType.Title = "Use Interlock Message Box (Suction Type)";
             // 
             // ConfigurationDialog
             // 

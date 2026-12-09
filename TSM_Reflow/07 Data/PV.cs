@@ -1632,7 +1632,9 @@ namespace TSM_Reflow
 
     }
 
-    public partial class PV
+
+    // 변경 알림 이벤트 허브
+    public partial class PV 
     {
         public event Action<int> Acw_ValueChanged;
         public event Action<int, float, float> Tmp_ValueChanged;
@@ -1696,17 +1698,20 @@ namespace TSM_Reflow
         public event Action<float[]> TempWarningLowersChanged;
     }
 
-    public partial class PV
+
+
+    //멀티스레드 환경에서도 인스턴스가 중복 생성되지 않도록 보호
+    public partial class PV 
     {
         private static PV _rsv;
-        private static object _Lock = new object();
+        private static object _Lock = new object(); 
         public static PV Get
         {
             get
             {
                 if (_rsv == null)
                 {
-                    lock (_Lock)
+                    lock (_Lock) // lock 으로 잠금 획득, 다른 클래스에서 접근하려고 하면  false 로 접근이 안되고 기존 클래스 종료 될때 까지 PV() 객체 생성 불가함
                     {
                         _rsv = new PV();
                     }

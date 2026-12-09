@@ -3,6 +3,8 @@ using EcoScience.Model;
 using EcoScience.View;
 
 using HanYangSemiConductorVietnam;
+using IljinElectronicsIcheon.Data;
+using IljinElectronicsIcheon.Model;
 using IljinElectronicsIcheon.View;
 using INFAC;
 using LgitGwangju.Model;
@@ -20784,10 +20786,7 @@ namespace TSM_Reflow
 
                 data.UNIT = this.NitrogenUnit;
                 data.AIR = this.AirType;
-                
-                // 261208 jdh 인팩 일렉스 PPM값이 PV값이 아니라 SV값으로 전송중인 현상 수정
-                //data.NAIR = PV.Get.AirSv.ToString();
-                data.NAIR = PV.Get.AirPv.ToString();
+                data.NAIR = PV.Get.AirSv.ToString();
 
                 data.TUIP_QTY = this.PcbInCount.ToString();
                 data.WORK_QTY = this.PcbOutCount.ToString();
@@ -33156,6 +33155,20 @@ namespace TSM_Reflow
             );
         }
 
+        private void button2_Click(object sender, EventArgs e)
+        {
+
+            if (_iljin == null)
+            {
+                IljinConfig iljinConfig = IljinConfig.Load();
+                _iljin = new IljinModel(iljinConfig);
+            }
+
+            var data = CreateWorkResultDetailInfo();
+
+            _iljin.UpdateBarcodeData("TestBarcode");
+            SaveXml("TRN I-E93M", true, data, "TestBarcode");
+        }
     }
 }
 
