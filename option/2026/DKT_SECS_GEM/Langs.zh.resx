@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="MenuTitle" xml:space="preserve"><value>SECS/GEM</value></data>
+  <data name="ShowSettings" xml:space="preserve"><value>打开设置</value></data>
+  <data name="ShowLogs" xml:space="preserve"><value>打开普通日志</value></data>
+  <data name="ShowSecsGemLogs" xml:space="preserve"><value>打开 SECS/GEM 日志</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>DKT SECS/GEM 设置</value></data>
+  <data name="SettingsConnection" xml:space="preserve"><value>HSMS 连接</value></data>
+  <data name="SettingsMonitoring" xml:space="preserve"><value>DKT 监控</value></data>
+  <data name="ModelName" xml:space="preserve"><value>型号名称</value></data>
+  <data name="CommunicationType" xml:space="preserve"><value>通信模式</value></data>
+  <data name="Active" xml:space="preserve"><value>Active</value></data>
+  <data name="Passive" xml:space="preserve"><value>Passive</value></data>
+  <data name="IpAddress" xml:space="preserve"><value>IP 地址</value></data>
+  <data name="Port" xml:space="preserve"><value>端口</value></data>
+  <data name="DeviceId" xml:space="preserve"><value>Device ID</value></data>
+  <data name="RetryCount" xml:space="preserve"><value>重试次数</value></data>
+  <data name="LinkTestInterval" xml:space="preserve"><value>Link Test 间隔（秒）</value></data>
+  <data name="PeriodicInterval" xml:space="preserve"><value>定期报告间隔（分钟）</value></data>
+  <data name="RtpmResultDirectory" xml:space="preserve"><value>RTPM 结果文件夹</value></data>
+  <data name="RtpmResultDirectoryHint" xml:space="preserve"><value>仅读取现有 RTPM 结果。</value></data>
+  <data name="RtpmResultDirectoryInvalid" xml:space="preserve"><value>请输入现有可读文件夹的完整路径。</value></data>
+  <data name="RtpmResultPathNotConfigured" xml:space="preserve"><value>请指定 RTPM 结果文件夹</value></data>
+  <data name="RtpmProfileWaiting" xml:space="preserve"><value>等待 RTPM 配方</value></data>
+  <data name="RtpmResultFileWaiting" xml:space="preserve"><value>等待已保存的 RTPM 结果</value></data>
+  <data name="RtpmResultFileInvalid" xml:space="preserve"><value>请检查 RTPM 结果文件</value></data>
+  <data name="RtpmResultReady" xml:space="preserve"><value>RTPM 结果已就绪</value></data>
+  <data name="RtpmResultReferenceChanged" xml:space="preserve"><value>配方更改后等待新结果</value></data>
+  <data name="RtpmResultBusy" xml:space="preserve"><value>等待 RTPM 文件访问</value></data>
+  <data name="RtpmResultPathMissing" xml:space="preserve"><value>请检查 RTPM 结果文件夹</value></data>
+  <data name="Apply" xml:space="preserve"><value>应用</value></data>
+  <data name="Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="ConfirmTitle" xml:space="preserve"><value>应用设置</value></data>
+  <data name="ConfirmText" xml:space="preserve"><value>保存设置并重新启动 DKT SECS/GEM？</value></data>
+  <data name="ValidationTitle" xml:space="preserve"><value>设置错误</value></data>
+  <data name="StatePassiveMode" xml:space="preserve"><value>Passive 模式</value></data>
+  <data name="StateIpPort" xml:space="preserve"><value>HSMS IP / 端口</value></data>
+  <data name="StateDeviceId" xml:space="preserve"><value>Device ID</value></data>
+  <data name="StateConnected" xml:space="preserve"><value>已连接</value></data>
+  <data name="StateEstablished" xml:space="preserve"><value>通信已建立</value></data>
+  <data name="StateControlState" xml:space="preserve"><value>控制状态</value></data>
+  <data name="StateOffline" xml:space="preserve"><value>Offline</value></data>
+  <data name="StateLocal" xml:space="preserve"><value>Local</value></data>
+  <data name="StateRestart" xml:space="preserve"><value>重新启动 [SECS/GEM]</value></data>
+</root>

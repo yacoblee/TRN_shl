@@ -1,0 +1,3432 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MT0000" xml:space="preserve">
+    <value>Thông điệp bảo trì (Đơn vị tính: Giờ)</value>
+  </data>
+  <data name="MT0001" xml:space="preserve">
+    <value>Thông điệp bảo trì (Đơn vị tính: Giờ)</value>
+  </data>
+  <data name="MT0002" xml:space="preserve">
+    <value>Thông điệp bảo trì (Đơn vị tính: Giờ)</value>
+  </data>
+  <data name="MT0003" xml:space="preserve">
+    <value>Thông điệp bảo trì (Đơn vị tính: Giờ)</value>
+  </data>
+  <data name="MT0004" xml:space="preserve">
+    <value>Thông điệp bảo trì (Đơn vị tính: Giờ)</value>
+  </data>
+  <data name="MT0005" xml:space="preserve">
+    <value>Thông điệp bảo trì (Đơn vị tính: Giờ)</value>
+  </data>
+  <data name="MT0006" xml:space="preserve">
+    <value>Thông điệp bảo trì (Đơn vị tính: Giờ)</value>
+  </data>
+  <data name="MT0007" xml:space="preserve">
+    <value>Thông điệp bảo trì (Đơn vị tính: Giờ)</value>
+  </data>
+  <data name="MT0008" xml:space="preserve">
+    <value>Thông điệp bảo trì (Đơn vị tính: Giờ)</value>
+  </data>
+  <data name="MT0009" xml:space="preserve">
+    <value>Thông điệp bảo trì (Đơn vị tính: Giờ)</value>
+  </data>
+  <data name="MENU_LOGIN" xml:space="preserve">
+    <value>Đăng xuất</value>
+  </data>
+  <data name="MENU_LOGOUT" xml:space="preserve">
+    <value>Nhật ký</value>
+  </data>
+  <data name="MENU_FILE" xml:space="preserve">
+    <value>Tệp(&amp;F)</value>
+  </data>
+  <data name="MENU_FILE_OPEN" xml:space="preserve">
+    <value>Mở(&amp;O)</value>
+  </data>
+  <data name="MENU_FILE_SAVE_AS" xml:space="preserve">
+    <value>Lưu với tên khác(&amp;A)</value>
+  </data>
+  <data name="MENU_FILE_EDIT" xml:space="preserve">
+    <value>Sửa(&amp;E)</value>
+  </data>
+  <data name="MENU_FILE_DELETE" xml:space="preserve">
+    <value>Xóa(&amp;D)</value>
+  </data>
+  <data name="MENU_FILE_EXIT" xml:space="preserve">
+    <value>Tắt máy</value>
+  </data>
+  <data name="MENU_RUN" xml:space="preserve">
+    <value>Chạy(&amp;R)</value>
+  </data>
+  <data name="MENU_RUN_AUTO" xml:space="preserve">
+    <value>hoạt động tự động</value>
+  </data>
+  <data name="MENU_RUN_AUTO_STOP" xml:space="preserve">
+    <value>Tự động dừng</value>
+  </data>
+  <data name="MENU_RUN_MANUNAL" xml:space="preserve">
+    <value>Thủ công</value>
+  </data>
+  <data name="MENU_RUN_CLEAN" xml:space="preserve">
+    <value>Làm sạch</value>
+  </data>
+  <data name="MENU_RUN_BYPASS" xml:space="preserve">
+    <value>Bỏ qua</value>
+  </data>
+  <data name="MENU_RUN_STOP" xml:space="preserve">
+    <value>Dừng</value>
+  </data>
+  <data name="MENU_SETUP" xml:space="preserve">
+    <value>Thiết lập(&amp;S)</value>
+  </data>
+  <data name="MENU_OPERATE" xml:space="preserve">
+    <value>Vận hành riêng lẻ(&amp;O)</value>
+  </data>
+  <data name="MENU_ENVIRONMENT" xml:space="preserve">
+    <value>Cài đặt môi trường(&amp;E)</value>
+  </data>
+  <data name="MENU_ENVIRONMENT_ADVANCE" xml:space="preserve">
+    <value>Chức năng đặc biệt</value>
+  </data>
+  <data name="MENU_ENVIRONMENT_ALARM_LEVEL_SETUP" xml:space="preserve">
+    <value>Các giai đoạn báo động</value>
+  </data>
+  <data name="MENU_ENVIRONMENT_MAINTENANCE_SCHEDULE" xml:space="preserve">
+    <value>Thiết lập lịch trình bảo trì</value>
+  </data>
+  <data name="MENU_ENVIRONMENT_LUBRICATION" xml:space="preserve">
+    <value>Thiết lập chu kỳ bôi trơn</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL" xml:space="preserve">
+    <value>Lưu thông tin(&amp;P)</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_USER_SETTINGS" xml:space="preserve">
+    <value>[Cài đặt] Ký</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_PVCYCLE" xml:space="preserve">
+    <value>Lưu thông tin(Thiết lập thời gian)</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_ERROR_LOG" xml:space="preserve">
+    <value>Thông tin(lôi)</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_PV_LOG" xml:space="preserve">
+    <value>Thông tin(Hoạt động)</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_IO_MONITOR" xml:space="preserve">
+    <value>Màn hình đầu vào / đầu ra</value>
+  </data>
+  <data name="MENU_HELP" xml:space="preserve">
+    <value>Giúp(&amp;H)</value>
+  </data>
+  <data name="MENU_VERSION" xml:space="preserve">
+    <value>phiên bản(&amp;V)</value>
+  </data>
+  <data name="MENU_ERROR_LOG_AND_PV_LOG_FILE" xml:space="preserve">
+    <value>Tệp(&amp;F)</value>
+  </data>
+  <data name="MENU_ERROR_LOG_AND_PV_LOG_OPEN" xml:space="preserve">
+    <value>Mở(&amp;O)</value>
+  </data>
+  <data name="MENU_ERROR_LOG_AND_PV_LOG_CLOSE" xml:space="preserve">
+    <value>Hủy bỏ(&amp;C)</value>
+  </data>
+  <data name="PRINT" xml:space="preserve">
+    <value>In</value>
+  </data>
+  <data name="BROWSE" xml:space="preserve">
+    <value>Duyệt thư mục</value>
+  </data>
+  <data name="INFORMATION_BUZZER_ALARM" xml:space="preserve">
+    <value>Báo động</value>
+  </data>
+  <data name="INFORMATION_BUZZER_WARNING" xml:space="preserve">
+    <value>Cảnh báo</value>
+  </data>
+  <data name="INFORMATION_BUZZER_RUN" xml:space="preserve">
+    <value>hoạt động</value>
+  </data>
+  <data name="INFORMATION_MODE_STATUS" xml:space="preserve">
+    <value>Chạy</value>
+  </data>
+  <data name="INFORMATION_FILENAME" xml:space="preserve">
+    <value>Tên tệp</value>
+  </data>
+  <data name="INFORMATION_FILEPATH" xml:space="preserve">
+    <value>đường dẫn tập tin</value>
+  </data>
+  <data name="MESSAGE_STATUS_ERROR" xml:space="preserve">
+    <value>Đã xảy ra Lỗi</value>
+  </data>
+  <data name="MESSAGE_STATUS_MAINTENANCE" xml:space="preserve">
+    <value>Bảo trì</value>
+  </data>
+  <data name="MESSAGE_STATUS_NOTICE" xml:space="preserve">
+    <value>Thông báo</value>
+  </data>
+  <data name="PCB_INPUT_COUNT" xml:space="preserve">
+    <value>Số lượng đầu vào</value>
+  </data>
+  <data name="PCB_OUTPUT_COUNT" xml:space="preserve">
+    <value>Số PCBs sản xuất</value>
+  </data>
+  <data name="ACCUMULATED_RUNTIME" xml:space="preserve">
+    <value>Thời gian tích lũy</value>
+  </data>
+  <data name="ENERYGY" xml:space="preserve">
+    <value>Năng lượng điện</value>
+  </data>
+  <data name="FLOWRATE" xml:space="preserve">
+    <value>Bởi Voltage</value>
+  </data>
+  <data name="TOTAL_AMOUNT" xml:space="preserve">
+    <value>Tổng số lượng</value>
+  </data>
+  <data name="INSTANTANEOUS_AMOUNT" xml:space="preserve">
+    <value>Tức thời</value>
+  </data>
+  <data name="SECTION" xml:space="preserve">
+    <value>Khoản Mục</value>
+  </data>
+  <data name="PV" xml:space="preserve">
+    <value>Giá trị hiện tại (PV)</value>
+  </data>
+  <data name="SV" xml:space="preserve">
+    <value>Thiết lập giá trị (SV)</value>
+  </data>
+  <data name="HIDE_INFORMATION" xml:space="preserve">
+    <value>Ẩn thông tin</value>
+  </data>
+  <data name="SHOW_INFORMATION" xml:space="preserve">
+    <value>Hiện thông tin</value>
+  </data>
+  <data name="THERMOMETER_FRONT_ZONE" xml:space="preserve">
+    <value>Khu vực lối vào</value>
+  </data>
+  <data name="RUN_MODE_STATUS_AUTO" xml:space="preserve">
+    <value>Chế độ tự động</value>
+  </data>
+  <data name="RUN_MODE_STATUS_AUTOSTOP" xml:space="preserve">
+    <value>Tự động dừng</value>
+  </data>
+  <data name="RUN_MODE_STATUS_CLEAN" xml:space="preserve">
+    <value>Làm sạch</value>
+  </data>
+  <data name="RUN_MODE_STATUS_MANUAL" xml:space="preserve">
+    <value>Thủ công</value>
+  </data>
+  <data name="RUN_MODE_STATUS_STOP" xml:space="preserve">
+    <value>Dừng</value>
+  </data>
+  <data name="LOGIN_DIALOG_INFORMAITON" xml:space="preserve">
+    <value>Thông tin đăng nhập</value>
+  </data>
+  <data name="LOGIN_DIALOG_USER_NAME" xml:space="preserve">
+    <value>Tên người dùng</value>
+  </data>
+  <data name="LOGIN_DIALOG_PASSWORD" xml:space="preserve">
+    <value>Mật khẩu</value>
+  </data>
+  <data name="LOGIN_DIALOG_GROUPBOX_AFTER_WORKING" xml:space="preserve">
+    <value>Thực hiện công việc sau khi đăng nhập bình thường</value>
+  </data>
+  <data name="LOGIN_DIALOG_GROUPBOX_AFTER_WORKING_AUTO_OPEN" xml:space="preserve">
+    <value>Mở tệp tự động thiết lập</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_AFTER_WORKING_LIST_VIEW" xml:space="preserve">
+    <value>Xem danh sách thiết lập</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_AFTER_WORKING_NO_WORKING" xml:space="preserve">
+    <value>Không làm việc</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_MODE_SELECT" xml:space="preserve">
+    <value>Chọn chế độ</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_MODE_SELECT_AUTO_MODE" xml:space="preserve">
+    <value>Tự động</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_MODE_SELECT_MANUAL_MODE" xml:space="preserve">
+    <value>Thủ công</value>
+  </data>
+  <data name="BUTTON_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BUTTON_APPLY" xml:space="preserve">
+    <value>Áp dụng</value>
+  </data>
+  <data name="BUTTON_YES" xml:space="preserve">
+    <value>vâng</value>
+  </data>
+  <data name="BUTTON_NO" xml:space="preserve">
+    <value>Hủy bỏ</value>
+  </data>
+  <data name="BUTTON_CANCEL" xml:space="preserve">
+    <value>Hủy bỏ</value>
+  </data>
+  <data name="BUTTON_CLOSE" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="BUTTON_PARTIAL" xml:space="preserve">
+    <value>Tuần tự hoạt động</value>
+  </data>
+  <data name="BUTTON_BATCH_RUN" xml:space="preserve">
+    <value>Hoạt động hàng loạt</value>
+  </data>
+  <data name="B0001" xml:space="preserve">
+    <value>[Rộng] Chế độ tự động</value>
+  </data>
+  <data name="BUTTON_AUTO_RUN" xml:space="preserve">
+    <value>Tự động</value>
+  </data>
+  <data name="FILENAME" xml:space="preserve">
+    <value>Tên tệp</value>
+  </data>
+  <data name="CVS" xml:space="preserve">
+    <value>Tốc độ C/V </value>
+  </data>
+  <data name="CVW" xml:space="preserve">
+    <value>Chiều rộng C/V</value>
+  </data>
+  <data name="PWB_STOP" xml:space="preserve">
+    <value>Thời gian kiểm tra lỗi dừng PCB</value>
+  </data>
+  <data name="FILE_DIALOG_ONLY_FIRST_FAN_START" xml:space="preserve">
+    <value>Tắt động cơ làm lạnh của các vùng làm lạnh khác ngoại trừ vùng làm lạnh số 1</value>
+  </data>
+  <data name="SEMEMA" xml:space="preserve">
+    <value>Bảng yêu cầu  tín hiệu chậm trễ</value>
+  </data>
+  <data name="BLOCKN2" xml:space="preserve">
+    <value>Thời gian tắt N2</value>
+  </data>
+  <data name="MACHINE_TYPE" xml:space="preserve">
+    <value>Máy Atmosphere</value>
+  </data>
+  <data name="AMOUNT_OF_OXYGEN" xml:space="preserve">
+    <value>Nồng độ O2</value>
+  </data>
+  <data name="UNIT" xml:space="preserve">
+    <value>Đơn vị</value>
+  </data>
+  <data name="INVERTER" xml:space="preserve">
+    <value>Tốc độ quạt</value>
+  </data>
+  <data name="SET_TEMP" xml:space="preserve">
+    <value>Nhiệt độ thiết lập (℃)</value>
+  </data>
+  <data name="TOP" xml:space="preserve">
+    <value>Đỉnh</value>
+  </data>
+  <data name="FRONT" xml:space="preserve">
+    <value>Khu vực lối vào</value>
+  </data>
+  <data name="BOTTOM" xml:space="preserve">
+    <value>Dưới cùng</value>
+  </data>
+  <data name="COOL" xml:space="preserve">
+    <value>Làm lạnh</value>
+  </data>
+  <data name="FmsCirculating" xml:space="preserve">
+    <value>Tuần hoàn FMS</value>
+  </data>
+  <data name="FmsCooling" xml:space="preserve">
+    <value>Làm mát FMS</value>
+  </data>
+  <data name="FMSMotionSensors" xml:space="preserve">
+    <value>FMS Motion Sensors</value>
+  </data>
+  <data name="FMSMotionSensorNo" xml:space="preserve">
+    <value>FMS Motion Sensor No.</value>
+  </data>
+  <data name="BlowMotorStopInfo" xml:space="preserve">
+    <value>Thông tin dừng động cơ thổi</value>
+  </data>
+  <data name="ELECTRIC_ENERGY_STATUS" xml:space="preserve">
+    <value>Thông tin(điện)</value>
+  </data>
+  <data name="FLOW_RATE_STATUS" xml:space="preserve">
+    <value>Trạng thái  lưu lượng</value>
+  </data>
+  <data name="ELECTRICENERGY_USAGE_AND_AGGREGATE" xml:space="preserve">
+    <value>Thông tin(điện)</value>
+  </data>
+  <data name="MONTHLY_ELECRICITY" xml:space="preserve">
+    <value>Tiêu thụ hàng tháng</value>
+  </data>
+  <data name="DAYS_ELECRICITY" xml:space="preserve">
+    <value>Tiêu thụ hàng ngày</value>
+  </data>
+  <data name="FLOWRATE_USAGE_AND_AGGREGATE" xml:space="preserve">
+    <value>Trạng thái  lưu lượng</value>
+  </data>
+  <data name="MONTHLY_FLOW_RATE" xml:space="preserve">
+    <value>Tiêu thụ hàng tháng</value>
+  </data>
+  <data name="DAYS_FLOW_RATE" xml:space="preserve">
+    <value>Tiêu thụ hàng ngày</value>
+  </data>
+  <data name="THE_AVERGAE_MONTHLY_ELECTRICENERGY" xml:space="preserve">
+    <value>Tiêu thụ trung bình hàng tháng</value>
+  </data>
+  <data name="THE_AVERGAE_DAILY_ELECTRICENERGY" xml:space="preserve">
+    <value>Sử dụng trung bình hàng ngày</value>
+  </data>
+  <data name="THE_AVERGAE_MONTHLY_FLOW_RATE" xml:space="preserve">
+    <value>Tiêu thụ trung bình hàng tháng</value>
+  </data>
+  <data name="THE_AVERGAE_DAILY_FLOW_RATE" xml:space="preserve">
+    <value>Sử dụng trung bình hàng ngày</value>
+  </data>
+  <data name="THE_YEAR" xml:space="preserve">
+    <value>Năm</value>
+  </data>
+  <data name="THE_MONTH" xml:space="preserve">
+    <value>Tháng</value>
+  </data>
+  <data name="TOTAL" xml:space="preserve">
+    <value>Tổng</value>
+  </data>
+  <data name="PCB_DROP_DELAY_TIME" xml:space="preserve">
+    <value>Thời gian dừng  máy nóng trễ sau khi xảy ra lỗi thả PCB</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_TEMP_SETTING" xml:space="preserve">
+    <value>Nhiệt độ </value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_TEMP_SETTING_OVEN" xml:space="preserve">
+    <value>Lò</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_TEMP_SETTING_FRONT_ZONE" xml:space="preserve">
+    <value>Khu vực lối vào</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_TEMP_SETTING_COOL_ZONE" xml:space="preserve">
+    <value>Máy nóng(Làm lạnh)</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_BLOWERFAN" xml:space="preserve">
+    <value>Quạt</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_BLOWERFAN_BLOWERFAN" xml:space="preserve">
+    <value>Quạt</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_BLOWERFAN_COOL" xml:space="preserve">
+    <value>Làm lạnh</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER" xml:space="preserve">
+    <value>Băng tải</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_CVS" xml:space="preserve">
+    <value>Tốc độ C/V </value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_CVW" xml:space="preserve">
+    <value>Chiều rộng C/V</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_CVW_BUTTON" xml:space="preserve">
+    <value>Kiểm tra chiều rộng C/V</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP" xml:space="preserve">
+    <value>Thời gian dừng  máy nóng trễ sau khi xảy ra lỗi thả PCB</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_INSPECTION_TIME" xml:space="preserve">
+    <value>Thời gian kiểm tra lỗi dừng PCB</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_BOARD_SIZE" xml:space="preserve">
+    <value>Bảng kích cỡ X</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_SEC" xml:space="preserve">
+    <value>Sec</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_CVS" xml:space="preserve">
+    <value>Tốc độ C/V </value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_VIRTURE_TIME" xml:space="preserve">
+    <value>Thời gian kiểm tra ảo</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR" xml:space="preserve">
+    <value>Thông tin N2/ Không khí</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_AIR_INFO" xml:space="preserve">
+    <value>Thông tin N2/ Không khí</value>
+  </data>
+  <data name="N2" xml:space="preserve">
+    <value>N2</value>
+  </data>
+  <data name="AIR" xml:space="preserve">
+    <value>Không khí</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_AIR_INFO_AIR_DENSITY_SETTING" xml:space="preserve">
+    <value>Thiết lập mật độ không khí</value>
+  </data>
+  <data name="PPM" xml:space="preserve">
+    <value>ppm</value>
+  </data>
+  <data name="PERCENT" xml:space="preserve">
+    <value>%</value>
+  </data>
+  <data name="ERROR" xml:space="preserve">
+    <value>lôi</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_AIR_INFO_N2_BLOCK_TIME" xml:space="preserve">
+    <value>Thời gian tắt N2</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_OPTION_SMEMA_TIME" xml:space="preserve">
+    <value>Bảng yêu cầu  tín hiệu chậm trễ</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_OPTION_ONLY_FIRTS_FAN_START" xml:space="preserve">
+    <value>Tắt động cơ làm lạnh của các vùng làm lạnh khác ngoại trừ vùng làm lạnh số 1</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_FLOW_RATE" xml:space="preserve">
+    <value>Eco PSA</value>
+  </data>
+  <data name="NUMBER" xml:space="preserve">
+    <value>Số</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_FLOW_RATE_FLOW_RATE" xml:space="preserve">
+    <value>Bởi Voltage</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_FLOW_RATE_O2" xml:space="preserve">
+    <value>O2</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_FLOW_RATE_BUTTON" xml:space="preserve">
+    <value>Thay đổi các thiết lập</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2SUPPLY_GENERAL" xml:space="preserve">
+    <value>Bởi Solenoid </value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2SUPPLY_FLOW_RATE" xml:space="preserve">
+    <value>Bởi Voltage</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2SUPPLY_GENERAL_AND_FLOWRATE" xml:space="preserve">
+    <value>Bởi Solenoid &amp; Bởi Voltage</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN" xml:space="preserve">
+    <value>Làm sạch</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING" xml:space="preserve">
+    <value>Thiết lập sử dụng</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_RUN_TIME" xml:space="preserve">
+    <value>Thời gian Chạy</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_RUN_TIME_UNIT" xml:space="preserve">
+    <value>(30~120phút)</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_SETTING" xml:space="preserve">
+    <value>Thiết lập</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_AFTER_WORK" xml:space="preserve">
+    <value>Chuyển sang chế độ vận hành sau khi làm sạch</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_AFTER_WORK_AUTOSTOP" xml:space="preserve">
+    <value>Dừng tự động</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_AFTER_WORK_AUTO" xml:space="preserve">
+    <value>Tự động</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_AFTER_WORK_MANUAL" xml:space="preserve">
+    <value>Thủ công</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA" xml:space="preserve">
+    <value>PSA</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING" xml:space="preserve">
+    <value>Thiết lập PSA</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_SETTING_TIME" xml:space="preserve">
+    <value>Thiết lập thời gian</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_SWING_TIME" xml:space="preserve">
+    <value>SwingTime</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_VENT_TIME" xml:space="preserve">
+    <value>VentTime</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_VENT_DELAY_TIME" xml:space="preserve">
+    <value>VentDelayTime</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_EQ_TIME" xml:space="preserve">
+    <value>EQTime</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_SWING_DELAY_TIME" xml:space="preserve">
+    <value>SwingDelayTime</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_ON_OFF" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_BUTTON_DEFAULT" xml:space="preserve">
+    <value>Thiết lập lại</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_BUTTON_TEST" xml:space="preserve">
+    <value>Thử</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_OPTION" xml:space="preserve">
+    <value>Tùy chọn</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2SUPPLY" xml:space="preserve">
+    <value>Cung cấp N2</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME" xml:space="preserve">
+    <value>Tên vùng</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME_TOP_ZONE_NAME" xml:space="preserve">
+    <value>Tên vùng[Trên]</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME_BOT_ZONE_NAME" xml:space="preserve">
+    <value>Tên vùng[[dưới]</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME_FRONT_ZONE_NAME" xml:space="preserve">
+    <value>Khu vực lối vào</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME_COOL_ZONE_NAME" xml:space="preserve">
+    <value>Vùng làm lạnh</value>
+  </data>
+  <data name="OPERATE_DIALOG_HEATER" xml:space="preserve">
+    <value>Máy nóng</value>
+  </data>
+  <data name="OPERATE_DIALOG_BLOWERFAN_INFO" xml:space="preserve">
+    <value>Quạt</value>
+  </data>
+  <data name="OPERATE_DIALOG_CONVEYOR_INFO" xml:space="preserve">
+    <value>Băng tải</value>
+  </data>
+  <data name="OPERATE_INTERNAL_PURITY" xml:space="preserve">
+    <value>Nội bộ độ tinh khiết</value>
+  </data>
+  <data name="ON" xml:space="preserve">
+    <value>Mở</value>
+  </data>
+  <data name="USE" xml:space="preserve">
+    <value>Mở</value>
+  </data>
+  <data name="TOP_ZONE" xml:space="preserve">
+    <value>Đỉnh(Vùng)</value>
+  </data>
+  <data name="BOTTOM_ZONE" xml:space="preserve">
+    <value>Dưới cùng(Vùng)</value>
+  </data>
+  <data name="ADVANCE_AUTO_STOP_TIME" xml:space="preserve">
+    <value>Thời gian dừng tự động</value>
+  </data>
+  <data name="ADVANCE_AUTO_STOP_TIME_NOTICE" xml:space="preserve">
+    <value>Trong chế độ dừng tự động, chương trình ứng dụng sẽ tự động dừng sau khi thời gian cài đặt đã vượt quá</value>
+  </data>
+  <data name="ADVANCE_PARTIAL" xml:space="preserve">
+    <value>Tuần tự hoạt động</value>
+  </data>
+  <data name="ADVANCE_PARTIAL_STEP_SELECTE" xml:space="preserve">
+    <value>Lựa chọn bước khởi động</value>
+  </data>
+  <data name="ADVANCE_PARTIAL_BUTTON_CHANGE" xml:space="preserve">
+    <value>Tuần tự hoạt động[Sửa đổi]</value>
+  </data>
+  <data name="ADVANCE_RESERV" xml:space="preserve">
+    <value>Lên lịch hoạt động</value>
+  </data>
+  <data name="ADVANCE_RESERV_WEEK" xml:space="preserve">
+    <value>Ngày</value>
+  </data>
+  <data name="ADVANCE_RESERV_TIME" xml:space="preserve">
+    <value>Thời gian</value>
+  </data>
+  <data name="ADVANCE_RESERV_MONDAY" xml:space="preserve">
+    <value>Thứ hai</value>
+  </data>
+  <data name="ADVANCE_RESERV_TUESDAY" xml:space="preserve">
+    <value>Thứ  ba</value>
+  </data>
+  <data name="ADVANCE_RESERV_WEDNESDAY" xml:space="preserve">
+    <value>Thứ  tư</value>
+  </data>
+  <data name="ADVANCE_RESERV_THURSDAY" xml:space="preserve">
+    <value>Thứ  năm</value>
+  </data>
+  <data name="ADVANCE_RESERV_FRIDAY" xml:space="preserve">
+    <value>Thứ sáu</value>
+  </data>
+  <data name="ADVANCE_RESERV_SATURDAY" xml:space="preserve">
+    <value>Thứ bảy</value>
+  </data>
+  <data name="ADVANCE_RESERV_SUNDAY" xml:space="preserve">
+    <value>Chủ nhật</value>
+  </data>
+  <data name="ADVANCE_RESERV_NOTICE" xml:space="preserve">
+    <value>Khi tắt chế độ dừng tự động, với nguồn cung cấp năng lượng còn lại được bật lên, các thiết lập được áp dụng.</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP" xml:space="preserve">
+    <value>Dừng máy nóng</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP_PCB_DROP_TIME" xml:space="preserve">
+    <value>Thời gian dừng  máy nóng trễ sau khi xảy ra lỗi thả PCB</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP_PCB_DROP_TIME_NOTICE" xml:space="preserve">
+    <value>Máy nóng sẽ dừng sau khi thời gian thiết lập đã trôi qua khi PCB được coi là thả xuống</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP_TEMP_LIMIT_TIME" xml:space="preserve">
+    <value>Thời gian dừng máy nóng trễ sau khi xảy ra lỗi liên quan đến nhiệt độ</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP_TEMP_LIMIT_TIME_NOTICE" xml:space="preserve">
+    <value>Máy nóng sẽ dừng sau khi thời gian thiết lập đã trôi qua khi lỗi liên quan đến nhiệt độ xảy ra </value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS" xml:space="preserve">
+    <value>Bảng  thả / Lỗi chiều rộng C/V cho phép / Khác</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SENSOR_PERIOD_DISTANCE" xml:space="preserve">
+    <value>Khoảng cách giữa các bộ cảm biến</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SENSOR_PERIOD_OFFSET" xml:space="preserve">
+    <value>Chỉnh màn hình truyền PCB</value>
+  </data>
+  <data name="LblCvwSettings" xml:space="preserve">
+    <value>Thiết lập chiều rộng C/V</value>
+  </data>
+  <data name="LblCvwTolerance" xml:space="preserve">
+    <value>Lỗi ​​chiều rộng C/V cho phép  </value>
+  </data>
+  <data name="LblAcwOffset" xml:space="preserve">
+    <value>Hiệu chỉnh chiều rộng băng tải anti</value>
+  </data>
+  <data name="LblAcwTolerance" xml:space="preserve">
+    <value>Dung sai chiều rộng băng tải anti</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SETTING" xml:space="preserve">
+    <value>Cài đặt khác</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SETTING_CVBUZZER" xml:space="preserve">
+    <value>Còi chống lại lỗi băng tải</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SETTING_COVERBUZZER" xml:space="preserve">
+    <value>Còi chống lại mở nắp bìa</value>
+  </data>
+  <data name="ADVANCE_CALIBRATION" xml:space="preserve">
+    <value>Hiệu chuẩn</value>
+  </data>
+  <data name="ADVANCE_TEMPERATURE" xml:space="preserve">
+    <value>Nhiệt độ điều khiển</value>
+  </data>
+  <data name="ADVANCE_N2" xml:space="preserve">
+    <value>Điều khiển O2 </value>
+  </data>
+  <data name="ADVANCE_START" xml:space="preserve">
+    <value>Bắt đầu</value>
+  </data>
+  <data name="ADVANCE_STOP" xml:space="preserve">
+    <value>Dừng</value>
+  </data>
+  <data name="ADVANCE_QUICK_CHARGE" xml:space="preserve">
+    <value>Nạp tiền N2 nhanh</value>
+  </data>
+  <data name="ADVANCE_SCANNER" xml:space="preserve">
+    <value>máy quét</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_ALARM" xml:space="preserve">
+    <value>Báo động</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_LEVEL" xml:space="preserve">
+    <value>Cấp độ</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_LAMP" xml:space="preserve">
+    <value>Đèn cảnh báo</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_OPTION" xml:space="preserve">
+    <value>Tùy chọn</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS" xml:space="preserve">
+    <value>Trạng thái</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_EMERGENCY_STOP" xml:space="preserve">
+    <value>Dừng khẩn cấp</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_CONVEYOR_SPEED_ERROR" xml:space="preserve">
+    <value>Lỗi tốc độ băng tải</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_CONVEYOR_WIDTH_ERROR" xml:space="preserve">
+    <value>Lỗi tốc độ băng tải</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_THERMAL_INTERVAL_ERROR" xml:space="preserve">
+    <value>Lỗi quá tải biến tần nhiệt</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_PCB_DROP_ERROR" xml:space="preserve">
+    <value>Lỗi thả PCB</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_PCB_STOP_ERROR" xml:space="preserve">
+    <value>Lỗi dừng PCB</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_TEMPERATURE_UPPER_LIMIT_ERROR" xml:space="preserve">
+    <value>Lỗi giới hạn nhiệt độ trên</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_TEMPERATURE_UPPER_LIMIT_ALARM" xml:space="preserve">
+    <value>Cảnh báo giới hạn nhiệt độ trên</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_TEMPERATURE_LOWER_LIMIT_ERROR" xml:space="preserve">
+    <value>Lỗi giới hạn nhiệt độ thấp hơn</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_TEMPERATURE_LOWER_LIMIT_ALARM" xml:space="preserve">
+    <value>Cảnh báo giới hạn nhiệt độ thấp hơn</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_CA_SENSOR_ERROR" xml:space="preserve">
+    <value>Lỗi nhiệt độ cảm biến</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_BLOWER_FAN_OVER_HEAT" xml:space="preserve">
+    <value>Lỗi quạt quá nóng</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_COVER_OPEN_ERROR" xml:space="preserve">
+    <value>Lỗi mở vỏ bọc</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_N2_PRESURE_ERROR" xml:space="preserve">
+    <value>Lỗi thấp áp N2</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_PERCENT_PPM_ERROR" xml:space="preserve">
+    <value>Lỗi nồng độ O2 (% hoặc ppm)</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_CHILLER_ERROR" xml:space="preserve">
+    <value>Lỗi dừng động cơ</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_INVERTER_ERROR" xml:space="preserve">
+    <value>Lỗi hoạt động quạt</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_RTPM_ALARM" xml:space="preserve">
+    <value>Báo động RTPM</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_RTPM_ERROR" xml:space="preserve">
+    <value>Lỗi  RTPM</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_HIGH" xml:space="preserve">
+    <value>Giới hạn trên</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_LOW" xml:space="preserve">
+    <value>Giới hạn thấp hơn</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_DEFALUT" xml:space="preserve">
+    <value>Thiết lập lại</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND" xml:space="preserve">
+    <value>[Tham chiếu] Mô tả của máy hoạt động theo cấp độ</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND_SHOW_MESSAGE" xml:space="preserve">
+    <value>Hiển thị thông điệp</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND_BUZZER" xml:space="preserve">
+    <value>Hoạt động còi</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND_HEATER_STOP" xml:space="preserve">
+    <value>Dừng máy nóng</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND_CONVEYOR_STOP" xml:space="preserve">
+    <value>Dừng quạt và băng tải</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_SMEMA" xml:space="preserve">
+    <value>SMEMA</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE" xml:space="preserve">
+    <value>Thông điệp bảo trì (Đơn vị tính: Giờ)</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_SETTING" xml:space="preserve">
+    <value>Thông điệp bảo trì[Thiết lập]</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_SET_TIME" xml:space="preserve">
+    <value>Chu kỳ bảo trì</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_TARGET_TIME" xml:space="preserve">
+    <value>Thời gian còn lại</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_RESET" xml:space="preserve">
+    <value>Thiết lập lại</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_RESTART" xml:space="preserve">
+    <value>Tiếp tục</value>
+  </data>
+  <data name="LUBRICATION" xml:space="preserve">
+    <value>Thiết lập chu kỳ bôi trơn</value>
+  </data>
+  <data name="LUBRICATION_SETTING" xml:space="preserve">
+    <value>Thiết lập thời gian nạp dầu</value>
+  </data>
+  <data name="LUBRICATION_HOUR" xml:space="preserve">
+    <value>Thời gian</value>
+  </data>
+  <data name="LUBRICATION_NOW" xml:space="preserve">
+    <value>Bạn có muốn bơm dầu bôi trơn bây giờ?</value>
+  </data>
+  <data name="USER_ACCOUNT_NEW" xml:space="preserve">
+    <value>Tài khoản mới</value>
+  </data>
+  <data name="USER_ACCUUNT_MODIFY" xml:space="preserve">
+    <value>Sửa đổi tài khoản</value>
+  </data>
+  <data name="USER_ACCOUNT_DELETE" xml:space="preserve">
+    <value>Xóa tài khoản</value>
+  </data>
+  <data name="USER_ACCOUNT_LEVEL" xml:space="preserve">
+    <value>Cấp độ tài khoản</value>
+  </data>
+  <data name="USER_ACCOUNT_USER_NAME" xml:space="preserve">
+    <value>Tên người dùng</value>
+  </data>
+  <data name="USER_ACCOUNT_PASSWORD" xml:space="preserve">
+    <value>Mật khẩu</value>
+  </data>
+  <data name="USER_ACCOUNT_PASSWORD_CONFIRM" xml:space="preserve">
+    <value>Xác nhận Mật khẩu</value>
+  </data>
+  <data name="USER_ACCOUNT_CURRENT_PASSWORD" xml:space="preserve">
+    <value>Mật khẩu hiện tại</value>
+  </data>
+  <data name="USER_ACCOUNT_NEW_PASSWORD" xml:space="preserve">
+    <value>Mật khẩu mới</value>
+  </data>
+  <data name="USER_ACCOUNT_BUTTON_REG" xml:space="preserve">
+    <value>Đăng ký </value>
+  </data>
+  <data name="USER_ACCOUNT_BUTTON_MODIFY" xml:space="preserve">
+    <value>Sửa đổi</value>
+  </data>
+  <data name="USER_ACCOUNT_SELECTE_ACCOUNT" xml:space="preserve">
+    <value>Chọn tài khoản</value>
+  </data>
+  <data name="USER_ACCOUNT_BUTTON_DELETE" xml:space="preserve">
+    <value>Xóa</value>
+  </data>
+  <data name="PVCYCLE" xml:space="preserve">
+    <value>Chu kỳ lưu thông tin</value>
+  </data>
+  <data name="PVCYCLE_USE" xml:space="preserve">
+    <value>Cho phép đăng nhập PV</value>
+  </data>
+  <data name="ERROR_LOG_DATE" xml:space="preserve">
+    <value>Ngày</value>
+  </data>
+  <data name="ERROR_LOG_MESSAGE" xml:space="preserve">
+    <value>Thông điệp</value>
+  </data>
+  <data name="ERROR_LOG_STATUS" xml:space="preserve">
+    <value>Trạng thái lỗi </value>
+  </data>
+  <data name="ERROR_LOG_FILENAME" xml:space="preserve">
+    <value>Tên tệp</value>
+  </data>
+  <data name="ERROR_LOG_AND_PV_LOG_BUTTON_RESET" xml:space="preserve">
+    <value>Thiết lập lại</value>
+  </data>
+  <data name="USER_SETTING_MACHINE" xml:space="preserve">
+    <value>Máy</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_PORT" xml:space="preserve">
+    <value>Cổng</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_COMPANY" xml:space="preserve">
+    <value>Công ty</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_TYPE" xml:space="preserve">
+    <value>Kiểu mô hình</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_BLOWER" xml:space="preserve">
+    <value>Quạt</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_CVS" xml:space="preserve">
+    <value>Tốc độ C/V </value>
+  </data>
+  <data name="USER_SETTING_MACHINE_CVW" xml:space="preserve">
+    <value>Chiều rộng C/V</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_WITDH_ORIGIN" xml:space="preserve">
+    <value>Chiều rộng điểm gốc</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_LUBRICATION" xml:space="preserve">
+    <value>Phun dầu</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_SAVE_LOG" xml:space="preserve">
+    <value>đăng nhập lưu trữ(Lưu thông tin)</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_MAX_TEMP" xml:space="preserve">
+    <value>Nhiệt độ tối đa</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_TEMP_OFFSET" xml:space="preserve">
+    <value>Nhiệt độ bù trừ</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_USE_TOP_TEMP" xml:space="preserve">
+    <value>Sử dụng nhiệt độ phần trên</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_PCBMONITOR" xml:space="preserve">
+    <value>Màn hình PCB (Số C/V Rails)</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_AUTOSTOP_TIME" xml:space="preserve">
+    <value>Thời gian dừng tự động</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_IMAGE_TYPE" xml:space="preserve">
+    <value>Kiểu hình ảnh</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_COOL_MOTOR_ON_OFF" xml:space="preserve">
+    <value>Mở / Tắt động cơ làm lạnh</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_LANGUAGE" xml:space="preserve">
+    <value>Ngôn ngữ</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_FRONT_ZONE_CHANNEL" xml:space="preserve">
+    <value>Kênh vùng nhập vào</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_CV_DIRECTION" xml:space="preserve">
+    <value>Hướng của C/V</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_CLEAN_MODE" xml:space="preserve">
+    <value>Chế độ làm sạch</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_BLOWER_FAN_UNIT" xml:space="preserve">
+    <value>Đơn vị tốc độ động cơ quạt gió</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_SPEED_UNIT" xml:space="preserve">
+    <value>Đơn vị tốc độ</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_ZONE_COUNT" xml:space="preserve">
+    <value>Số lượng các vùng</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_COOL_COUNT" xml:space="preserve">
+    <value>Số lượng các vùng làm lạnh</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_SMEMA" xml:space="preserve">
+    <value>Chức năng SMEMA </value>
+  </data>
+  <data name="USER_SETTING_MACHINE_TEMP_CLEARANCE" xml:space="preserve">
+    <value>Hiệu chỉnh nhiệt độ thực tế</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP" xml:space="preserve">
+    <value>Bước khởi động</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_SELECT" xml:space="preserve">
+    <value>Chọn bước khởi động</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_2STEP" xml:space="preserve">
+    <value>Khởi động bước 2</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_3STEP" xml:space="preserve">
+    <value>Khởi động bước 3</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_SETTING_FIRST_RUN" xml:space="preserve">
+    <value>Thiết lập khởi động lần 1</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_SETTING_SECOND_RUN" xml:space="preserve">
+    <value>Thiết lập khởi động lần 2</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_SETTING_THIRS_RUN" xml:space="preserve">
+    <value>Thiết lập khởi động lần 3</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_NOTICE" xml:space="preserve">
+    <value>*[Lỗi] Chọn vùng không chỉ định!</value>
+  </data>
+  <data name="USER_SETTING_RANGE" xml:space="preserve">
+    <value>Phạm vi</value>
+  </data>
+  <data name="USER_SETTING_RANGE_TEMP_LIMIT" xml:space="preserve">
+    <value>Giới hạn nhiệt độ</value>
+  </data>
+  <data name="USER_SETTING_RANGE_ALL_APPLY" xml:space="preserve">
+    <value>Áp dụng cho tất cả</value>
+  </data>
+  <data name="USER_SETTING_RANGE_LOWER" xml:space="preserve">
+    <value>Giới hạn thấp hơn</value>
+  </data>
+  <data name="USER_SETTING_RANGE_UPPER" xml:space="preserve">
+    <value>Giới hạn trên</value>
+  </data>
+  <data name="USER_SETTING_RANGE_CVS_LIMIT" xml:space="preserve">
+    <value>Giới hạn tốc độ C/V (cm/ phút)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_CVW_LIMIT" xml:space="preserve">
+    <value>Giới hạn chiều rộng C/V (mm)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_FAN_LIMIT" xml:space="preserve">
+    <value>Giới hạn Quạt(hz)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_PCB_STOP_LIMIT" xml:space="preserve">
+    <value>Giới hạn dừng bảng</value>
+  </data>
+  <data name="USER_SETTING_RANGE_OXGEN_LIMIT" xml:space="preserve">
+    <value>Giới hạn Oxy</value>
+  </data>
+  <data name="USER_SETTING_RANGE_AUTO_PSA_SWING_TIME_SETVALUE" xml:space="preserve">
+    <value>Tự động PSA thiết lập thời gian (ppm hoặc điện áp)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_PPM_MIN" xml:space="preserve">
+    <value>ppm[Min]</value>
+  </data>
+  <data name="USER_SETTING_RANGE_PPM_MAX" xml:space="preserve">
+    <value>ppm[Max]</value>
+  </data>
+  <data name="USER_SETTING_RANGE_FLOWRATE" xml:space="preserve">
+    <value>Bởi Voltage[L/min]</value>
+  </data>
+  <data name="USER_SETTING_RANGE_CONTROL_PURITY" xml:space="preserve">
+    <value>Kiểm soát độ tinh khiết[ppm]</value>
+  </data>
+  <data name="USER_SETTING_MESSAGE" xml:space="preserve">
+    <value>Thông điệp</value>
+  </data>
+  <data name="USER_SETTING_MESSAGE_ERROR_ENGLISH" xml:space="preserve">
+    <value>Lỗi [Tiếng Anh]</value>
+  </data>
+  <data name="USER_SETTING_MESSAGE_ERROR_KOREAN" xml:space="preserve">
+    <value>Lỗi [Tiếng Hàn]</value>
+  </data>
+  <data name="USER_SETTING_MESSAGE_ERROR_MAINTENANCE" xml:space="preserve">
+    <value>Bảo trì</value>
+  </data>
+  <data name="USER_SETTING_FLOWRATE" xml:space="preserve">
+    <value>Kiểm soát dòng </value>
+  </data>
+  <data name="USER_SETTING_FLOWRATE_NUMBER" xml:space="preserve">
+    <value>Số</value>
+  </data>
+  <data name="USER_SETTING_FLOWRATE_VOLT" xml:space="preserve">
+    <value>Điện áp[0~10V]</value>
+  </data>
+  <data name="UNIT_FLOWRATE_L_PER_MIN" xml:space="preserve">
+    <value>L/min</value>
+  </data>
+  <data name="UNIT_FLOWRATE_CUBE_PER_HOUR" xml:space="preserve">
+    <value>㎥/h</value>
+  </data>
+  <data name="UNIT_FLOWRATE_SCFH" xml:space="preserve">
+    <value>SCFH</value>
+  </data>
+  <data name="UNIT_FLOWRATE_O2_PPM" xml:space="preserve">
+    <value>ppm</value>
+  </data>
+  <data name="TEMPERATURE_CALIBRATION" xml:space="preserve">
+    <value>Nhiệt độ đang được điều chỉnh</value>
+  </data>
+  <data name="TEMPERATURE_STABILIZATION" xml:space="preserve">
+    <value>Ổn định nhiệt độ</value>
+  </data>
+  <data name="MANAGER" xml:space="preserve">
+    <value>Người quản lí</value>
+  </data>
+  <data name="OPERATOR" xml:space="preserve">
+    <value>Người chịu trách nhiệm</value>
+  </data>
+  <data name="FILE_INFORATION" xml:space="preserve">
+    <value>Thông tin tệp</value>
+  </data>
+  <data name="ADVANCE_PARTIAL_COMBO_2STEP" xml:space="preserve">
+    <value>Thiết lập khởi động lần 2</value>
+  </data>
+  <data name="ADVANCE_PARTIAL_COMBO_3STEP" xml:space="preserve">
+    <value>Thiết lập khởi động lần 3</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SENSOR_PERIOD_SETTING" xml:space="preserve">
+    <value>Thiết lập bảng thả có liên quan</value>
+  </data>
+  <data name="LblCvwOffset" xml:space="preserve">
+    <value>Giá trị bồi thường chiều rộng C/V</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_DISABLE" xml:space="preserve">
+    <value>Bị vô hiệu hóa</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_NOTIFY" xml:space="preserve">
+    <value>Các giai đoạn thông báo</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_WARNING" xml:space="preserve">
+    <value>Cảnh báo</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_CRITICAL_WARNING" xml:space="preserve">
+    <value>Cảnh báo quan trọng</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_CRITICAL_ALARM" xml:space="preserve">
+    <value>Báo động quan trọng</value>
+  </data>
+  <data name="SERIAL_PORT" xml:space="preserve">
+    <value>Cổng</value>
+  </data>
+  <data name="OPEN" xml:space="preserve">
+    <value>Mở</value>
+  </data>
+  <data name="SAVE_AS" xml:space="preserve">
+    <value>Lưu với tên khác</value>
+  </data>
+  <data name="EDIT" xml:space="preserve">
+    <value>Sửa</value>
+  </data>
+  <data name="DELETE" xml:space="preserve">
+    <value>Xóa</value>
+  </data>
+  <data name="AUTO_OPEN" xml:space="preserve">
+    <value>Mở tự động tệp</value>
+  </data>
+  <data name="SETUP" xml:space="preserve">
+    <value>Thiết lập</value>
+  </data>
+  <data name="OPERATE" xml:space="preserve">
+    <value>Vận hành riêng lẻ</value>
+  </data>
+  <data name="USE_TEMP_CALB" xml:space="preserve">
+    <value>Sử dụng chức năng hiệu chuẩn nhiệt độ</value>
+  </data>
+  <data name="USE_O2_CONTROL_AUTO" xml:space="preserve">
+    <value>Hoạt động tự động của O2 kiểm soát</value>
+  </data>
+  <data name="USE_WEEK_TIMER" xml:space="preserve">
+    <value>Thời gian hàng tuần đi vào hoạt động</value>
+  </data>
+  <data name="NOT_USE_AUTO_PSA" xml:space="preserve">
+    <value>PSA tự động không được sử dụng</value>
+  </data>
+  <data name="USE_AUTO_PSA" xml:space="preserve">
+    <value>PSA tự động được sử dụng</value>
+  </data>
+  <data name="MAIN_ZONE_TOP" xml:space="preserve">
+    <value>Vùng</value>
+  </data>
+  <data name="MAIN_ZONE_BOT" xml:space="preserve">
+    <value>Vùng</value>
+  </data>
+  <data name="HELP" xml:space="preserve">
+    <value>Trợ giúp</value>
+  </data>
+  <data name="TRANSFERRING_DATA" xml:space="preserve">
+    <value>Giá trị đang được truyền đi</value>
+  </data>
+  <data name="TOOL_TIP_AUTO" xml:space="preserve">
+    <value>Tự động</value>
+  </data>
+  <data name="TOOL_TIP_AUTO_STOP" xml:space="preserve">
+    <value>Dừng tự động</value>
+  </data>
+  <data name="TOOL_TIP_MANUAL" xml:space="preserve">
+    <value>Thủ công</value>
+  </data>
+  <data name="TOOL_TIP_CLEAN" xml:space="preserve">
+    <value>Chế độ làm sạch</value>
+  </data>
+  <data name="TOOL_TIP_ERROR_CLEAN" xml:space="preserve">
+    <value>Xóa lỗi</value>
+  </data>
+  <data name="TOOL_TIP_BUZZER_OFF" xml:space="preserve">
+    <value>Xoay tắt còi</value>
+  </data>
+  <data name="TOOL_TIP_PCB_REMOVE" xml:space="preserve">
+    <value>Loại bỏ các PCB</value>
+  </data>
+  <data name="TOOL_TIP_BOARD_COUNT_RESET" xml:space="preserve">
+    <value>Thiết lập lại bảng số lượng</value>
+  </data>
+  <data name="TOOL_TIP_EXIT" xml:space="preserve">
+    <value>Đóng Chương trình</value>
+  </data>
+  <data name="AUTO_LOGOUT_TIME_SETTING" xml:space="preserve">
+    <value>Tự động đăng xuất thời gian</value>
+  </data>
+  <data name="FONT_SIZE" xml:space="preserve">
+    <value>Kích thước phông chữ</value>
+  </data>
+  <data name="N2_VOLUME" xml:space="preserve">
+    <value>Eco PSA</value>
+  </data>
+  <data name="AVERAGE_MONTHLY_CONSUMPTION" xml:space="preserve">
+    <value>Tiêu thụ trung bình hàng tháng</value>
+  </data>
+  <data name="AVERAGE_DAILY_CONSUMPTION" xml:space="preserve">
+    <value>Sử dụng trung bình hàng ngày</value>
+  </data>
+  <data name="AVERAGE_MONTHLY_FLOW_CONSUMPTION" xml:space="preserve">
+    <value>Tiêu thụ trung bình hàng tháng</value>
+  </data>
+  <data name="AVERAGE_DAILY_FLOW_CONSUMPTION" xml:space="preserve">
+    <value>Sử dụng trung bình hàng ngày</value>
+  </data>
+  <data name="LEGEND" xml:space="preserve">
+    <value>Thánh truyện</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_MACHINE" xml:space="preserve">
+    <value>Máy</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_HEATEING_STEP" xml:space="preserve">
+    <value>Bước khởi động</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_LIMIT" xml:space="preserve">
+    <value>Giới hạn</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_MESSAGE" xml:space="preserve">
+    <value>Thông điệp</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_FLUX_RATE_CONTROL" xml:space="preserve">
+    <value>Eco PSA</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_MOTOR_SENSOR" xml:space="preserve">
+    <value>Động cơ cảm biến &amp; lưu lượng</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_IO_MONITORING" xml:space="preserve">
+    <value>Giám sát đầu vào đầu ra</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_CHANNEL_USE" xml:space="preserve">
+    <value>kích hoạt kênh</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_N2_AIR" xml:space="preserve">
+    <value>N2</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_PC_OFF" xml:space="preserve">
+    <value>PC OFF</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PORT_REFLOW" xml:space="preserve">
+    <value>cổng(REFLOW)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PORT_UPS" xml:space="preserve">
+    <value>cổng(UPS)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_FRONT_CHANNEL" xml:space="preserve">
+    <value>Nhập vùng kênh</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_COMPANY" xml:space="preserve">
+    <value>Công ty</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_USE_TOP_TEMP" xml:space="preserve">
+    <value>Sử dụng nhiệt độ phần trên</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_SECS_GEM" xml:space="preserve">
+    <value>SECGEM</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CONVEYOR_DIRECTION" xml:space="preserve">
+    <value>Hướng của C/V</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_MODEL_TYPE" xml:space="preserve">
+    <value>Kiểu mô hình</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_TYPE" xml:space="preserve">
+    <value>Kiểu</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CLEANING_MODE" xml:space="preserve">
+    <value>Chế độ làm sạch</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_BLOWER" xml:space="preserve">
+    <value>Động cơ quạt gió</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_BLOWER_UNIT" xml:space="preserve">
+    <value>Đơn vị tốc độ</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CONVEYOR_SPEED" xml:space="preserve">
+    <value>Tốc độ C/V </value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_SPEED_UNIT" xml:space="preserve">
+    <value>Đơn vị tốc độ</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CONVEYOR_WIDTH" xml:space="preserve">
+    <value>Chiều rộng C/V</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_ZONE_COUNT" xml:space="preserve">
+    <value>Số lượng các vùng</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CONVEYOR_ORIGIN" xml:space="preserve">
+    <value>Chiều rộng điểm gốc</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PCB_MONITOR_CONVEYOR_RAIL_COUNT" xml:space="preserve">
+    <value>Màn hình PCB (Số C/V Rails)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_COOLING_COUNT" xml:space="preserve">
+    <value>Số lượng các vùng làm lạnh</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_OIL_LUBRICATION" xml:space="preserve">
+    <value>Phun dầu</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_AUTO_STOP_TIME" xml:space="preserve">
+    <value>Thời gian dừng tự động</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_LOG" xml:space="preserve">
+    <value>Nhật ký</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_SAVE_CYCLE" xml:space="preserve">
+    <value>Chu kỳ lưu</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_N2_QUICK_CHARGE" xml:space="preserve">
+    <value>Ngay lập tức cung cấp một số lượng lớn nitơ.</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_N2_EXCLUSIVE" xml:space="preserve">
+    <value>nitơ chỉ</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_USE_SCANNER" xml:space="preserve">
+    <value>máy quét</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CHANGE" xml:space="preserve">
+    <value>Thay đổi</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PSA" xml:space="preserve">
+    <value>PSA</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_MAX_TEMP" xml:space="preserve">
+    <value>nhiệt độ tối đa</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_COOL_MOTOR_ON_OFF" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PSA_TUNING_DISPLAY" xml:space="preserve">
+    <value>hiển thị (PSA điều chỉnh)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_TEMP_OFFSET" xml:space="preserve">
+    <value>nhiệt độ bù đắp</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_LANGUAGE" xml:space="preserve">
+    <value>ngôn ngư</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_SMEMA" xml:space="preserve">
+    <value>SMEMA</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_TEMPERATURE_COLOR" xml:space="preserve">
+    <value>đồ thị nhiệt độ[sắc]</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HEATING_COLOR" xml:space="preserve">
+    <value>sưởi ấm</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_FRONT_COLOR" xml:space="preserve">
+    <value>lối vào</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_COOLING_COLOR" xml:space="preserve">
+    <value>Làm lạnh</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_INNER_PURITY" xml:space="preserve">
+    <value>Trong(ppm)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_IO_MONITOR" xml:space="preserve">
+    <value>Giám sát đầu vào đầu ra</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_LEGEND" xml:space="preserve">
+    <value>Thánh truyện</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_IMAGE_TYPE" xml:space="preserve">
+    <value>loại hình ảnh</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_TEMPERATURE_SAMPLE" xml:space="preserve">
+    <value>đồ thị nhiệt độ[mâu]</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_ASSIGN" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_TOP" xml:space="preserve">
+    <value>Đỉnh</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_BOT" xml:space="preserve">
+    <value>Dưới cùng</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_FRONT" xml:space="preserve">
+    <value>khu vực lối vào</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_COOLING" xml:space="preserve">
+    <value>Làm lạnh</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CHANNEL_NOT_ASSIGN_DEFAULT_TEMP_SETTING" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CHANNEL_NOT_ASSIGN_DEFAULT_TEMP_SETTING_CHANNEL" xml:space="preserve">
+    <value>kênh</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CHANNEL_NOT_ASSIGN_DEFAULT_TEMP_SETTING_SET_TEMP" xml:space="preserve">
+    <value>thiết lập nhiệt độ</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CALIBRATION_TEMP" xml:space="preserve">
+    <value>nhiệt độ bồi thường</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CALIBRATION_TEMP_ALL_APPLY" xml:space="preserve">
+    <value>áp dụng cho cả</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CALIBRATION_TEMP_TOP" xml:space="preserve">
+    <value>Đỉnh</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CALIBRATION_TEMP_BOTTOM" xml:space="preserve">
+    <value>Dưới cùng</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP" xml:space="preserve">
+    <value>Chọn bước khởi động</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_SELECT_RUN_STEP" xml:space="preserve">
+    <value>Chọn bước khởi động</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_2ND_RUN_STEP" xml:space="preserve">
+    <value>Khởi động bước 2</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_3RD_RUN_STEP" xml:space="preserve">
+    <value>Khởi động bước 3</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_1ST_RUN_SETTING" xml:space="preserve">
+    <value>Thiết lập khởi động lần 1</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_2ND_RUN_SETTING" xml:space="preserve">
+    <value>Thiết lập khởi động lần 2</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_3RD_RUN_SETTING" xml:space="preserve">
+    <value>Thiết lập khởi động lần 3</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_ERROR_SELECT_UNSPECIFIED_ZONE" xml:space="preserve">
+    <value>*[Lỗi] Chọn vùng không chỉ định!</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_AUTO_PSA_SWING_TIME_SETTING" xml:space="preserve">
+    <value>Auto PSA Swing Time Set(ppm or volatage)</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_FLOWRATE_L_MIN" xml:space="preserve">
+    <value>chảy mét[L/min]</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_CONTROL_PURITY_PPM" xml:space="preserve">
+    <value>kiểm soát[ppm]</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_OIL_LUBRICATION" xml:space="preserve">
+    <value>Thiết lập thời gian nạp dầu</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_OIL_LUBRICATION_MIN" xml:space="preserve">
+    <value>MIN(Time)</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_OIL_LUBRICATION_MAX" xml:space="preserve">
+    <value>MAX(Time)</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_OIL_LUBRICATION_DEFAULT" xml:space="preserve">
+    <value>Mặc định (thời gian)</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_NUMBER" xml:space="preserve">
+    <value>số</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_VOLT" xml:space="preserve">
+    <value>điện áp[0~10V]</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_FLOW_RATE_L_MIN" xml:space="preserve">
+    <value>chảy mét[L/min]</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_FLOW_RATE_M3_H" xml:space="preserve">
+    <value>chảy mét[㎥/h]</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_FLOW_RATE_SCFH" xml:space="preserve">
+    <value>chảy mét[SCFH]</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_SWINGTIME" xml:space="preserve">
+    <value>SwinTime[sec]</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_OPERATE_TYPE" xml:space="preserve">
+    <value>Machine type</value>
+  </data>
+  <data name="SYSTEM_SETTING_LINE_NUMBER" xml:space="preserve">
+    <value>Line number</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE" xml:space="preserve">
+    <value>năng lượng điện</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_USE_VOLTAGE" xml:space="preserve">
+    <value>màn hình hiển thị năng lượng điện</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_USE_FLOWRATE" xml:space="preserve">
+    <value>sử dụng đồng hồ</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_USE_MOTOR_SENSOR" xml:space="preserve">
+    <value>cảm biến động cơ</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_FLOW_RATE_UNIT" xml:space="preserve">
+    <value>Sử dụng đơn vị đo</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_TOP" xml:space="preserve">
+    <value>Đỉnh</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_BOTTOM" xml:space="preserve">
+    <value>Dưới cùng</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_COOLING" xml:space="preserve">
+    <value>Làm lạnh</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_IO_MONITOR_INI_FILE" xml:space="preserve">
+    <value>Giám sát đầu vào đầu ra(*.ini File)</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_EXPORT_INI" xml:space="preserve">
+    <value>sản lượng</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_INPUT" xml:space="preserve">
+    <value>đầu vào</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_OUTPUT" xml:space="preserve">
+    <value>sản lượng</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_ADDRESS" xml:space="preserve">
+    <value>địa chỉ</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_NAME" xml:space="preserve">
+    <value>tên</value>
+  </data>
+  <data name="SYSTEM_SETTING" xml:space="preserve">
+    <value>thiết lập hệ thống</value>
+  </data>
+  <data name="IO_MONITOR_MODULE" xml:space="preserve">
+    <value>mô-đun</value>
+  </data>
+  <data name="IO_MONITOR_SYSTEM" xml:space="preserve">
+    <value>Giám sát đầu vào đầu ra</value>
+  </data>
+  <data name="MULTI_TASKING" xml:space="preserve">
+    <value>Multi Tasking(&amp;M)</value>
+  </data>
+  <data name="START" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="CLOSE" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="YURA_SERVER_IP" xml:space="preserve">
+    <value>Server IP</value>
+  </data>
+  <data name="YURA_SERVER_PORT" xml:space="preserve">
+    <value>Server Port</value>
+  </data>
+  <data name="YURA_SERVER_NETWORK_USE" xml:space="preserve">
+    <value>Use network</value>
+  </data>
+  <data name="YURA_SERVER_MARK_NUMBER" xml:space="preserve">
+    <value>Mark number</value>
+  </data>
+  <data name="YURA_SERVER_SELECT_CODE" xml:space="preserve">
+    <value>Select code</value>
+  </data>
+  <data name="YURA_SERVER_INSERT_CODE" xml:space="preserve">
+    <value>Insert code</value>
+  </data>
+  <data name="YURA_PHASE" xml:space="preserve">
+    <value>Số lần</value>
+  </data>
+  <data name="YURA_USE_COMPRESS" xml:space="preserve">
+    <value>Sử dụng nén</value>
+  </data>
+  <data name="YURA_INSERT_WHEN_ENTR" xml:space="preserve">
+    <value>Gửi thông tin chất lượng khi đưa vào</value>
+  </data>
+  <data name="YURA_INSERT_WHEN_EXIT" xml:space="preserve">
+    <value>Gửi thông tin chất lượng khi xả ra</value>
+  </data>
+  <data name="YURA_PROC_SELECT_CODE" xml:space="preserve">
+    <value>Mã tra cứu công đoạn</value>
+  </data>
+  <data name="YURA_PROC_INSERT_CODE" xml:space="preserve">
+    <value>Mã nhập công đoạn</value>
+  </data>
+  <data name="YURA_PROC_VALID_NUM" xml:space="preserve">
+    <value>Số lần hiệu lực của công đoạn</value>
+  </data>
+  <data name="YURA_PROC_CHECK" xml:space="preserve">
+    <value>Sử dụng kiểm tra công đoạn</value>
+  </data>
+  <data name="YURA_EQID" xml:space="preserve">
+    <value>ID thiết bị</value>
+  </data>
+  <data name="CompanyLabel_Preference" xml:space="preserve">
+    <value>công ty</value>
+  </data>
+  <data name="CFG_BUZZER_DISABLE" xml:space="preserve">
+    <value>Buzzer Disable</value>
+  </data>
+  <data name="CFG_COOL_SV_INVISIBLE" xml:space="preserve">
+    <value>Cool SV Invisible</value>
+  </data>
+  <data name="OPERATOR_EX" xml:space="preserve">
+    <value>Người chịu trách nhiệm2</value>
+  </data>
+  <data name="MESSAGE_OPERATOR_EX_LOGIN" xml:space="preserve">
+    <value>Operator Ex login.</value>
+  </data>
+  <data name="TmpErrAlarmSetting" xml:space="preserve">
+    <value>Temperature Error Setting</value>
+  </data>
+  <data name="TmpUpperLimit" xml:space="preserve">
+    <value>Upper Limit</value>
+  </data>
+  <data name="TmpLowerLimit" xml:space="preserve">
+    <value>Lower Limit</value>
+  </data>
+  <data name="TmpUpperLimit1" xml:space="preserve">
+    <value>Up</value>
+  </data>
+  <data name="TmpLowerLimit1" xml:space="preserve">
+    <value>Low</value>
+  </data>
+  <data name="TmpAllApply" xml:space="preserve">
+    <value>All Apply</value>
+  </data>
+  <data name="AutoAcwTitle" xml:space="preserve">
+    <value>Chiều rộng băng tải anti (mm)</value>
+  </data>
+  <data name="TmpWarnHeat" xml:space="preserve">
+    <value>Heat</value>
+  </data>
+  <data name="TmpWarnEnt" xml:space="preserve">
+    <value>Ent</value>
+  </data>
+  <data name="TmpWarnCool" xml:space="preserve">
+    <value>Cool</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_ERROR" xml:space="preserve">
+    <value>Lỗi truyền thông</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_PORT_OPEN_FAILED" xml:space="preserve">
+    <value>Nguyên nhân: Không thể mở cổng nối tiếp</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_PORT_CLOSED" xml:space="preserve">
+    <value>Nguyên nhân: Cổng nối tiếp đã đóng</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_NO_RESPONSE" xml:space="preserve">
+    <value>Nguyên nhân: PLC không phản hồi</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_INVALID_RESPONSE" xml:space="preserve">
+    <value>Nguyên nhân: Dữ liệu phản hồi PLC không hợp lệ</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_PLC_RESPONSE_ERROR" xml:space="preserve">
+    <value>Nguyên nhân: PLC trả về mã lỗi</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_SERIAL_PORT_ERROR" xml:space="preserve">
+    <value>Nguyên nhân: Lỗi cổng nối tiếp</value>
+  </data>
+  <data name="MESSAGE_WEEKLY_TIMER_IS_IN_OPERATION_CAN_NOT_BE_SHUT_DOWN" xml:space="preserve">
+    <value>Thời gian hàng tuần đi vào hoạt động. Công việc không thể hoàn thành</value>
+  </data>
+  <data name="MESSAGE_MACHINE_IS_WORKING_DO_YOU_WANT_TO_END_WORK" xml:space="preserve">
+    <value>Máy đang hoạt động. Bạn có muốn hoàn thành công việc?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_AUTO_MODE" xml:space="preserve">
+    <value>Bạn có muốn chuyển sang chế độ 'Tự động'?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_AUTO_MODE_WITH_CONVEYOR_WIDTH_ADJUST" xml:space="preserve">
+    <value>Chiều rộng C/V hiện tại khác với giá trị thiết lập. Bạn có muốn thay đổi chế độ hoạt động cho chế độ tự động?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_AUTOSTOP_MODE" xml:space="preserve">
+    <value>Bạn có muốn chuyển sang chế độ 'Dừng tự động'?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_MANUAL_MODE" xml:space="preserve">
+    <value>Bạn có muốn thay đổi chế độ hoạt động cho chế độ thủ công?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_CLEAN_MODE" xml:space="preserve">
+    <value>Bạn có muốn thay đổi chế độ hoạt động cho chế độ làm sạch?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_STOP_MODE" xml:space="preserve">
+    <value>Bạn có muốn chuyển sang chế độ 'Dừng'?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_BYPASS_MODE" xml:space="preserve">
+    <value>Bạn có muốn thay đổi chế độ hoạt động cho chế độ bỏ qua?</value>
+  </data>
+  <data name="MESSAGE_STOP_OF_OPERATION_CAN_STRESS_THE_EQUIPMENT_REALLY_SURE_YOU_WANT_TO_STOP" xml:space="preserve">
+    <value>Dừng máy trong khi hoạt động có thể làm hỏng máy. Bạn có thực sự muốn dừng máy?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_REMOVE_PCB" xml:space="preserve">
+    <value>Bạn có muốn loại bỏ PCB?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_INITIALIZE_THE_QUANTITY_PCB_PRODUCTION" xml:space="preserve">
+    <value>Bạn có muốn thiết lập lại số lượng sản xuất PCB?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_INITIALIZE_THE_DATA" xml:space="preserve">
+    <value>Bạn có muốn thiết lập lại dữ liệu?</value>
+  </data>
+  <data name="MESSAGE_AUTOMATIC_LOGIN" xml:space="preserve">
+    <value>Tự động đăng nhập đã được thực hiện</value>
+  </data>
+  <data name="MESSAGE_LOGIN_REQUIRED" xml:space="preserve">
+    <value>Bạn cần phải đăng nhập</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_1_DIEFFERS_FROM_THE_SET_VALUE" xml:space="preserve">
+    <value>Chiều rộng của băng tải 1 là khác với giá trị thiết lập</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_2_DIEFFERS_FROM_THE_SET_VALUE" xml:space="preserve">
+    <value>Chiều rộng của băng tải 2 là khác với giá trị thiết lập</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_1_WIDTH_CHANGE" xml:space="preserve">
+    <value>Chiều rộng của băng tải 1 đang được thay đổi</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_2_WIDTH_CHANGE" xml:space="preserve">
+    <value>Chiều rộng của băng tải 2 đang được thay đổi </value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_1_WIDTH_WAS_A_COMPLETE_CHANGE" xml:space="preserve">
+    <value>Chiều rộng của băng tải 1 đã được thay đổi</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_2_WIDTH_WAS_A_COMPLETE_CHANGE" xml:space="preserve">
+    <value>Chiều rộng của băng tải 2 đã được thay đổi</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_1_WIDTH_CHANGE" xml:space="preserve">
+    <value>Anti-Conveyor 1 witdh change.</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_2_WIDTH_CHANGE" xml:space="preserve">
+    <value>Anti-Conveyor 2 witdh change.</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_1_WIDTH_WAS_A_COMPLETE_CHANGE" xml:space="preserve">
+    <value>Anti-Conveyor 1 width was a complete change.</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_2_WIDTH_WAS_A_COMPLETE_CHANGE" xml:space="preserve">
+    <value>Anti-Conveyor 2 width was a complete change.</value>
+  </data>
+  <data name="MESSAGE_TEMPERATURE_STABILIZATION_HAS_BEEN_COMPLETED" xml:space="preserve">
+    <value>Ổn định nhiệt độ đã được hoàn thành</value>
+  </data>
+  <data name="MESSAGE_TEMPERATURE_SETTING_CAHNGE_AND_STABILIZTION" xml:space="preserve">
+    <value>Thiết lập nhiệt độ và ổn định đang được thực hiện</value>
+  </data>
+  <data name="MESSAGE_CLEAN_IS_COMPLETE" xml:space="preserve">
+    <value>Làm sạch đã được hoàn thành</value>
+  </data>
+  <data name="MESSAGE_ADMINISTRATOR_LOGIN" xml:space="preserve">
+    <value>Đăng nhập được thực hiện như người quản lý</value>
+  </data>
+  <data name="MESSAGE_OPERATOR_LOGIN" xml:space="preserve">
+    <value>Nó được đăng nhập như nhân sự.</value>
+  </data>
+  <data name="MESSAGE_CHANGE_AUTO_MODE" xml:space="preserve">
+    <value>Thay đổi chế độ tự động.</value>
+  </data>
+  <data name="MESSAGE_CHANGE_AUTOSTOP_MODE" xml:space="preserve">
+    <value>Chế độ hoạt động được thay đổi với chế độ dừng tự động</value>
+  </data>
+  <data name="MESSAGE_CHANGE_MANUAL_MODE" xml:space="preserve">
+    <value>Chế độ hoạt động được thay đổi với chế độ thủ công</value>
+  </data>
+  <data name="MESSAGE_CHANGE_CLEAN_MODE" xml:space="preserve">
+    <value>Chế độ hoạt động được thay đổi với chế độ làm sạch</value>
+  </data>
+  <data name="MESSAGE_CHANGE_STOP_MODE" xml:space="preserve">
+    <value>Chế độ hoạt động được thay đổi để dừng</value>
+  </data>
+  <data name="MESSAGE_CHANGE_BYPASS_MODE" xml:space="preserve">
+    <value>Chế độ hoạt động được thay đổi với chế độ bỏ qua</value>
+  </data>
+  <data name="MESSAGE_FILE_NOTICE_N2BLOCKTIME" xml:space="preserve">
+    <value>Thời gian tắt N2</value>
+  </data>
+  <data name="MESSAGE_PASSWORD_IS_INCORRECT" xml:space="preserve">
+    <value>Mật khẩu không đúng</value>
+  </data>
+  <data name="MESSAGE_USER_NAME_DOES_NOT_EXIST" xml:space="preserve">
+    <value>Không có tên người dùng</value>
+  </data>
+  <data name="MESSAGE_FILE_DELETE" xml:space="preserve">
+    <value>Bạn có muốn xóa?</value>
+  </data>
+  <data name="MESSAGE_FILE_EDIT" xml:space="preserve">
+    <value>Bạn có muốn sửa?</value>
+  </data>
+  <data name="MESSAGE_FILE_OPEN" xml:space="preserve">
+    <value>Bạn có muốn mở?</value>
+  </data>
+  <data name="MESSAGE_FILE_SAVE" xml:space="preserve">
+    <value>Bạn có muốn lưu?</value>
+  </data>
+  <data name="MESSAGE_THE_SAME_FILE_NAE_ALREADY_EXISTS_DO_YOU_WANT_TO_OVERWRITE_IT" xml:space="preserve">
+    <value>Tệp cùng tên tồn tại. Bạn có muốn ghi đè không?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_DELETE_FILE" xml:space="preserve">
+    <value>Bạn có muốn xóa tệp?</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_WIDTH_ADJUST" xml:space="preserve">
+    <value>Bạn có muốn điều chỉnh độ rộng C/V</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_WIDTH_ADJUST" xml:space="preserve">
+    <value>Would you want to adjust the anti-conveyor width?</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_WIDTH_ADJUST_WHEN_DIFFERENCE_SV_WITH_PV" xml:space="preserve">
+    <value>Độ rộng C/V hiện tại khác với giá trị thiết lập. Bạn có muốn thay đổi độ rộng băng tải? </value>
+  </data>
+  <data name="M0001" xml:space="preserve">
+    <value>The SV and PV of the anti-conveyor width are different.</value>
+  </data>
+  <data name="M0002" xml:space="preserve">
+    <value>Would you adjust the anti-conveyor width?</value>
+  </data>
+  <data name="M0003" xml:space="preserve">
+    <value>Would you change the auto mode?</value>
+  </data>
+  <data name="MESSAGE_SET_VALUE_IS_INCORRECT_PLEASE_RE_ENTER" xml:space="preserve">
+    <value>Giá trị đặt không đúng. Vui lòng nhập giá trị thử lần nữa</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_DOES_NOT_WORK_CONVEYOR_TO_OPERATE" xml:space="preserve">
+    <value>Băng tải không hoạt động. Băng tải Bạn có muốn lái xe?</value>
+  </data>
+  <data name="MESSAGE_LUBRICATION_IS_NOT_TO_STOP_THE_CONVEYOR" xml:space="preserve">
+    <value>Kể từ khi băng tải dừng lại, nó không có thể thêm dầu</value>
+  </data>
+  <data name="MESSAGE_MODIFIED_COMPLETE" xml:space="preserve">
+    <value>Sửa đổi được hoàn thành</value>
+  </data>
+  <data name="MESSAGE_REALLY_WANT_TO_EDIT_IT" xml:space="preserve">
+    <value>Bạn có thực sự muốn chỉnh sửa?</value>
+  </data>
+  <data name="MESSAGE_PLEASE_ENTER_THE_ID" xml:space="preserve">
+    <value>Vui lòng nhập ID</value>
+  </data>
+  <data name="MESSAGE_ITS_NAME_IS_NOT_REGISTERED" xml:space="preserve">
+    <value>ID không đúng</value>
+  </data>
+  <data name="MESSAGE_PASSWORD_YOU_ENTERED_DO_NOT_MATCH_PLEASE_CHECK" xml:space="preserve">
+    <value>Mật khẩu không đúng. Xin vui lòng xác nhận mật khẩu</value>
+  </data>
+  <data name="MESSAGE_USERNAME_OR_PASSWORD_IS_NOT_CORRECT" xml:space="preserve">
+    <value>Tên người dùng hoặc mật khẩu không đúng</value>
+  </data>
+  <data name="MESSAGE_ADD_MANAGER_TO_COMPLEATE" xml:space="preserve">
+    <value>Quản lý được thêm vào</value>
+  </data>
+  <data name="MESSAGE_THE_SAME_USER_NAME_ALREADY_EXISTS" xml:space="preserve">
+    <value>Tên người dùng đã tồn tại</value>
+  </data>
+  <data name="MESSAGE_ADD_OPERATOR_TO_COMPLEATE" xml:space="preserve">
+    <value>Người chịu trách nhiệm được thêm vào</value>
+  </data>
+  <data name="MESSAGE_REALLY_WANT_TO_DELETE_IT" xml:space="preserve">
+    <value>Bạn có thực sự muốn xóa không?</value>
+  </data>
+  <data name="MESSAGE_DELETE_TO_COMPLETE" xml:space="preserve">
+    <value>Nó đã bị xóa</value>
+  </data>
+  <data name="MESSAGE_DELETE_THE_DATA_SAVED_TODAY" xml:space="preserve">
+    <value>Các dữ liệu lưu hôm nay đã bị xóa. Bạn có muốn tiếp tục không?</value>
+  </data>
+  <data name="MESSAGE_APPLY" xml:space="preserve">
+    <value>Bạn có muốn áp dụng?</value>
+  </data>
+  <data name="MESSAGE_NEED_32_CHANNEL" xml:space="preserve">
+    <value>32 kênh là cần thiết</value>
+  </data>
+  <data name="MESSAGE_YOU_CAN_NOT_USE_MORE_THAN_32_CHANNELS" xml:space="preserve">
+    <value>Bạn không thể sử dụng nhiều hơn 32 kênh.</value>
+  </data>
+  <data name="MESSAGE_CAN_NOT_BE_OPENED" xml:space="preserve">
+    <value>Không thể mở</value>
+  </data>
+  <data name="MESSAGE_PSA_TO_OPERATE" xml:space="preserve">
+    <value>Bạn có muốn vận hành PSA?</value>
+  </data>
+  <data name="MESSAGE_PSA_ON_WHEN_AUTO_CLEAN_MODE_TO_CHANGED" xml:space="preserve">
+    <value>Vận hành PSA sau khi đổi sang chế độ làm sạch (Chế độ tự động, chế độ làm sạch)</value>
+  </data>
+  <data name="MESSAGE_PSA_OFF_WHEN_AUTOSTOP_STOP_MODE_TO_CHANGED" xml:space="preserve">
+    <value>Dừng PSA sau khi thay đổi chế độ (Chế độ dừng tự động, chế độ dừng)</value>
+  </data>
+  <data name="MESSAGE_START_TEMPERATURE_CALIBRATION" xml:space="preserve">
+    <value>Nhiệt độ hiệu chuẩn đã bắt đầu</value>
+  </data>
+  <data name="MESSAGE_COMPLETE_TEMPERATURE_CALIBRATION" xml:space="preserve">
+    <value>Nhiệt độ hiệu chuẩn đã hoàn thành</value>
+  </data>
+  <data name="MESSAGE_STOP_TEMPERATURE_CALIBRATION" xml:space="preserve">
+    <value>Nhiệt độ hiệu chuẩn đã dừng lại</value>
+  </data>
+  <data name="MESSAGE_START_N2_CALIBRATION" xml:space="preserve">
+    <value>N2 hiệu chuẩn đã bắt đầu</value>
+  </data>
+  <data name="MESSAGE_COMPLETE_N2_CALIBRATION" xml:space="preserve">
+    <value>N2 hiệu chuẩn đã hoàn thành</value>
+  </data>
+  <data name="MESSAGE_STOP_N2_CALIBRATION" xml:space="preserve">
+    <value>N2 hiệu chuẩn đã dừng lại</value>
+  </data>
+  <data name="MESSAGE_NOTE_OXYGEN_AND_THERMOMETER_CALIBRATION_CONCURRENT_OPERATIONS" xml:space="preserve">
+    <value>Chú ý: Nhiệt độ điều khiển và O2 điều khiển không thể đồng thời điều chỉnh </value>
+  </data>
+  <data name="MESSAGE_PLEASE_COMPLETE_OR_STOP_BY_AFTER_WORK_ONE_DEVICE" xml:space="preserve">
+    <value>Vui lòng điều chỉnh một trong số chúng sau khi hoàn thành hoặc dừng hoạt động của cái khác </value>
+  </data>
+  <data name="MESSAGE_IS_GETTING_READY_TO_START_THE_CALIBRATION_REMINDING_TIME" xml:space="preserve">
+    <value>Chuẩn bị đang được thực hiện để bắt đầu hiệu chuẩn. Thời gian còn lại</value>
+  </data>
+  <data name="MESSAGE_INI_FILE_INVALID" xml:space="preserve">
+    <value>Tệp *. INI là không đúng</value>
+  </data>
+  <data name="MESSAGE_PCB_WAS_NOT_DETECTED_N2_IS_BLOCKED" xml:space="preserve">
+    <value>Kể từ khi một PCB không được chuyển giao trong, N2 cung cấp sẽ được dừng lại</value>
+  </data>
+  <data name="MESSAGE_PCB_WAS_DETECTED_N2_SUPPLY_TO_START" xml:space="preserve">
+    <value>Kể từ khi một PCB được chuyển giao trong, N2 cung cấp sẽ được bắt đầu </value>
+  </data>
+  <data name="MESSAGE_INI_FILE_VERSION_DOES_NOT_MATCH" xml:space="preserve">
+    <value>Tập tin không phù hợp.</value>
+  </data>
+  <data name="MESSAGE_SSMC_SERVER_PORT_IS_IN_USE" xml:space="preserve">
+    <value>SSMC server port is in use.</value>
+  </data>
+  <data name="AL0001" xml:space="preserve">
+    <value>Dừng khẩn cấp</value>
+  </data>
+  <data name="AL0002" xml:space="preserve">
+    <value>Lỗi tốc độ băng tải</value>
+  </data>
+  <data name="AL0003" xml:space="preserve">
+    <value>lỗi chiều rộng băng tải</value>
+  </data>
+  <data name="AL0004" xml:space="preserve">
+    <value>Lỗi quá tải biến tần nhiệt</value>
+  </data>
+  <data name="AL0005" xml:space="preserve">
+    <value>lỗi quá tải</value>
+  </data>
+  <data name="AL0006" xml:space="preserve">
+    <value>lỗi PCB rơi</value>
+  </data>
+  <data name="AL0007" xml:space="preserve">
+    <value>lỗi dừng PCB</value>
+  </data>
+  <data name="AL0008" xml:space="preserve">
+    <value>lỗi nhiệt độ cao</value>
+  </data>
+  <data name="AL0009" xml:space="preserve">
+    <value>lỗi nhiệt độ thấp hơn</value>
+  </data>
+  <data name="AL0010" xml:space="preserve">
+    <value>lỗi cảm biến nhiệt độ</value>
+  </data>
+  <data name="AL0011" xml:space="preserve">
+    <value>Lỗi quạt quá nóng</value>
+  </data>
+  <data name="AL0012" xml:space="preserve">
+    <value>[X115] Lỗi báo quá nhiệt BM/động cơ</value>
+  </data>
+  <data name="AL0013" xml:space="preserve">
+    <value>bìa mở</value>
+  </data>
+  <data name="AL0014" xml:space="preserve">
+    <value>Lỗi thả PCB, Dừng máy nóng </value>
+  </data>
+  <data name="AL0015" xml:space="preserve">
+    <value>Lỗi nhiệt độ, Dừng máy nóng </value>
+  </data>
+  <data name="AL0016" xml:space="preserve">
+    <value>[X000] Lỗi báo cháy</value>
+  </data>
+  <data name="AL0017" xml:space="preserve">
+    <value>Lỗi thấp áp N2</value>
+  </data>
+  <data name="AL0018" xml:space="preserve">
+    <value>Lỗi thấp áp N2</value>
+  </data>
+  <data name="AL0019" xml:space="preserve">
+    <value>lỗi thiết PPM</value>
+  </data>
+  <data name="AL0020" xml:space="preserve">
+    <value>[X010] Lỗi bộ điều khiển an toàn</value>
+  </data>
+  <data name="AL0021" xml:space="preserve">
+    <value>Lỗi ( IKURA FAN)</value>
+  </data>
+  <data name="AL0022" xml:space="preserve">
+    <value>RPPM vượt giới hạn tiêu chuẩn</value>
+  </data>
+  <data name="AL0023" xml:space="preserve">
+    <value>Lỗi chiều rộng băng tải(SV)</value>
+  </data>
+  <data name="AL0024" xml:space="preserve">
+    <value>Rs485 lỗi truyền thông</value>
+  </data>
+  <data name="AL0025" xml:space="preserve">
+    <value>Lỗi  (BLOWER MOTOR)</value>
+  </data>
+  <data name="AL0026" xml:space="preserve">
+    <value>Lỗi  RTPM</value>
+  </data>
+  <data name="AL0027" xml:space="preserve">
+    <value>Sai số dòng chảy N2</value>
+  </data>
+  <data name="AL0028" xml:space="preserve">
+    <value>Cảnh báo giới hạn nhiệt độ trên</value>
+  </data>
+  <data name="AL0029" xml:space="preserve">
+    <value>Cảnh báo giới hạn nhiệt độ thấp hơn</value>
+  </data>
+  <data name="AL0030" xml:space="preserve">
+    <value>Lỗi máy làm mát (X012)</value>
+  </data>
+  <data name="AL0031" xml:space="preserve">
+    <value>lỗi điện (X205)</value>
+  </data>
+  <data name="AL0032" xml:space="preserve">
+    <value>[X510] Lỗi lưu lượng bộ phân tích O₂ (dưới 150 L) | Lỗi chiller | [X305 (N70B92SD)] Hỏng bộ phân tích oxy (dưới 300 mV)</value>
+  </data>
+  <data name="AL0033" xml:space="preserve">
+    <value>Lỗi động cơ dừng</value>
+  </data>
+  <data name="AL0034" xml:space="preserve">
+    <value>Lỗi máy quét mã vạch</value>
+  </data>
+  <data name="AL0035" xml:space="preserve">
+    <value>[SSMD] No PGM exists</value>
+  </data>
+  <data name="AL0036" xml:space="preserve">
+    <value>[SSMD] ADC Host Error</value>
+  </data>
+  <data name="AL0037" xml:space="preserve">
+    <value>Vượt quá phạm vi cho phép chiều rộng băng tải anti</value>
+  </data>
+  <data name="AL0038" xml:space="preserve">
+    <value>Vượt quá giới hạn chiều rộng băng tải anti</value>
+  </data>
+  <data name="AL0039" xml:space="preserve">
+    <value>Vượt quá phạm vi cho phép của lực hút</value>
+  </data>
+  <data name="AL0040" xml:space="preserve">
+    <value>[RPMS] Lỗi COM</value>
+  </data>
+  <data name="AL0041" xml:space="preserve">
+    <value>[RPMS] Lỗi RPM</value>
+  </data>
+  <data name="AL0042" xml:space="preserve">
+    <value>Mất kết nối truyền thông MES | [PJ] Lỗi MES không phản hồi</value>
+  </data>
+  <data name="AL0043" xml:space="preserve">
+    <value>Lỗi mã vạch 1L | Mất kết nối truyền thông RTPM | [PJ] Lỗi mã vạch</value>
+  </data>
+  <data name="AL0044" xml:space="preserve">
+    <value>Lỗi mã vạch 2L | Lỗi nhiệt độ FMS</value>
+  </data>
+  <data name="AL0045" xml:space="preserve">
+    <value>3L Barcode Error</value>
+  </data>
+  <data name="AL0046" xml:space="preserve">
+    <value>4L Barcode Error</value>
+  </data>
+  <data name="AL0047" xml:space="preserve">
+    <value>1L Scanner Error</value>
+  </data>
+  <data name="AL0048" xml:space="preserve">
+    <value>2L Scanner Error</value>
+  </data>
+  <data name="AL0049" xml:space="preserve">
+    <value>3L Scanner Error</value>
+  </data>
+  <data name="AL0050" xml:space="preserve">
+    <value>4L Scanner Error</value>
+  </data>
+  <data name="MESSAGE_OPERATOR_01" xml:space="preserve">
+    <value>All the blower Motors have not checked. Please, check all the blower Motors.</value>
+  </data>
+  <data name="MESSAGE_OPERATOR_02" xml:space="preserve">
+    <value>All the blower Motors have not checked. If you want to turn on the heaters, you have to check all the blower motors.</value>
+  </data>
+  <data name="M1000" xml:space="preserve">
+    <value>The production is NOT completed yet! Please, wait for minute.</value>
+  </data>
+  <data name="MOBIS_MENU" xml:space="preserve">
+    <value>Hyundai Mobis</value>
+  </data>
+  <data name="MOBIS_SETTING" xml:space="preserve">
+    <value>Xem cài đặt</value>
+  </data>
+  <data name="MOBIS_LOG" xml:space="preserve">
+    <value>Xem log</value>
+  </data>
+  <data name="MOBIS_EFFICIENCY" xml:space="preserve">
+    <value>Xem hiệu suất HEATER</value>
+  </data>
+  <data name="AutoStopDisable" xml:space="preserve">
+    <value>Sản phẩm đang được sản xuất, chỉ có thể chuyển sang chế độ vận hành tự động sau khi hoàn tất sản xuất.</value>
+  </data>
+  <data name="SleepModeInterval" xml:space="preserve">
+    <value>Thời gian trễ (giờ:phút:giây)</value>
+  </data>
+  <data name="SleepModeAutoExe" xml:space="preserve">
+    <value>Có tự động chạy hay không</value>
+  </data>
+  <data name="SleepModeLv1" xml:space="preserve">
+    <value>Chế độ ngủ Lv 1</value>
+  </data>
+  <data name="SleepModeLv2" xml:space="preserve">
+    <value>Chế độ ngủ Lv 2</value>
+  </data>
+  <data name="WakeupMode" xml:space="preserve">
+    <value>Chế độ đánh thức</value>
+  </data>
+  <data name="SleepMode" xml:space="preserve">
+    <value>Chế độ ngủ</value>
+  </data>
+  <data name="SleepModeEnabled" xml:space="preserve">
+    <value>Kích hoạt chế độ ngủ</value>
+  </data>
+  <data name="UseMonitoringOfFmsCirculationTemperature" xml:space="preserve">
+    <value>Sử dụng giám sát nhiệt độ tuần hoàn FMS</value>
+  </data>
+  <data name="EnabledFlashingUI" xml:space="preserve">
+    <value>Kích hoạt chức năng bật đèn UI khi ổn định</value>
+  </data>
+  <data name="Enabled display out of range" xml:space="preserve">
+    <value>Kích hoạt chức năng hiển thị vượt phạm vi giới hạn trên/dưới</value>
+  </data>
+  <data name="EnableDisplay_TC" xml:space="preserve">
+    <value>Sử dụng hiển thị trạng thái ổn định nhiệt độ</value>
+  </data>
+  <data name="EnableDisplay_SMEMA" xml:space="preserve">
+    <value>Sử dụng hiển thị trạng thái SMEMA</value>
+  </data>
+  <data name="EnableDisplay_N2" xml:space="preserve">
+    <value>Sử dụng hiển thị trạng thái ổn định khí N₂</value>
+  </data>
+  <data name="RPMS_chkHideUI" xml:space="preserve">
+    <value>Ẩn UI</value>
+  </data>
+  <data name="ChkUseRPMS" xml:space="preserve">
+    <value>Sử dụng RPMS</value>
+  </data>
+  <data name="RPMS_Tab" xml:space="preserve">
+    <value>Giám sát RPMS</value>
+  </data>
+  <data name="RPMS_Sets" xml:space="preserve">
+    <value>Giá trị cài đặt</value>
+  </data>
+  <data name="RPMS_Ucls" xml:space="preserve">
+    <value>Giá trị giới hạn trên (rpm)</value>
+  </data>
+  <data name="RPMS_Lcls" xml:space="preserve">
+    <value>Giá trị giới hạn dưới (rpm)</value>
+  </data>
+  <data name="RPMS_enableCoolMotors" xml:space="preserve">
+    <value>Sử dụng động cơ làm mát</value>
+  </data>
+  <data name="RPMS_HideValues" xml:space="preserve">
+    <value>Ẩn giá trị</value>
+  </data>
+  <data name="RPMS_ChkUseBot" xml:space="preserve">
+    <value>Sử dụng phần dưới</value>
+  </data>
+  <data name="EnableHoMonitor" xml:space="preserve">
+    <value>Sử dụng giám sát công suất HEATER</value>
+  </data>
+  <data name="HOMonitorOption" xml:space="preserve">
+    <value>Tùy chọn giám sát HO</value>
+  </data>
+  <data name="HOMonitor" xml:space="preserve">
+    <value>Giám sát HO</value>
+  </data>
+  <data name="AutoCleanMode" xml:space="preserve">
+    <value>CLEANING</value>
+  </data>
+  <data name="TabAutoClean" xml:space="preserve">
+    <value>Tự động làm sạch</value>
+  </data>
+  <data name="AcmLblOption" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="AcmLblUptime" xml:space="preserve">
+    <value>Thời gian tự động làm sạch (giờ:phút:giây)</value>
+  </data>
+  <data name="MessageBox_AcmSetAgain" xml:space="preserve">
+    <value>Cài đặt không đúng. Vui lòng cài đặt lại.</value>
+  </data>
+  <data name="AcmGrpModeAfterCleaning" xml:space="preserve">
+    <value>Chế độ sau làm sạch</value>
+  </data>
+  <data name="AcmRdoChangeAutoStopMode" xml:space="preserve">
+    <value>Chuyển sang chế độ dừng tự động</value>
+  </data>
+  <data name="AcmRdoChangeAutoRunMode" xml:space="preserve">
+    <value>Chuyển sang chế độ tự động</value>
+  </data>
+  <data name="AcmRdoChangeManualRunMode" xml:space="preserve">
+    <value>Chuyển sang chế độ thủ công</value>
+  </data>
+  <data name="LblDistancePerRotation" xml:space="preserve">
+    <value>Quãng đường di chuyển của encoder</value>
+  </data>
+  <data name="LblPulsePerRotation" xml:space="preserve">
+    <value>Số xung encoder</value>
+  </data>
+  <data name="LblConveyorLength" xml:space="preserve">
+    <value>Chiều dài băng tải</value>
+  </data>
+  <data name="AL51" xml:space="preserve">
+    <value>[X900] Lỗi quá nhiệt quạt làm mát nắp</value>
+  </data>
+  <data name="AL52" xml:space="preserve">
+    <value>[X313] Lỗi cửa đang mở</value>
+  </data>
+  <data name="AL53" xml:space="preserve">
+    <value>Lỗi chậm ổn định nhiệt độ</value>
+  </data>
+  <data name="AL54" xml:space="preserve">
+    <value>[X1106_X1107 (TRN3A124S)] Lỗi hoạt động động cơ hút xả cửa vào/ra</value>
+  </data>
+  <data name="AL55" xml:space="preserve">
+    <value>[X1006 (Samsung Electronics Wireless / Samsung Electronics VD)] Cảnh báo quá dòng HEATER (OCR)</value>
+  </data>
+  <data name="AL56" xml:space="preserve">
+    <value>[X100] Lỗi quá nhiệt biến áp</value>
+  </data>
+  <data name="AL57" xml:space="preserve">
+    <value>[X315 (Samsung Electronics Wireless)] Lỗi UISYS</value>
+  </data>
+  <data name="AL58" xml:space="preserve">
+    <value>[X1200] Lỗi áp suất van tay</value>
+  </data>
+  <data name="AL59" xml:space="preserve">
+    <value>Lỗi truyền thông bộ đệm làm mát Pamex</value>
+  </data>
+  <data name="AL60" xml:space="preserve">
+    <value>Lỗi truyền thông: PLC 2</value>
+  </data>
+  <data name="AL61" xml:space="preserve">
+    <value>Lỗi truyền thông: động cơ bước điều khiển ống xả</value>
+  </data>
+  <data name="AL62" xml:space="preserve">
+    <value>MES Alarm Occurred</value>
+  </data>
+  <data name="AL63" xml:space="preserve">
+    <value>SMC Flow Rate Controler Error</value>
+  </data>
+  <data name="AL64" xml:space="preserve">
+    <value>Lỗi lưu lượng kế N2</value>
+  </data>
+  <data name="AL65" xml:space="preserve">
+    <value>Lỗi áp suất điều chỉnh</value>
+  </data>
+  <data name="AL66" xml:space="preserve">
+    <value>Lỗi áp suất ống xả</value>
+  </data>
+  <data name="btnTurnOffTowerLampInManualMode1" xml:space="preserve">
+    <value>Lamp OFF</value>
+  </data>
+  <data name="chkUseTurningOffTowerLampInManualMode" xml:space="preserve">
+    <value>Use turning off tower lamp in manual mode</value>
+  </data>
+  <data name="btnTurnOffTowerLampInManualModeClickMessage1" xml:space="preserve">
+    <value>Would you like to turn off tower lamp?</value>
+  </data>
+  <data name="btnTurnOffTowerLampInManualModeClickMessage2" xml:space="preserve">
+    <value>Would you like to turn on tower lamp?</value>
+  </data>
+  <data name="btnTurnOffTowerLampInManualMode2" xml:space="preserve">
+    <value>Lamp ON</value>
+  </data>
+  <data name="FTD_MenuShowSettings" xml:space="preserve">
+    <value>Giám sát FMS</value>
+  </data>
+  <data name="FMSTemperatureMonitorSettingDialog" xml:space="preserve">
+    <value>Cài đặt giám sát nhiệt độ FMS</value>
+  </data>
+  <data name="LblFmsTemperatureUpLoAlarmSetting" xml:space="preserve">
+    <value>Cài đặt giới hạn trên/dưới</value>
+  </data>
+  <data name="GrpUpperLimit" xml:space="preserve">
+    <value>Giới hạn trên (phát sinh cảnh báo khi vượt quá)</value>
+  </data>
+  <data name="GrpLowerLimit" xml:space="preserve">
+    <value>Giới hạn dưới (phát sinh cảnh báo khi thấp hơn)</value>
+  </data>
+  <data name="FmsTmpMntSettingOkConfirm" xml:space="preserve">
+    <value>Bạn có muốn áp dụng không?</value>
+  </data>
+  <data name="LblSensorCount" xml:space="preserve">
+    <value>Số lượng cảm biến</value>
+  </data>
+  <data name="LblExitZone" xml:space="preserve">
+    <value>Vùng ra</value>
+  </data>
+  <data name="TmpWarnExit" xml:space="preserve">
+    <value>Cửa ra</value>
+  </data>
+  <data name="AutoClean" xml:space="preserve">
+    <value>Tự động làm sạch</value>
+  </data>
+  <data name="AutoCleanSettings" xml:space="preserve">
+    <value>Cài đặt tự động làm sạch</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Áp dụng</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="WouldYouLikeToApply" xml:space="preserve">
+    <value>Bạn có muốn áp dụng không?</value>
+  </data>
+  <data name="minutes" xml:space="preserve">
+    <value>minutes</value>
+  </data>
+  <data name="seconds" xml:space="preserve">
+    <value>seconds</value>
+  </data>
+  <data name="hours" xml:space="preserve">
+    <value>hours</value>
+  </data>
+  <data name="ThisFileDoesNotExist" xml:space="preserve">
+    <value>This file does not exist.</value>
+  </data>
+  <data name="RecipeChangeFailed" xml:space="preserve">
+    <value>Recipe Change Failed</value>
+  </data>
+  <data name="AutoCleaning" xml:space="preserve">
+    <value>Tự động làm sạch</value>
+  </data>
+  <data name="UseEntry" xml:space="preserve">
+    <value>Use Entry</value>
+  </data>
+  <data name="UseExit" xml:space="preserve">
+    <value>Use Exit</value>
+  </data>
+  <data name="WeeklyTimer01" xml:space="preserve">
+    <value>[Bắt đầu bộ hẹn giờ tuần (1)] Đã đăng nhập bằng thông tin gần nhất.</value>
+  </data>
+  <data name="WeeklyTimer02" xml:space="preserve">
+    <value>[Bắt đầu bộ hẹn giờ tuần (2)] Đã chuyển thiết bị sang [chế độ thủ công].</value>
+  </data>
+  <data name="WeeklyTimer03" xml:space="preserve">
+    <value>[Bắt đầu bộ hẹn giờ tuần (3)] Đã chuyển sang công thức cuối cùng.</value>
+  </data>
+  <data name="WeeklyTimer04" xml:space="preserve">
+    <value>[Bắt đầu bộ hẹn giờ tuần (4)] Đã chuyển thiết bị sang [chế độ tự động].</value>
+  </data>
+  <data name="UseEcMonitor" xml:space="preserve">
+    <value>Sử dụng giám sát EC</value>
+  </data>
+  <data name="EcMonitor" xml:space="preserve">
+    <value>Giám sát EC</value>
+  </data>
+  <data name="EcMonitorOption" xml:space="preserve">
+    <value>Tùy chọn giám sát EC</value>
+  </data>
+  <data name="LblLogInterval" xml:space="preserve">
+    <value>Chu kỳ ghi log (giây)</value>
+  </data>
+  <data name="ChkEnabledPlc2" xml:space="preserve">
+    <value>Sử dụng PLC 2</value>
+  </data>
+  <data name="ChkEnabledFlowrateMonitor" xml:space="preserve">
+    <value>Sử dụng giám sát lưu lượng khí N₂</value>
+  </data>
+  <data name="ChkEnabledDuctMonitor" xml:space="preserve">
+    <value>Sử dụng giám sát ống xả</value>
+  </data>
+  <data name="ChkEnabledRegulatorMonitor" xml:space="preserve">
+    <value>Sử dụng giám sát bộ điều áp</value>
+  </data>
+  <data name="ThereIsNoID" xml:space="preserve">
+    <value>Không có ID quản lý nào được đăng ký. Vui lòng đăng ký rồi thử lại.</value>
+  </data>
+  <data name="Error01" xml:space="preserve">
+    <value>Lane 1 đang trong quá trình sản xuất, không áp dụng cài đặt chiều rộng băng tải.</value>
+  </data>
+  <data name="Error02" xml:space="preserve">
+    <value>Lane 2 đang trong quá trình sản xuất, không áp dụng cài đặt chiều rộng băng tải.</value>
+  </data>
+  <data name="Error03" xml:space="preserve">
+    <value>Lane 1 đang trong quá trình sản xuất, không áp dụng cài đặt chiều rộng băng tải anti.</value>
+  </data>
+  <data name="Error04" xml:space="preserve">
+    <value>Lane 2 đang trong quá trình sản xuất, không áp dụng cài đặt chiều rộng băng tải anti.</value>
+  </data>
+  <data name="LblTemperatureStabilizationDelayCheckTime" xml:space="preserve">
+    <value>Thời gian cảnh báo trễ ổn định nhiệt độ</value>
+  </data>
+  <data name="EmergencyForm_Title1" xml:space="preserve">
+    <value>DỪNG KHẨN CẤP</value>
+  </data>
+  <data name="EmergencyForm_Title2" xml:space="preserve">
+    <value>CẢNH BÁO</value>
+  </data>
+  <data name="EmergencyForm_Title3" xml:space="preserve">
+    <value>TRÌNH HUỐNG DỪNG KHẨN CẤP</value>
+  </data>
+  <data name="WarningForm_Title1" xml:space="preserve">
+    <value>KHÓA LOTO SW HOẠT ĐỘNG</value>
+  </data>
+  <data name="WarningForm_Title2" xml:space="preserve">
+    <value>KHÔNG HOẠT ĐỘNG</value>
+  </data>
+  <data name="WarningForm_Title3" xml:space="preserve">
+    <value>HOẠT ĐỘNG BẤT THƯỜNG</value>
+  </data>
+  <data name="CoverOpen" xml:space="preserve">
+    <value>NẮP MỞ</value>
+  </data>
+  <data name="CoverOpenSituation" xml:space="preserve">
+    <value>tình huống CHE MỞ</value>
+  </data>
+  <data name="UseConfirmationMessage" xml:space="preserve">
+    <value>Sử dụng tin nhắn xác nhận</value>
+  </data>
+  <data name="STABILIZATION_TIME" xml:space="preserve">
+    <value>Thời gian ổn định</value>
+  </data>
+  <data name="MESSAGE_HEATER_POWER_TIME_OUT_ALARM" xml:space="preserve">
+    <value>Cảnh báo hết thời gian nguồn gia nhiệt</value>
+  </data>
+  <data name="STD_TSM_DLL_ERROR" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi khởi tạo mô-đun máy quét mã vạch.
+Vui lòng khởi động lại máy tính và thử lại.
+Nếu sự cố vẫn tiếp diễn, hãy liên hệ với quản trị viên.</value>
+  </data>
+  <data name="STOP" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="PleaseSetTheN2Supply" xml:space="preserve">
+    <value>Vui lòng thiết lập nguồn cung cấp N2.</value>
+  </data>
+  <data name="O2AnalyzerSupply" xml:space="preserve">
+    <value>Supply</value>
+  </data>
+  <data name="O2AnalyzerReflow" xml:space="preserve">
+    <value>Reflow</value>
+  </data>
+  <data name="O2Analyzer" xml:space="preserve">
+    <value>Máy phân tích O2</value>
+  </data>
+  <data name="N2FlowRate" xml:space="preserve">
+    <value>Lưu lượng N2</value>
+  </data>
+  <data name="FrontCurtainZone" xml:space="preserve">
+    <value>Front Zone</value>
+  </data>
+  <data name="ExitCurtainZone" xml:space="preserve">
+    <value>Exit Zone</value>
+  </data>
+  <data name="CYCLE_TIME_AUTO" xml:space="preserve">
+    <value>Cycle Time Auto</value>
+  </data>
+  <data name="AutoStartInProgress" xml:space="preserve">
+    <value>Đang khởi động tự động.</value>
+  </data>
+  <data name="AUTO" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="N2Pressure" xml:space="preserve">
+    <value>Áp suất N₂</value>
+  </data>
+  <data name="Enery_Sleep_Mode_Title" xml:space="preserve">
+    <value>Vui lòng chọn mức hiệu suất năng lượng.</value>
+  </data>
+  <data name="Energy_Sleep_Run_Message" xml:space="preserve">
+    <value>Bạn có muốn áp dụng chế độ tiết kiệm năng lượng đã chọn không?</value>
+  </data>
+  <data name="Is_N2Mode_Message" xml:space="preserve">
+    <value>Hiện tại không ở chế độ N2.</value>
+  </data>
+  <data name="Energy_SaveMode_Modifiy_Text" xml:space="preserve">
+    <value>Thay đổi</value>
+  </data>
+  <data name="Energy_SaveMode_Password_Text" xml:space="preserve">
+    <value>Mật khẩu</value>
+  </data>
+  <data name="PasswordIncorrect" xml:space="preserve">
+    <value>Mật khẩu không chính xác.</value>
+  </data>
+  <data name="NotConnectedToMES" xml:space="preserve">
+    <value>Chưa kết nối MES</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2_MODE_NAME" xml:space="preserve">
+    <value>N2 Mode Name</value>
+  </data>
+  <data name="MPSA_MENU_CONNECTION_SETTINGS" xml:space="preserve">
+    <value>Cài đặt kết nối</value>
+  </data>
+  <data name="MPSA_PASSWORD" xml:space="preserve">
+    <value>Mật khẩu</value>
+  </data>
+  <data name="MPSA_PASSWORD_INCORRECT" xml:space="preserve">
+    <value>Mật khẩu không chính xác.</value>
+  </data>
+  <data name="MPSA_MENU_LOG" xml:space="preserve">
+    <value>Nhật ký</value>
+  </data>
+  <data name="MPSA_TANK_VALVE" xml:space="preserve">
+    <value>Van bồn (M)PSA</value>
+  </data>
+  <data name="MPSA_SETUP" xml:space="preserve">
+    <value>Cài đặt (M)PSA</value>
+  </data>
+  <data name="MPSA_SET_TIME" xml:space="preserve">
+    <value>Cài đặt thời gian</value>
+  </data>
+  <data name="MPSA_SWING_TIME" xml:space="preserve">
+    <value>Thời gian chuyển</value>
+  </data>
+  <data name="MPSA_VENT_TIME" xml:space="preserve">
+    <value>Thời gian xả</value>
+  </data>
+  <data name="MPSA_AUTO_CALCULATE_VENT" xml:space="preserve">
+    <value>Tự động tính thời gian xả</value>
+  </data>
+  <data name="MPSA_VENT_DELAY_TIME" xml:space="preserve">
+    <value>Độ trễ xả</value>
+  </data>
+  <data name="MPSA_EQ_TIME" xml:space="preserve">
+    <value>Thời gian cân bằng</value>
+  </data>
+  <data name="MPSA_SWING_DELAY_TIME" xml:space="preserve">
+    <value>Độ trễ chuyển</value>
+  </data>
+  <data name="MPSA_CHECKING_STATUS" xml:space="preserve">
+    <value>Đang kiểm tra trạng thái (M)PSA...</value>
+  </data>
+  <data name="MPSA_PROCESSING" xml:space="preserve">
+    <value>(M)PSA đang xử lý...</value>
+  </data>
+  <data name="MPSA_CONNECTION_SETTINGS_TITLE" xml:space="preserve">
+    <value>Cài đặt kết nối (M)PSA</value>
+  </data>
+  <data name="MPSA_CONNECTION_LOG_INTERVAL" xml:space="preserve">
+    <value>Kết nối / Khoảng ghi nhật ký</value>
+  </data>
+  <data name="MPSA_CONNECTION" xml:space="preserve">
+    <value>Kiểu kết nối</value>
+  </data>
+  <data name="MPSA_PORT_NAME" xml:space="preserve">
+    <value>Tên cổng</value>
+  </data>
+  <data name="MPSA_REFRESH" xml:space="preserve">
+    <value>Làm mới</value>
+  </data>
+  <data name="MPSA_CONNECT" xml:space="preserve">
+    <value>Kết nối</value>
+  </data>
+  <data name="MPSA_ENABLE_LOG" xml:space="preserve">
+    <value>Bật ghi nhật ký</value>
+  </data>
+  <data name="MPSA_AUTORUN_PROMPT" xml:space="preserve">
+    <value>Hiện xác nhận cài đặt (M)PSA trước khi chạy tự động</value>
+  </data>
+  <data name="MPSA_LOG_INTERVAL" xml:space="preserve">
+    <value>Khoảng ghi nhật ký</value>
+  </data>
+  <data name="MPSA_SECONDS" xml:space="preserve">
+    <value>giây</value>
+  </data>
+  <data name="MPSA_DIRECT_COM" xml:space="preserve">
+    <value>Kết nối trực tiếp cổng COM</value>
+  </data>
+  <data name="MPSA_TCP_CONVERTER" xml:space="preserve">
+    <value>Kết nối TCP (qua chương trình chuyển đổi C#)</value>
+  </data>
+  <data name="MPSA_NO_COM" xml:space="preserve">
+    <value>Không có cổng COM nào được kết nối. Hãy dùng TCP hoặc kết nối cổng rồi chọn Làm mới.</value>
+  </data>
+  <data name="MPSA_SAVED_COM_RETAINED" xml:space="preserve">
+    <value>Cổng COM đã lưu vẫn được giữ. Nếu chưa hiển thị, hãy kết nối rồi chọn Làm mới.</value>
+  </data>
+  <data name="MPSA_DIRECT_COM_DESCRIPTION" xml:space="preserve">
+    <value>COM trực tiếp: ưu tiên cổng đã lưu và tự chuyển sang TCP khi cổng đang bận.</value>
+  </data>
+  <data name="MPSA_TCP_DESCRIPTION" xml:space="preserve">
+    <value>TCP: ưu tiên chương trình chuyển đổi C# và chuyển sang cổng COM đã lưu khi TCP bị ngắt.</value>
+  </data>
+  <data name="MPSA_CHECKING_CONNECTION" xml:space="preserve">
+    <value>Đang kiểm tra kết nối (M)PSA...</value>
+  </data>
+  <data name="MPSA_LOG_TITLE" xml:space="preserve">
+    <value>Nhật ký (M)PSA</value>
+  </data>
+  <data name="MPSA_MENU_FILE" xml:space="preserve">
+    <value>Tệp(&amp;F)</value>
+  </data>
+  <data name="MPSA_MENU_OPEN" xml:space="preserve">
+    <value>Mở...(&amp;O)</value>
+  </data>
+  <data name="MPSA_MENU_CLOSE" xml:space="preserve">
+    <value>Đóng(&amp;C)</value>
+  </data>
+  <data name="MPSA_COLUMN_TIME" xml:space="preserve">
+    <value>Thời gian</value>
+  </data>
+  <data name="MPSA_COLUMN_SWING" xml:space="preserve">
+    <value>Chuyển</value>
+  </data>
+  <data name="MPSA_COLUMN_VENT" xml:space="preserve">
+    <value>Xả</value>
+  </data>
+  <data name="MPSA_COLUMN_VENT_DELAY" xml:space="preserve">
+    <value>Trễ xả</value>
+  </data>
+  <data name="MPSA_COLUMN_EQ" xml:space="preserve">
+    <value>Cân bằng</value>
+  </data>
+  <data name="MPSA_COLUMN_SWING_DELAY" xml:space="preserve">
+    <value>Trễ chuyển</value>
+  </data>
+  <data name="MPSA_COLUMN_N2_PRESSURE" xml:space="preserve">
+    <value>Áp suất N2</value>
+  </data>
+  <data name="MPSA_COLUMN_AIR_PRESSURE" xml:space="preserve">
+    <value>Áp suất AIR</value>
+  </data>
+  <data name="MPSA_COLUMN_N2_FLOW" xml:space="preserve">
+    <value>Lưu lượng N2</value>
+  </data>
+  <data name="MPSA_LOG_FILTER" xml:space="preserve">
+    <value>Tệp nhật ký (M)PSA (*.log)|*.log|Tất cả tệp (*.*)|*.*</value>
+  </data>
+  <data name="MPSA_LOG_OPEN_ERROR" xml:space="preserve">
+    <value>Không thể mở tệp nhật ký.</value>
+  </data>
+  <data name="MPSA_RUNNING" xml:space="preserve">
+    <value>(M)PSA đang hoạt động...</value>
+  </data>
+  <data name="MPSA_WAIT_COMPLETE" xml:space="preserve">
+    <value>Vui lòng chờ đến khi thao tác hoàn tất.</value>
+  </data>
+  <data name="MPSA_STATUS_DISCONNECTED" xml:space="preserve">
+    <value>(M)PSA [Đã ngắt kết nối]</value>
+  </data>
+  <data name="MPSA_STATUS_CONNECTED" xml:space="preserve">
+    <value>(M)PSA [Đã kết nối]</value>
+  </data>
+  <data name="MPSA_STATUS_CONNECTING" xml:space="preserve">
+    <value>(M)PSA [Đang kết nối...]</value>
+  </data>
+  <data name="MPSA_STATUS_SENDING" xml:space="preserve">
+    <value>(M)PSA [Đang gửi...]</value>
+  </data>
+  <data name="MPSA_STATUS_AUTO" xml:space="preserve">
+    <value>(M)PSA [Tự động]</value>
+  </data>
+  <data name="MPSA_STATUS_STANDBY" xml:space="preserve">
+    <value>(M)PSA [Chờ]</value>
+  </data>
+  <data name="MPSA_STATUS_REFLOW" xml:space="preserve">
+    <value>(M)PSA [Reflow]</value>
+  </data>
+  <data name="MPSA_TOOLTIP_CONNECTED_PREFIX" xml:space="preserve">
+    <value>(M)PSA đã kết nối / </value>
+  </data>
+  <data name="MPSA_TOOLTIP_SENDING_PREFIX" xml:space="preserve">
+    <value>Đang gửi cài đặt (M)PSA / </value>
+  </data>
+  <data name="MPSA_TOOLTIP_DISCONNECTED_PREFIX" xml:space="preserve">
+    <value>(M)PSA chưa kết nối hoặc gửi thất bại / </value>
+  </data>
+  <data name="MPSA_STATUS_READ_FAILED" xml:space="preserve">
+    <value>Không thể đọc trạng thái (M)PSA.
+Hãy kiểm tra nguồn thiết bị, ứng dụng PSA C# và kết nối TCP/COM.
+
+</value>
+  </data>
+  <data name="MPSA_SEND_STATUS_QUESTION" xml:space="preserve">
+    <value>Moving PSA hiện không ở trạng thái điều khiển Tự động.
+Có gửi kèm lệnh trạng thái Moving PSA không?</value>
+  </data>
+  <data name="MPSA_SENDING_SETTINGS" xml:space="preserve">
+    <value>Đang gửi cài đặt (M)PSA...</value>
+  </data>
+  <data name="MPSA_SEND_SETTINGS_FAILED" xml:space="preserve">
+    <value>Gửi cài đặt (M)PSA thất bại.
+
+</value>
+  </data>
+  <data name="MPSA_AUTORUN_DISCONNECTED_PROMPT" xml:space="preserve">
+    <value>Tùy chọn (M)PSA đang bật nhưng hiện chưa kết nối.
+Kiểm tra kết nối và cài đặt (M)PSA trước khi chạy tự động?
+
+</value>
+  </data>
+  <data name="MPSA_CONNECTION_CHECK_TITLE" xml:space="preserve">
+    <value>Kiểm tra kết nối (M)PSA</value>
+  </data>
+  <data name="UseRtsmConnectAlarmTimer" xml:space="preserve">
+    <value>Sử dụng bộ hẹn giờ cảnh báo kết nối RTSM</value>
+  </data>
+  <data name="UseRppmConnectAlarmTimer" xml:space="preserve">
+    <value>Sử dụng bộ hẹn giờ cảnh báo kết nối RPPM</value>
+  </data>
+  <data name="UseRtpmConnectAlarmTimer" xml:space="preserve">
+    <value>Sử dụng bộ hẹn giờ cảnh báo kết nối RTPM</value>
+  </data>
+  <data name="ALARM_GUIDE_ACTION" xml:space="preserve">
+    <value>Biện pháp xử lý</value>
+  </data>
+  <data name="ALARM_GUIDE_ACTIVE_LIST" xml:space="preserve">
+    <value>Danh sách cảnh báo</value>
+  </data>
+  <data name="ALARM_GUIDE_BUTTON" xml:space="preserve">
+    <value>Thông tin cảnh báo</value>
+  </data>
+  <data name="ALARM_GUIDE_CAUSE" xml:space="preserve">
+    <value>Nguyên nhân</value>
+  </data>
+  <data name="ALARM_GUIDE_CLOSE" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="ALARM_GUIDE_CLOSE_CONFIRM" xml:space="preserve">
+    <value>Bạn có muốn đóng mà không lưu các thay đổi không?</value>
+  </data>
+  <data name="ALARM_GUIDE_LIBRARY_TITLE" xml:space="preserve">
+    <value>Chỉnh sửa thông tin cảnh báo</value>
+  </data>
+  <data name="ALARM_GUIDE_MESSAGE" xml:space="preserve">
+    <value>Nội dung cảnh báo</value>
+  </data>
+  <data name="ALARM_GUIDE_NOT_REGISTERED" xml:space="preserve">
+    <value>Chưa đăng ký nguyên nhân và biện pháp xử lý.</value>
+  </data>
+  <data name="ALARM_GUIDE_NO_ACTIVE_ALARM" xml:space="preserve">
+    <value>Hiện không có cảnh báo nào.</value>
+  </data>
+  <data name="ALARM_GUIDE_RESET" xml:space="preserve">
+    <value>Mặc định</value>
+  </data>
+  <data name="ALARM_GUIDE_SAVE" xml:space="preserve">
+    <value>Lưu</value>
+  </data>
+  <data name="ALARM_GUIDE_SAVE_COMPLETE" xml:space="preserve">
+    <value>Đã lưu nguyên nhân và biện pháp xử lý.</value>
+  </data>
+  <data name="ALARM_GUIDE_SELECT_ALARM" xml:space="preserve">
+    <value>Vui lòng chọn cảnh báo cần kiểm tra.</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_ERROR_CAUSE" xml:space="preserve">
+    <value>Xảy ra khi mất kết nối truyền thông với PLC.</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_ERROR_ACTION" xml:space="preserve">
+    <value>Kiểm tra kết nối cổng nối tiếp của PC và trạng thái truyền thông PLC.</value>
+  </data>
+  <data name="ALARM_CAUSE_001" xml:space="preserve">
+    <value>Xảy ra khi nhấn công tắc dừng khẩn cấp.</value>
+  </data>
+  <data name="ALARM_ACTION_001" xml:space="preserve">
+    <value>Nhả công tắc dừng khẩn cấp.</value>
+  </data>
+  <data name="ALARM_CAUSE_002" xml:space="preserve">
+    <value>Xảy ra khi tốc độ băng tải nằm ngoài phạm vi cài đặt.</value>
+  </data>
+  <data name="ALARM_ACTION_002" xml:space="preserve">
+    <value>1. Kiểm tra phạm vi cài đặt tốc độ băng tải.
+2. Kiểm tra xem có tải cơ khí hay không.
+3. Kiểm tra trạng thái hoạt động của động cơ.
+4. Kiểm tra tín hiệu đầu ra Y406.
+5. Kiểm tra xem có dị vật giữa các bánh răng hay không.
+ 6. Kiểm tra bộ mã hóa có bị lỗi hay không.</value>
+  </data>
+  <data name="ALARM_CAUSE_003" xml:space="preserve">
+    <value>Xảy ra khi cảm biến giới hạn chiều rộng được kích hoạt.
+Xảy ra khi thời gian điều chỉnh chiều rộng tự động vượt quá 5 phút.
+Xảy ra khi có sản phẩm trong thiết bị trong lúc điều chỉnh chiều rộng tự động.</value>
+  </data>
+  <data name="ALARM_ACTION_003" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_004" xml:space="preserve">
+    <value>Xảy ra khi băng tải chống ngược kích hoạt cảm biến giới hạn. Xảy ra khi thời gian điều chỉnh chiều rộng của băng tải chống ngược vượt quá 5 phút. Xảy ra khi có sản phẩm trong thiết bị trong lúc điều chỉnh chiều rộng của băng tải chống ngược.</value>
+  </data>
+  <data name="ALARM_ACTION_004" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_005" xml:space="preserve">
+    <value>Xảy ra khi phát hiện tiếp điểm lỗi biến tần hoặc tín hiệu tác động của rơ-le quá tải (OCR).</value>
+  </data>
+  <data name="ALARM_ACTION_005" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_006" xml:space="preserve">
+    <value>Xảy ra khi PCB được cảm biến đầu vào phát hiện nhưng không được cảm biến đầu ra phát hiện trong thời gian quy định.</value>
+  </data>
+  <data name="ALARM_ACTION_006" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_007" xml:space="preserve">
+    <value>Xảy ra khi cảm biến đầu ra duy trì trạng thái phát hiện quá thời gian cài đặt.</value>
+  </data>
+  <data name="ALARM_ACTION_007" xml:space="preserve">
+    <value>Lấy PCB ra khỏi vị trí cảm biến đầu ra, sau đó đặt lại cảnh báo.</value>
+  </data>
+  <data name="ALARM_CAUSE_008" xml:space="preserve">
+    <value>Xảy ra khi nhiệt độ cao hơn giới hạn trên đã cài đặt.</value>
+  </data>
+  <data name="ALARM_ACTION_008" xml:space="preserve">
+    <value>Kiểm tra phạm vi cài đặt giới hạn nhiệt độ trên.</value>
+  </data>
+  <data name="ALARM_CAUSE_009" xml:space="preserve">
+    <value>Xảy ra khi nhiệt độ thấp hơn giới hạn dưới đã cài đặt.</value>
+  </data>
+  <data name="ALARM_ACTION_009" xml:space="preserve">
+    <value>Kiểm tra phạm vi cài đặt giới hạn nhiệt độ dưới.</value>
+  </data>
+  <data name="ALARM_CAUSE_010" xml:space="preserve">
+    <value>Xảy ra khi cảm biến nhiệt độ CA có bất thường.</value>
+  </data>
+  <data name="ALARM_ACTION_010" xml:space="preserve">
+    <value>Kiểm tra kết nối của cảm biến nhiệt độ CA và thay cảm biến nếu bị hỏng.</value>
+  </data>
+  <data name="ALARM_CAUSE_011" xml:space="preserve">
+    <value>Xảy ra khi nhiệt độ bộ gia nhiệt đo được từ 390°C trở lên.</value>
+  </data>
+  <data name="ALARM_ACTION_011" xml:space="preserve">
+    <value>Kiểm tra bộ gia nhiệt và trạng thái đo nhiệt độ.</value>
+  </data>
+  <data name="ALARM_CAUSE_012" xml:space="preserve">
+    <value>Xảy ra khi phát hiện tín hiệu quá nhiệt động cơ.</value>
+  </data>
+  <data name="ALARM_ACTION_012" xml:space="preserve">
+    <value>Kiểm tra tình trạng quá nhiệt và trạng thái hoạt động của động cơ.</value>
+  </data>
+  <data name="ALARM_CAUSE_013" xml:space="preserve">
+    <value>Xảy ra khi nắp lò được mở trong lúc bộ gia nhiệt đang hoạt động.</value>
+  </data>
+  <data name="ALARM_ACTION_013" xml:space="preserve">
+    <value>Đóng nắp lò và kiểm tra trạng thái cảm biến phát hiện nắp.</value>
+  </data>
+  <data name="ALARM_CAUSE_014" xml:space="preserve">
+    <value>Xảy ra khi lỗi rơi PCB duy trì quá thời gian cài đặt, khiến bộ gia nhiệt bị dừng cưỡng bức.</value>
+  </data>
+  <data name="ALARM_ACTION_014" xml:space="preserve">
+    <value>Kiểm tra PCB bị rơi bên trong thiết bị và trạng thái vận chuyển của băng tải.</value>
+  </data>
+  <data name="ALARM_CAUSE_015" xml:space="preserve">
+    <value>Xảy ra khi lỗi giới hạn nhiệt độ trên duy trì quá thời gian cài đặt, khiến bộ gia nhiệt bị dừng cưỡng bức.</value>
+  </data>
+  <data name="ALARM_ACTION_015" xml:space="preserve">
+    <value>Kiểm tra trạng thái bộ gia nhiệt và phạm vi cài đặt giới hạn nhiệt độ trên.</value>
+  </data>
+  <data name="ALARM_CAUSE_016" xml:space="preserve">
+    <value>Xảy ra khi nhận được tín hiệu phát hiện cháy từ đầu báo cháy.</value>
+  </data>
+  <data name="ALARM_ACTION_016" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_017" xml:space="preserve">
+    <value>Xảy ra khi áp suất nitơ cấp từ bên ngoài thấp hơn giá trị cài đặt.</value>
+  </data>
+  <data name="ALARM_ACTION_017" xml:space="preserve">
+    <value>Kiểm tra áp suất cấp nitơ và tình trạng đường ống cấp.</value>
+  </data>
+  <data name="ALARM_CAUSE_018" xml:space="preserve">
+    <value>Xảy ra khi áp suất khí nén cấp từ bên ngoài thấp hơn giá trị cài đặt.</value>
+  </data>
+  <data name="ALARM_ACTION_018" xml:space="preserve">
+    <value>Kiểm tra áp suất cấp khí nén và tình trạng đường ống cấp.</value>
+  </data>
+  <data name="ALARM_CAUSE_019" xml:space="preserve">
+    <value>Xảy ra khi nồng độ oxy vượt quá phạm vi cho phép.</value>
+  </data>
+  <data name="ALARM_ACTION_019" xml:space="preserve">
+    <value>Kiểm tra phạm vi nồng độ oxy cho phép và lưu lượng cấp nitơ.</value>
+  </data>
+  <data name="ALARM_CAUSE_020" xml:space="preserve">
+    <value>Xảy ra khi nhận được tín hiệu bất thường từ bộ điều khiển an toàn.</value>
+  </data>
+  <data name="ALARM_ACTION_020" xml:space="preserve">
+    <value>1. Tắt còi báo.
+2. Kiểm tra nút dừng khẩn cấp.
+3. Kiểm tra cảm biến phát hiện mở nắp lò.
+4. Kiểm tra cảm biến phát hiện quá nhiệt bộ gia nhiệt.</value>
+  </data>
+  <data name="ALARM_CAUSE_021" xml:space="preserve">
+    <value>Xảy ra khi phát hiện tín hiệu dừng của quạt hút hoặc quạt làm mát.</value>
+  </data>
+  <data name="ALARM_ACTION_021" xml:space="preserve">
+    <value>Kiểm tra trạng thái hoạt động của quạt hút và quạt làm mát.</value>
+  </data>
+  <data name="ALARM_CAUSE_022" xml:space="preserve">
+    <value>Xảy ra khi giá trị đo RPPM nằm ngoài phạm vi thông số đã cài đặt.</value>
+  </data>
+  <data name="ALARM_ACTION_022" xml:space="preserve">
+    <value>Kiểm tra nồng độ oxy và phạm vi cài đặt RPPM.</value>
+  </data>
+  <data name="ALARM_CAUSE_023" xml:space="preserve">
+    <value>Xảy ra khi chiều rộng băng tải nằm ngoài phạm vi cho phép đã cài đặt.</value>
+  </data>
+  <data name="ALARM_ACTION_023" xml:space="preserve">
+    <value>Kiểm tra phạm vi cài đặt chiều rộng băng tải, sau đó thực hiện lại việc điều chỉnh chiều rộng.</value>
+  </data>
+  <data name="ALARM_CAUSE_024" xml:space="preserve">
+    <value>Xảy ra khi không nhận được phản hồi RS485 trong thời gian cài đặt.</value>
+  </data>
+  <data name="ALARM_ACTION_024" xml:space="preserve">
+    <value>Kiểm tra dây truyền thông RS485, cài đặt truyền thông và trạng thái hoạt động của thiết bị kết nối.</value>
+  </data>
+  <data name="ALARM_CAUSE_025" xml:space="preserve">
+    <value>Xảy ra khi giá trị vận hành của biến tần nằm ngoài phạm vi cho phép đã cài đặt.</value>
+  </data>
+  <data name="ALARM_ACTION_025" xml:space="preserve">
+    <value>Kiểm tra phạm vi cài đặt và giá trị vận hành hiện tại của biến tần.</value>
+  </data>
+  <data name="ALARM_CAUSE_026" xml:space="preserve">
+    <value>Xảy ra khi giá trị đo RTPM nằm ngoài thông số kỹ thuật.</value>
+  </data>
+  <data name="ALARM_ACTION_026" xml:space="preserve">
+    <value>Cảnh báo được xóa khi giá trị đo RTPM trở về phạm vi SPEC IN.</value>
+  </data>
+  <data name="ALARM_CAUSE_027" xml:space="preserve">
+    <value>Xảy ra khi cảm biến tiệm cận FMS Flux duy trì trạng thái phát hiện trong thời gian cài đặt.</value>
+  </data>
+  <data name="ALARM_ACTION_027" xml:space="preserve">
+    <value>Tháo FMS Drain Box rồi vệ sinh bên trong.</value>
+  </data>
+  <data name="ALARM_CAUSE_028" xml:space="preserve">
+    <value>Xảy ra khi nhiệt độ hiện tại vượt quá giới hạn cảnh báo trên đã cài đặt.</value>
+  </data>
+  <data name="ALARM_ACTION_028" xml:space="preserve">
+    <value>Kiểm tra giá trị cài đặt giới hạn cảnh báo trên và nhiệt độ hiện tại.</value>
+  </data>
+  <data name="ALARM_CAUSE_029" xml:space="preserve">
+    <value>Xảy ra khi nhiệt độ hiện tại thấp hơn giới hạn cảnh báo dưới đã cài đặt.</value>
+  </data>
+  <data name="ALARM_ACTION_029" xml:space="preserve">
+    <value>Kiểm tra giá trị cài đặt giới hạn cảnh báo dưới và nhiệt độ hiện tại.</value>
+  </data>
+  <data name="ALARM_CAUSE_030" xml:space="preserve">
+    <value>Xảy ra khi cảm biến dầu xích không phát hiện được dầu.</value>
+  </data>
+  <data name="ALARM_ACTION_030" xml:space="preserve">
+    <value>Kiểm tra lượng dầu xích còn lại và bổ sung nếu thiếu.</value>
+  </data>
+  <data name="ALARM_CAUSE_031" xml:space="preserve">
+    <value>Xảy ra khi nhận được tín hiệu lỗi từ chiller.</value>
+  </data>
+  <data name="ALARM_ACTION_031" xml:space="preserve">
+    <value>Kiểm tra nội dung cảnh báo và trạng thái hoạt động của chiller.</value>
+  </data>
+  <data name="ALARM_CAUSE_032" xml:space="preserve">
+    <value>Xảy ra khi lưu lượng nitơ duy trì dưới 30 L/min trong 120 giây.</value>
+  </data>
+  <data name="ALARM_ACTION_032" xml:space="preserve">
+    <value>1. Kiểm tra lưu lượng kế nitơ có hoạt động bình thường hay không.
+2. Nếu lưu lượng kế hoạt động bình thường, kiểm tra giá trị lưu lượng nitơ trong nhật ký PV.
+3. Nếu giá trị lưu lượng nitơ không thay đổi, hãy ngắt nguồn lưu lượng kế rồi cấp nguồn lại.</value>
+  </data>
+  <data name="ALARM_CAUSE_033" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_033" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_034" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_034" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_035" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_035" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_036" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_036" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_037" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_037" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_038" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_038" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_039" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_039" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_040" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_040" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_041" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_041" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_042" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_042" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_043" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_043" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_044" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_044" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_045" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_045" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_046" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_046" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_047" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_047" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_048" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_048" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_049" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_049" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_050" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_050" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_051" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_051" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_052" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_052" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_053" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_053" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_054" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_054" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_055" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_055" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_056" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_056" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_057" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_057" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_058" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_058" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_059" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_059" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_060" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_060" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_061" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_061" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_062" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_062" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_063" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_063" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_064" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_064" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_065" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_065" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_066" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_066" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_GUIDE_IMAGE" xml:space="preserve">
+    <value>Hình ảnh cảnh dẫn</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_ADD" xml:space="preserve">
+    <value>Thêm hình ảnh</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_CHANGED" xml:space="preserve">
+    <value>Các thay đổi hình ảnh sẽ được áp dụng khi nhấn Lưu.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_COUNT" xml:space="preserve">
+    <value>Hình ảnh {0} / {1}</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_DELETE" xml:space="preserve">
+    <value>Xóa hình ảnh</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_DELETE_CONFIRM" xml:space="preserve">
+    <value>Bạn có muốn xóa hình ảnh đã chọn không?</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_FILE_NOT_FOUND" xml:space="preserve">
+    <value>Không tìm thấy tệp hình ảnh.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_INVALID_FORMAT" xml:space="preserve">
+    <value>Chỉ hỗ trợ định dạng PNG, JPG, JPEG và BMP.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_LOAD_FAILED" xml:space="preserve">
+    <value>Không thể tải tệp hình ảnh.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_MAX_COUNT" xml:space="preserve">
+    <value>Có thể đăng ký tối đa 3 hình ảnh cho mỗi cảnh báo.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_NEXT" xml:space="preserve">
+    <value>Tiếp theo</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_NONE" xml:space="preserve">
+    <value>Chưa có hình ảnh nào được đăng ký.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_PREVIOUS" xml:space="preserve">
+    <value>Trước</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_REPLACE" xml:space="preserve">
+    <value>Thay thế hình ảnh</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_SAVE_FAILED" xml:space="preserve">
+    <value>Không thể lưu hình ảnh cảnh báo.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_SELECT" xml:space="preserve">
+    <value>Chọn hình ảnh cảnh báo</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_SIZE_LIMIT" xml:space="preserve">
+    <value>Kích thước tệp hình ảnh không được vượt quá 5 MB.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_ZOOM" xml:space="preserve">
+    <value>Phóng to</value>
+  </data>
+  <data name="ALARM_GUIDE_EDIT_ENABLE" xml:space="preserve">
+    <value>Bật chỉnh sửa</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_AIR_INFO_PRODUCT_INPUT_O2_INTERLOCK_SETTING" xml:space="preserve">
+    <value>Giới hạn O₂ đầu vào sản phẩm(Hi/Low)</value>
+  </data>
+  <data name="DongAElectricPartsModelName" xml:space="preserve">
+    <value>Model Name</value>
+  </data>
+  <data name="DktEmergencyStopLocation1" xml:space="preserve">
+    <value>Bên phải đầu vào</value>
+  </data>
+  <data name="DktEmergencyStopLocation2" xml:space="preserve">
+    <value>Bên trái đầu vào</value>
+  </data>
+  <data name="DktEmergencyStopLocation3" xml:space="preserve">
+    <value>Bên trái đầu ra</value>
+  </data>
+  <data name="DktEmergencyStopLocation4" xml:space="preserve">
+    <value>Bên phải đầu ra</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="N2Balance" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="AirO2SvNotImplemented" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="N2PressureLimitNotImplemented" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="CurrentPasswordIncorrect" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="PleaseSwitchToManualMode" xml:space="preserve">
+    <value>Vui lòng chuyển sang chế độ thủ công.</value>
+  </data>
+  <data name="HeaterOverHeatAlarm" xml:space="preserve">
+    <value>Cảnh báo quá nhiệt bộ gia nhiệt</value>
+  </data>
+  <data name="AL67" xml:space="preserve">
+    <value>Cảnh báo quá nhiệt bộ gia nhiệt</value>
+  </data>
+  <data name="AL68" xml:space="preserve">
+    <value>Cảnh báo cảm biến giới hạn cần gạt nắp</value>
+  </data>
+  <data name="AL69" xml:space="preserve">
+    <value>Cảnh báo áp suất xi lanh nắp</value>
+  </data>
+  <data name="AL70" xml:space="preserve">
+    <value>Alarm5_03</value>
+  </data>
+  <data name="AL71" xml:space="preserve">
+    <value>Alarm5_04</value>
+  </data>
+  <data name="AL72" xml:space="preserve">
+    <value>Alarm5_05</value>
+  </data>
+  <data name="AL73" xml:space="preserve">
+    <value>Alarm5_06</value>
+  </data>
+  <data name="AL74" xml:space="preserve">
+    <value>Alarm5_07</value>
+  </data>
+  <data name="AL75" xml:space="preserve">
+    <value>Alarm5_08</value>
+  </data>
+  <data name="AL76" xml:space="preserve">
+    <value>Alarm5_09</value>
+  </data>
+  <data name="AL77" xml:space="preserve">
+    <value>Alarm5_10</value>
+  </data>
+  <data name="AL78" xml:space="preserve">
+    <value>Alarm5_11</value>
+  </data>
+  <data name="AL79" xml:space="preserve">
+    <value>Alarm5_12</value>
+  </data>
+  <data name="AL80" xml:space="preserve">
+    <value>Alarm5_13</value>
+  </data>
+  <data name="AL81" xml:space="preserve">
+    <value>Alarm5_14</value>
+  </data>
+  <data name="AL82" xml:space="preserve">
+    <value>Alarm5_15</value>
+  </data>
+  <data name="MESSAGE_STATUS_ERROR2" xml:space="preserve">
+    <value>Đã xảy ra Lỗi2</value>
+  </data>
+  <data name="OIL_LUBRICATION_STARTED" xml:space="preserve">
+    <value>Đã kết thúc cấp dầu bôi trơn.</value>
+  </data>
+  <data name="OIL_LUBRICATION_ENDED" xml:space="preserve">
+    <value>Đã bắt đầu cấp dầu bôi trơn.</value>
+  </data>
+</root>

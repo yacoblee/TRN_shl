@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{54161F88-E8CC-4FAD-98C0-85D6B0835F61}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>TsmStandardSecsGem</RootNamespace>
+    <AssemblyName>TSM_SECS_GEM</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EZGemPlusCS_64">
+      <HintPath>..\..\..\lib\EZGemPlusCS_64.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\SECS_GEM_COMMON\PcbEventCorrelation.cs">
+      <Link>Net\gem protocol\PcbEventCorrelation.cs</Link>
+    </Compile>
+    <Compile Include="Langs.Designer.cs">
+      <DependentUpon>Langs.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Main\CFG.cs" />
+    <Compile Include="Main\TsmStandardSecsGem.cs" />
+    <Compile Include="Net\Barcode interface\IBarcodeInputProtocol.cs" />
+    <Compile Include="Net\Edge pc protocol\EdgePcFormat.cs" />
+    <Compile Include="Net\Edge pc protocol\EdgePcProtocol.cs" />
+    <Compile Include="Net\Edge pc protocol\EdgePcProtocol_SendReceive.cs" />
+    <Compile Include="Net\gem protocol\alid.cs" />
+    <Compile Include="Net\gem protocol\ceid.cs" />
+    <Compile Include="Net\gem protocol\ecid.cs" />
+    <Compile Include="Net\gem protocol\EControlState.cs" />
+    <Compile Include="Net\gem protocol\EEquipmentState.cs" />
+    <Compile Include="Net\gem protocol\GemProtocol.cs" />
+    <Compile Include="Net\gem protocol\GemProtocol_ReflowEventHandler.cs" />
+    <Compile Include="Net\gem protocol\GemProtocol_S2.cs" />
+    <Compile Include="Net\gem protocol\GemProtocol_S6.cs" />
+    <Compile Include="Net\gem protocol\GemProtocol_S7.cs" />
+    <Compile Include="Net\gem protocol\PcbLoadLaneState.cs" />
+    <Compile Include="Net\gem protocol\PcbLoadConfirmInfo.cs" />
+    <Compile Include="Net\gem protocol\rcmd.cs" />
+    <Compile Include="Net\gem protocol\svid.cs" />
+    <Compile Include="Net\gem protocol\TsmStandardSecsGemPolicy.cs" />
+    <Compile Include="Net\gem protocol\TsmStandardPassiveReconnectRecovery.cs" />
+    <Compile Include="Net\gem protocol\TsmStandardDownAlarmPolicy.cs" />
+    <Compile Include="Net\gem protocol\TsmStandardProtocolSelfTest.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UI\SettingsDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\SettingsDialog.Designer.cs">
+      <DependentUpon>SettingsDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\AlarmDownPolicyDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\AlarmDownPolicyDialog.Designer.cs">
+      <DependentUpon>AlarmDownPolicyDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\StateView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\StateView.Designer.cs">
+      <DependentUpon>StateView.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\lib\TsmReference\TsmReference.csproj">
+      <Project>{e5b220a9-5147-4f19-ad4a-d40ef04dbc59}</Project>
+      <Name>TsmReference</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\lib\TSM_TCP\TsmTCP.csproj">
+      <Project>{3044de0c-83cc-4af2-abfa-2f3a9092d3c1}</Project>
+      <Name>TsmTCP</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\lib\GEM2_STANDARD\GEM2_STANDARD.csproj">
+      <Project>{5bf876ac-8268-40aa-a29a-d51fb118ac8f}</Project>
+      <Name>GEM2_STANDARD</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Langs.ko-KR.resx" />
+    <EmbeddedResource Include="Langs.vi.resx" />
+    <EmbeddedResource Include="Langs.zh.resx" />
+    <EmbeddedResource Include="Langs.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Langs.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\SettingsDialog.resx">
+      <DependentUpon>SettingsDialog.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

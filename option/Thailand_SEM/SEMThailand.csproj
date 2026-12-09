@@ -1,0 +1,209 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{5236904A-3B0B-4CEF-B276-4C41A13EFD90}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SEMThailand</RootNamespace>
+    <AssemblyName>SEMThailand</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.WindowsAPICodePack, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\WindowsAPICodePack-Core.1.1.1\lib\Microsoft.WindowsAPICodePack.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack.Shell, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\WindowsAPICodePack-Shell.1.1.1\lib\Microsoft.WindowsAPICodePack.Shell.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="LOG\TerminalMessageLog.cs" />
+    <Compile Include="MES\CONTAINER\ALID.cs" />
+    <Compile Include="MES\CONTAINER\ALIDS.cs" />
+    <Compile Include="MES\CONTAINER\ECID.cs" />
+    <Compile Include="MES\CONTAINER\ECIDS.cs" />
+    <Compile Include="MES\CONTAINER\RECIPE.cs" />
+    <Compile Include="MES\MES.cs" />
+    <Compile Include="MES\MESSAGE\01_COMMON\11_REPORT USER CHANGE.cs" />
+    <Compile Include="MES\MESSAGE\02_CONNECTION\11_REQUEST_LINK_TEST.cs" />
+    <Compile Include="MES\MESSAGE\02_CONNECTION\12_REPLY_LINK_TEST.cs" />
+    <Compile Include="MES\MESSAGE\03_EQUIPMENT\2_RECIPE\REPORT_CHANGED_STEP.cs" />
+    <Compile Include="MES\MESSAGE\03_EQUIPMENT\2_RECIPE\REPORT_CREATED_RECIPE.cs" />
+    <Compile Include="MES\MESSAGE\03_EQUIPMENT\2_RECIPE\REPORT_DELETED_RECIPE.cs" />
+    <Compile Include="MES\MESSAGE\03_EQUIPMENT\1_STATE\REPORT_EQUIPMENT_STATE.cs" />
+    <Compile Include="MES\MESSAGE\03_EQUIPMENT\2_RECIPE\REPORT_MODIFIED_RECIPE.cs" />
+    <Compile Include="MES\MESSAGE\03_EQUIPMENT\1_STATE\REPORT_ONLINE_STATE.cs" />
+    <Compile Include="MES\MESSAGE\03_EQUIPMENT\2_RECIPE\REPORT_RENAMED_RECIPE.cs" />
+    <Compile Include="MES\MESSAGE\03_EQUIPMENT\1_STATE\REPORT_RMS_MODE.cs" />
+    <Compile Include="MES\MESSAGE\03_EQUIPMENT\2_RECIPE\REPORT_SELECTED_RECIPE.cs" />
+    <Compile Include="MES\MESSAGE\05_PCB\21_END_PCB.cs" />
+    <Compile Include="MES\MESSAGE\05_PCB\11_READ_PCB.cs" />
+    <Compile Include="MES\MESSAGE\08_ALARM_REPORT\12_REPLY_ALARM_LIST.cs" />
+    <Compile Include="MES\MESSAGE\08_ALARM_REPORT\21_REPORT_ALARM_DATA.cs" />
+    <Compile Include="MES\MESSAGE\08_ALARM_REPORT\11_REQUEST_ALARM_LIST.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\03_RECIPE\42_REPLY DOWNLOAD RECIPE.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\01_EC\12_REPLY EC NAME LIST.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\01_EC\22_REPLY EC PARAMETER.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\03_RECIPE\12_REPLY LOAD RECIPE.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\03_RECIPE\32_REPLY RECIPE BODY.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\03_RECIPE\22_REPLY RECIPE LIST.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\03_RECIPE\52_REPLY UPLOAD RECIPE.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\02_PARAMETER\12_REPLY PARAMETER NAME LIST.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\02_PARAMETER\22_REPLY PV PARAMETER.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\02_PARAMETER\32_REPORT PV PARAMETER.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\03_RECIPE\41_REQUEST DOWNLOAD RECIPE.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\01_EC\21_REQUEST EC PARAMETER.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\03_RECIPE\11_REQUEST LOAD RECIPE.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\03_RECIPE\31_REQUEST RECIPE BODY.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\03_RECIPE\21_REQUEST RECIPE LIST.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\03_RECIPE\51_REQUEST UPLOAD RECIPE.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\01_EC\11_REQUEST EC NAME LIST.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\02_PARAMETER\11_REQUEST PARAMETER NAME LIST.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\02_PARAMETER\21_REQUEST PV PARAMETER.cs" />
+    <Compile Include="MES\MESSAGE\09_PARAMETER_DATA_REPORT\02_PARAMETER\31_SET PV PARAMETER.cs" />
+    <Compile Include="MES\MESSAGE\11_TERMINAL_MESSAGE\12_TERMINAL_MESSAGE_CONFIRM.cs" />
+    <Compile Include="MES\MESSAGE\11_TERMINAL_MESSAGE\11_TERMINAL_MESSAGE_SEND.cs" />
+    <Compile Include="MES\MESSAGE\12_SYSTEM_COMMAND\22_REPLY_END_PCB.cs" />
+    <Compile Include="MES\MESSAGE\12_SYSTEM_COMMAND\32_REPLY_SET_TIME.cs" />
+    <Compile Include="MES\MESSAGE\12_SYSTEM_COMMAND\12_REPLY_START_PCB.cs" />
+    <Compile Include="MES\MESSAGE\12_SYSTEM_COMMAND\31_REQUEST_SET_TIME.cs" />
+    <Compile Include="MES\MESSAGE\12_SYSTEM_COMMAND\21_SEND_END_PCB.cs" />
+    <Compile Include="MES\MESSAGE\12_SYSTEM_COMMAND\11_SEND_START_PCB.cs" />
+    <Compile Include="MES\MESSAGE\12_SYSTEM_COMMAND\41_SEND_EQUIPMENT_STATE_DISPLAY.cs" />
+    <Compile Include="MES\MESSAGE\12_SYSTEM_COMMAND\42_REPLY_EQUIPMENT_STATE_DISPLAY.cs" />
+    <Compile Include="MES\MESSAGE\Header.cs" />
+    <Compile Include="LOG\MessageLog.cs" />
+    <Compile Include="MES\MESSAGE\Return.cs" />
+    <Compile Include="MES\MES_ALID.cs" />
+    <Compile Include="MES\MES_MESSAGE.cs" />
+    <Compile Include="MES\MES_REFLOWEVT.cs" />
+    <Compile Include="MES\MES_UI.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="MES\PV.cs" />
+    <Compile Include="MES\SV.cs" />
+    <Compile Include="MES\CONTAINER\SVID.cs" />
+    <Compile Include="MES\CONTAINER\SVIDS.cs" />
+    <Compile Include="MES\TimerREPORT_PV_PARAMETER.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UI\UiCtrl_EESMode.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\UiCtrl_EESMode.Designer.cs">
+      <DependentUpon>UiCtrl_EESMode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\UiCtrl_EquipmentState.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\UiCtrl_EquipmentState.Designer.cs">
+      <DependentUpon>UiCtrl_EquipmentState.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\UiCtrl_ProductionType.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\UiCtrl_ProductionType.Designer.cs">
+      <DependentUpon>UiCtrl_ProductionType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\UiForm_ErrorMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\UiForm_ErrorMessage.Designer.cs">
+      <DependentUpon>UiForm_ErrorMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\UiForm_Setting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\UiForm_Setting.Designer.cs">
+      <DependentUpon>UiForm_Setting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\UiLbl_CommState.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UI\UiLabelLabel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\UiLabelLabel.Designer.cs">
+      <DependentUpon>UiLabelLabel.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\lib\CustomControls\CustomControls.csproj">
+      <Project>{95902af0-8b94-48e8-ac28-712530a130ba}</Project>
+      <Name>CustomControls</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\lib\TsmReference\TsmReference.csproj">
+      <Project>{e5b220a9-5147-4f19-ad4a-d40ef04dbc59}</Project>
+      <Name>TsmReference</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\lib\TSM_TCP\TsmTCP.csproj">
+      <Project>{3044de0c-83cc-4af2-abfa-2f3a9092d3c1}</Project>
+      <Name>TsmTCP</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="UI\UiCtrl_EESMode.resx">
+      <DependentUpon>UiCtrl_EESMode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\UiCtrl_EquipmentState.resx">
+      <DependentUpon>UiCtrl_EquipmentState.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\UiCtrl_ProductionType.resx">
+      <DependentUpon>UiCtrl_ProductionType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\UiForm_ErrorMessage.resx">
+      <DependentUpon>UiForm_ErrorMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\UiForm_Setting.resx">
+      <DependentUpon>UiForm_Setting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\UiLabelLabel.resx">
+      <DependentUpon>UiLabelLabel.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C68E4C93-29D5-4ED3-BA33-F81FEE69EA70}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>DktSecsGem</RootNamespace>
+    <AssemblyName>DKT_SECS_GEM</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EZGemPlusCS_64">
+      <HintPath>..\..\..\lib\EZGemPlusCS_64.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Contract\DktProtocolContract.cs" />
+    <Compile Include="Contract\DktHsmsSettings.cs" />
+    <Compile Include="Core\DktHsmsSessionRecovery.cs" />
+    <Compile Include="Core\DktRecoveryContracts.cs" />
+    <Compile Include="Core\PeriodicSnapshotPublisher.cs" />
+    <Compile Include="Core\DktImmediateReportCoordinator.cs" />
+    <Compile Include="Core\ProcessSnapshotSequencer.cs" />
+    <Compile Include="Gem\DktGemProtocol.cs" />
+    <Compile Include="Gem\DktReportDefinition.cs" />
+    <Compile Include="Gem\Gem2StandardObjectWriter.cs" />
+    <Compile Include="Integration\IDktProcessSnapshotSource.cs" />
+    <Compile Include="Integration\DktRtpmLogReader.cs" />
+    <Compile Include="Integration\DktRtpmFileSource.cs" />
+    <Compile Include="Integration\ReflowProcessSnapshotSource.cs" />
+    <Compile Include="Langs.cs" />
+    <Compile Include="Main\CFG.cs" />
+    <Compile Include="Main\DktSecsGem.cs" />
+    <Compile Include="Models\DktPeriodicReport.cs" />
+    <Compile Include="Models\DktDataQuality.cs" />
+    <Compile Include="Models\DktAlarmNotification.cs" />
+    <Compile Include="Models\ProcessSnapshot.cs" />
+    <Compile Include="Models\RtpmMonitoringSnapshot.cs" />
+    <Compile Include="Serialization\DktObjectSerializer.cs" />
+    <Compile Include="Serialization\IObjectWriter.cs" />
+    <Compile Include="UI\SettingsDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\SettingsDialog.Designer.cs">
+      <DependentUpon>SettingsDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\StateView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\StateView.Designer.cs">
+      <DependentUpon>StateView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Langs.resx" />
+    <EmbeddedResource Include="Langs.ko-KR.resx" />
+    <EmbeddedResource Include="Langs.vi.resx" />
+    <EmbeddedResource Include="Langs.zh.resx" />
+    <EmbeddedResource Include="UI\SettingsDialog.resx">
+      <DependentUpon>SettingsDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\StateView.resx">
+      <DependentUpon>StateView.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\lib\TsmReference\TsmReference.csproj">
+      <Project>{E5B220A9-5147-4F19-AD4A-D40EF04DBC59}</Project>
+      <Name>TsmReference</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\lib\GEM2_STANDARD\GEM2_STANDARD.csproj">
+      <Project>{5BF876AC-8268-40AA-A29A-D51FB118AC8F}</Project>
+      <Name>GEM2_STANDARD</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

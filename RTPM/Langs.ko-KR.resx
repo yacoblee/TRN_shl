@@ -1,0 +1,708 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MAIN_TAB_PAGE_SETTING" xml:space="preserve">
+    <value>실시간 프로파일 관리</value>
+  </data>
+  <data name="MAIN_TAB_PAGE_RECIPE" xml:space="preserve">
+    <value>실시간 검사 조건</value>
+  </data>
+  <data name="MAIN_TAB_PAGE_HWSTATUS" xml:space="preserve">
+    <value>시스템 정보</value>
+  </data>
+  <data name="MAIN_TAB_PAGE_RUN_PROFILE" xml:space="preserve">
+    <value>실시간 모니터링</value>
+  </data>
+  <data name="MAIN_TAB_PAGE_VIEW_PROFILE" xml:space="preserve">
+    <value>누적 정보</value>
+  </data>
+  <data name="MAIN_TAB_PAGE_EXIT" xml:space="preserve">
+    <value>나가기</value>
+  </data>
+  <data name="MAIN_LABEL_1ST_OK" xml:space="preserve">
+    <value>1차 정상</value>
+  </data>
+  <data name="MAIN_LABEL_2ND_OK" xml:space="preserve">
+    <value>2차 정상</value>
+  </data>
+  <data name="MAIN_LABEL_1ST_FAILED" xml:space="preserve">
+    <value>1차 실패</value>
+  </data>
+  <data name="MAIN_LABEL_2ND_FAILED" xml:space="preserve">
+    <value>2차 실패</value>
+  </data>
+  <data name="SETTING_TEMP_CONTROLLER_PORT" xml:space="preserve">
+    <value>온도 컨트롤러 포트</value>
+  </data>
+  <data name="SETTING_PROFILER_MODEL" xml:space="preserve">
+    <value>프로파일러 모델</value>
+  </data>
+  <data name="SETTING_START_END_TEMP" xml:space="preserve">
+    <value>시작 / 끝 온도</value>
+  </data>
+  <data name="SETTING_SAMPLING_TIME" xml:space="preserve">
+    <value>샘플링 시간</value>
+  </data>
+  <data name="SETTING_PCB_SIZE" xml:space="preserve">
+    <value>PCB 크기 (mm)</value>
+  </data>
+  <data name="SETTING_CV_LENGTH" xml:space="preserve">
+    <value>C/V 길이 (mm)</value>
+  </data>
+  <data name="SETTING_FTP_HOST_IP" xml:space="preserve">
+    <value>FTP Host IP</value>
+  </data>
+  <data name="SETTING_FTP_PORT" xml:space="preserve">
+    <value>포트</value>
+  </data>
+  <data name="SETTING_FTP_USER" xml:space="preserve">
+    <value>사용자</value>
+  </data>
+  <data name="SETTING_DATA_SAVE_TIME" xml:space="preserve">
+    <value>데이터 저장 시간 (초)</value>
+  </data>
+  <data name="SETTING_FTP_PASSWORD" xml:space="preserve">
+    <value>비밀번호</value>
+  </data>
+  <data name="SETTING_FTP_EQUIPMENT" xml:space="preserve">
+    <value>설비명</value>
+  </data>
+  <data name="SETTING_FTP_NOT_SAVE_RF_TEMP" xml:space="preserve">
+    <value>Not Save RF Temp</value>
+  </data>
+  <data name="SETTING_FTP_NOT_BACK_UP_ALL" xml:space="preserve">
+    <value>Not Back Up All</value>
+  </data>
+  <data name="SETTING_FTP_TC_DATA_SAVE" xml:space="preserve">
+    <value>TC 데이터 저장</value>
+  </data>
+  <data name="SETTING_FTP_SAVE_CYCLE" xml:space="preserve">
+    <value>FTP 주기</value>
+  </data>
+  <data name="SETTING_USE_WARNING_LIMITS" xml:space="preserve">
+    <value>경고 제한 사용</value>
+  </data>
+  <data name="SETTING_LANGUAGE" xml:space="preserve">
+    <value>언어</value>
+  </data>
+  <data name="SETTING_RECIPE_SAVE_SUBFOLDER" xml:space="preserve">
+    <value>Recipe 추가 저장경로</value>
+  </data>
+  <data name="SETTING_TC_CHANNEL_NO" xml:space="preserve">
+    <value>TC 채널 수</value>
+  </data>
+  <data name="SETTING_TEMPERATURE_CON_NO" xml:space="preserve">
+    <value>온도 컨트롤러 수</value>
+  </data>
+  <data name="SETTING_FIRST_TEMPERATURE_CON_ADDR" xml:space="preserve">
+    <value>첫번째 온도 컨트롤러 주소</value>
+  </data>
+  <data name="SETTING_PCB_SENSOR_NO" xml:space="preserve">
+    <value>PCB 입구 센서</value>
+  </data>
+  <data name="SETTING_FILTERING_COUNT" xml:space="preserve">
+    <value>필터 적용 수</value>
+  </data>
+  <data name="SETTING_USE_SPEC_OUT_CAPTURE" xml:space="preserve">
+    <value>SPEC Out 캡쳐 사용</value>
+  </data>
+  <data name="SETTING_SENSOR_AND_1ST_TC_DISTANCE" xml:space="preserve">
+    <value>PCB 감지 센서에서 첫번째 TC까지의 거리</value>
+  </data>
+  <data name="SETTING_TC_AND_TC_DISTANCE" xml:space="preserve">
+    <value>TC와 TC사이의 거리</value>
+  </data>
+  <data name="SETTING_1ST_TC_AND_1ST_ZONE_DISTANCE" xml:space="preserve">
+    <value>첫번째 TC와 첫번째 Zone과의 거리</value>
+  </data>
+  <data name="SETTING_ZONE_SIZE" xml:space="preserve">
+    <value>존 갯수</value>
+  </data>
+  <data name="SETTING_ALL_APPLY" xml:space="preserve">
+    <value>모두 적용</value>
+  </data>
+  <data name="SETTING_UNIT_DISTANCE" xml:space="preserve">
+    <value>거리 (mm)</value>
+  </data>
+  <data name="SETTING_UNIT_TEMPERATURE" xml:space="preserve">
+    <value>온도(℃)</value>
+  </data>
+  <data name="SETTING_UNIT_CVS" xml:space="preserve">
+    <value>컨베이어 속도 단위</value>
+  </data>
+  <data name="SETTING_TYPE" xml:space="preserve">
+    <value>구분</value>
+  </data>
+  <data name="SETTING_MMI_TEMPERATURE" xml:space="preserve">
+    <value>MMI 온도</value>
+  </data>
+  <data name="SETTING_DISTANCE" xml:space="preserve">
+    <value>1개 존 거리</value>
+  </data>
+  <data name="SETTING_SAVE" xml:space="preserve">
+    <value>저장하기</value>
+  </data>
+  <data name="SETTING_GROUP_SETTING" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="SETTING_GROUP_FTP" xml:space="preserve">
+    <value>FTP</value>
+  </data>
+  <data name="SETTING_GROUP_TC_COUNT" xml:space="preserve">
+    <value>TC 갯수</value>
+  </data>
+  <data name="SETTING_GROUP_TC_DISTANCE" xml:space="preserve">
+    <value>TC 거리</value>
+  </data>
+  <data name="SETTING_GROUP_ZONE_SIZE_AND_DISTANCE" xml:space="preserve">
+    <value>정보(존)</value>
+  </data>
+  <data name="SETTING_AUTO_VIEW" xml:space="preserve">
+    <value>자동보기</value>
+  </data>
+  <data name="RECIPE_CV_SPEED" xml:space="preserve">
+    <value>C/V 속도</value>
+  </data>
+  <data name="RECIPE_CV_LIMIT" xml:space="preserve">
+    <value>C/V 제한 +/-</value>
+  </data>
+  <data name="RECIPE_SOAK_RISING_TEMP" xml:space="preserve">
+    <value>예열구간 온도</value>
+  </data>
+  <data name="RECIPE_SOAK_RISING_TIME" xml:space="preserve">
+    <value>예열구간 시간</value>
+  </data>
+  <data name="RECIPE_SOAK_TEMP" xml:space="preserve">
+    <value>1차 승운구간 온도</value>
+  </data>
+  <data name="RECIPE_SOAK_TIME" xml:space="preserve">
+    <value>1차 승운구간 시간</value>
+  </data>
+  <data name="RECIPE_RAMP_UP_TEMP" xml:space="preserve">
+    <value>2차 승운구간 온도</value>
+  </data>
+  <data name="RECIPE_RAMP_UP_TIME" xml:space="preserve">
+    <value>2차 승운구간 시간</value>
+  </data>
+  <data name="RECIPE_REFLOW_TEMP" xml:space="preserve">
+    <value>가열구간 온도</value>
+  </data>
+  <data name="RECIPE_REFLOW_TIME" xml:space="preserve">
+    <value>가열구간 시간</value>
+  </data>
+  <data name="RECIPE_MAX_TEMP" xml:space="preserve">
+    <value>최고온도 구간</value>
+  </data>
+  <data name="RECIPE_COOL_DOWN_TEMP" xml:space="preserve">
+    <value>냉각구간 온도</value>
+  </data>
+  <data name="RECIPE_COOL_DOWN_TIME" xml:space="preserve">
+    <value>냉각구간 시간</value>
+  </data>
+  <data name="RECIPE_UNIT_TEMP" xml:space="preserve">
+    <value>℃</value>
+  </data>
+  <data name="RECIPE_UNIT_TEMP_PER_SEC" xml:space="preserve">
+    <value>℃/s</value>
+  </data>
+  <data name="RECIPE_UNIT_SEC" xml:space="preserve">
+    <value>sec</value>
+  </data>
+  <data name="RECIPE_WARNING_LIMIT" xml:space="preserve">
+    <value>경고 제한</value>
+  </data>
+  <data name="RECIPE_1ST_WARNING" xml:space="preserve">
+    <value>1st 경고 +/-</value>
+  </data>
+  <data name="RECIPE_2ND_WARNING" xml:space="preserve">
+    <value>2nd 경고 +/-</value>
+  </data>
+  <data name="RECIPE_DEFAULT_NAME" xml:space="preserve">
+    <value>기본 명칭</value>
+  </data>
+  <data name="RECIPE_MAX_SLOPE_IN_RANGE" xml:space="preserve">
+    <value>범위 내 최대 기울기</value>
+  </data>
+  <data name="RECIPE_LIMIT" xml:space="preserve">
+    <value>Limit</value>
+  </data>
+  <data name="RECIPE_USE_TO_REFLOW_TEMP" xml:space="preserve">
+    <value>Use to Reflow Temp</value>
+  </data>
+  <data name="HW_STATUS_CV_SPEED" xml:space="preserve">
+    <value>C/V 속도</value>
+  </data>
+  <data name="HW_STATUS_O2" xml:space="preserve">
+    <value>O2</value>
+  </data>
+  <data name="HW_STATUS_PCB" xml:space="preserve">
+    <value>PCB</value>
+  </data>
+  <data name="HW_STATUS_TEMP_CONTROLLER_COMMUNICATION_1" xml:space="preserve">
+    <value>온도 컨트롤 1 통신 상태</value>
+  </data>
+  <data name="HW_STATUS_TEMP_CONTROLLER_COMMUNICATION_2" xml:space="preserve">
+    <value>온도 컨트롤 2 통신 상태</value>
+  </data>
+  <data name="HW_STATUS_REFLOW_CONTROLLER_COMMUNICATION" xml:space="preserve">
+    <value>Reflow 프로그램 통신 상태</value>
+  </data>
+  <data name="HW_STATUS_INTERNAL_TEMPERATURE" xml:space="preserve">
+    <value>내부 온도</value>
+  </data>
+  <data name="HW_STATUS_LIST_VIEW_CHANNER" xml:space="preserve">
+    <value>채널</value>
+  </data>
+  <data name="HW_STATUS_CV_SPEED_UNIT" xml:space="preserve">
+    <value>cm/min</value>
+  </data>
+  <data name="HW_STATUS_PPM_UNIT" xml:space="preserve">
+    <value>ppm</value>
+  </data>
+  <data name="RUN_PROFILE_OPEN_AND_SAVE" xml:space="preserve">
+    <value>열기 &amp;&amp; 저장</value>
+  </data>
+  <data name="RUN_PROFILE_CV_SPEED" xml:space="preserve">
+    <value>MMI C/V 속도</value>
+  </data>
+  <data name="RUN_PROFILE_CV_SPEED_UNIT" xml:space="preserve">
+    <value>cm/min</value>
+  </data>
+  <data name="RUN_PROFILE_CV_SPEED_WARNING" xml:space="preserve">
+    <value>C/V 속도 경고</value>
+  </data>
+  <data name="RUN_PROFILE_CV_SPEED_OK" xml:space="preserve">
+    <value>C/V 속도 정상</value>
+  </data>
+  <data name="RUN_PROFILE_O2" xml:space="preserve">
+    <value>O2</value>
+  </data>
+  <data name="RUN_PROFILE_O2_UNIT" xml:space="preserve">
+    <value>ppm</value>
+  </data>
+  <data name="RUN_PROFILE_VIEW_ZONE_TEMPS" xml:space="preserve">
+    <value>존 현재온도</value>
+  </data>
+  <data name="RUN_PROFILE_SENSOR_TEMP_VIEW" xml:space="preserve">
+    <value>실시간 Rtpms 센서온도 보기</value>
+  </data>
+  <data name="RUN_PROFILE_AUTO_CHANGE" xml:space="preserve">
+    <value>동기화[MMI]</value>
+  </data>
+  <data name="RUN_PROFILE_PROFILER_OPEN" xml:space="preserve">
+    <value>가져오기</value>
+  </data>
+  <data name="RUN_PROFILE_PROFILER_START" xml:space="preserve">
+    <value>프로파일러 시작</value>
+  </data>
+  <data name="RUN_PROFILE_PROFILER_STOP" xml:space="preserve">
+    <value>프로파일러 정지</value>
+  </data>
+  <data name="RUN_PROFILE_CALIBRATION" xml:space="preserve">
+    <value>기준프로파일의 Rtpms센서온도 보정</value>
+  </data>
+  <data name="RUN_PROFILE_PROFILE_SENSOR" xml:space="preserve">
+    <value>기준프로파일의 Rtpms센서온도 보기</value>
+  </data>
+  <data name="RUN_PROFILE_PRINT_GRAPH" xml:space="preserve">
+    <value>그래프 출력</value>
+  </data>
+  <data name="RUN_PROFILE_PRINT_SCREEN" xml:space="preserve">
+    <value>전체화면 출력</value>
+  </data>
+  <data name="RUN_PROFILE_SOAK_RISING_TIME" xml:space="preserve">
+    <value>예열 구간 시간</value>
+  </data>
+  <data name="RUN_PROFILE_SOAK_TIME" xml:space="preserve">
+    <value>1차 승운구간 시간</value>
+  </data>
+  <data name="RUN_PROFILE_RAMP_UP_TIME" xml:space="preserve">
+    <value>2차 승운구간 시간</value>
+  </data>
+  <data name="RUN_PROFILE_REFLOW_TIME" xml:space="preserve">
+    <value>가열 구간 시간</value>
+  </data>
+  <data name="RUN_PROFILE_MAX_TEMP" xml:space="preserve">
+    <value>최고 온도 구간</value>
+  </data>
+  <data name="RUN_PROFILE_COOL_DOWN_TIME" xml:space="preserve">
+    <value>냉각 구간 시간</value>
+  </data>
+  <data name="RUN_PROFILE_PROFILER_MEASURE_DATA" xml:space="preserve">
+    <value>프로파일러 측정 데이터</value>
+  </data>
+  <data name="RUN_PROFILE_RTPMS_CALIBRATION_DATA" xml:space="preserve">
+    <value>RTPM 변환 데이터</value>
+  </data>
+  <data name="RUN_PROFILE_FILE_NAME" xml:space="preserve">
+    <value>파일명</value>
+  </data>
+  <data name="RUN_PROFILE_SHOW_OPTION" xml:space="preserve">
+    <value>옵션보이기</value>
+  </data>
+  <data name="RUN_PROFILE_HIDE_OPTION" xml:space="preserve">
+    <value>옵션숨기기</value>
+  </data>
+  <data name="VIEW_PROFILE_OPEN_PROFILE_FILE" xml:space="preserve">
+    <value>프로파일 데이터 열기</value>
+  </data>
+  <data name="SPC_ADD" xml:space="preserve">
+    <value>추가</value>
+  </data>
+  <data name="SPC_DELETE" xml:space="preserve">
+    <value>삭제</value>
+  </data>
+  <data name="VIEW_PROFILE_OPEN_DATA_FILE" xml:space="preserve">
+    <value>결과 데이터 열기</value>
+  </data>
+  <data name="VIEW_PROFILE_LIST_VIEW_CHANNEL" xml:space="preserve">
+    <value>채널</value>
+  </data>
+  <data name="VIEW_PROFILE_LIST_SOAK_RISING_TIME" xml:space="preserve">
+    <value>예열 구간 시간</value>
+  </data>
+  <data name="VIEW_PROFILE_LIST_SOAK_TIME" xml:space="preserve">
+    <value>1차 승운구간 시간</value>
+  </data>
+  <data name="VIEW_PROFILE_LIST_RAMP_UP_TIME" xml:space="preserve">
+    <value>2차 승운구간 시간</value>
+  </data>
+  <data name="VIEW_PROFILE_LIST_REFLOW_TIME" xml:space="preserve">
+    <value>가열구간 시간</value>
+  </data>
+  <data name="VIEW_PROFILE_LIST_MAX_TEMP" xml:space="preserve">
+    <value>최고 온도 구간</value>
+  </data>
+  <data name="VIEW_PROFILE_LIST_COOL_DOWN_TIME" xml:space="preserve">
+    <value>냉각 구간 시간</value>
+  </data>
+  <data name="VIEW_PROFILE_OPEN_TC_DATA_FILE" xml:space="preserve">
+    <value>TC 데이터 열기</value>
+  </data>
+  <data name="BUTTON_OK" xml:space="preserve">
+    <value>확인</value>
+  </data>
+  <data name="BUTTON_APPLY" xml:space="preserve">
+    <value>적용</value>
+  </data>
+  <data name="BUTTON_YES" xml:space="preserve">
+    <value>예</value>
+  </data>
+  <data name="BUTTON_NO" xml:space="preserve">
+    <value>아니오</value>
+  </data>
+  <data name="BUTTON_CANCEL" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="BUTTON_CLOSE" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="RUN_PROFILE_EXCEL_OVEN_NAME" xml:space="preserve">
+    <value>오븐 이름</value>
+  </data>
+  <data name="RUN_PROFILE_EXCEL_PRODUCT_NAME" xml:space="preserve">
+    <value>제품명</value>
+  </data>
+  <data name="RUN_PROFILE_EXCEL_PERSON_IN_CHARGE" xml:space="preserve">
+    <value>담당</value>
+  </data>
+  <data name="RUN_PROFILE_EXCEL_REVIEWER" xml:space="preserve">
+    <value>검토</value>
+  </data>
+  <data name="RUN_PROFILE_EXCEL_APPROVE1" xml:space="preserve">
+    <value>승인1</value>
+  </data>
+  <data name="RUN_PROFILE_EXCEL_APPROVE2" xml:space="preserve">
+    <value>승인2</value>
+  </data>
+  <data name="RUN_PROFILE_EXCEL_APPROVE3" xml:space="preserve">
+    <value>승인3</value>
+  </data>
+  <data name="RUN_PROFILE_EXCEL_ENGINEER" xml:space="preserve">
+    <value>엔지니어 이름</value>
+  </data>
+  <data name="CALIBRATATION_EDIT_VIEW" xml:space="preserve">
+    <value>VIEW</value>
+  </data>
+  <data name="CALIBRATATION_EDIT_MOVE" xml:space="preserve">
+    <value>MOVE</value>
+  </data>
+  <data name="CALIBRATATION_EDIT_RECIPE_NAME" xml:space="preserve">
+    <value>RecipeName</value>
+  </data>
+  <data name="CALIBRATATION_EDIT_SAVE_DIRECTORY" xml:space="preserve">
+    <value>Save Directory</value>
+  </data>
+  <data name="CALIBRATATION_EDIT_RETURN" xml:space="preserve">
+    <value>Return</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_NAME" xml:space="preserve">
+    <value>이름</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_COLOR" xml:space="preserve">
+    <value>색</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_FRONT_REAR_SENSOR_VIEW" xml:space="preserve">
+    <value>전방 후방 센서 보기</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_RECIPE_RANGE_VIEW" xml:space="preserve">
+    <value>Recipe 범위 보기</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_ZONE" xml:space="preserve">
+    <value>존</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_ZONE_TEMP" xml:space="preserve">
+    <value>존 온도</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_ZONE_GRID" xml:space="preserve">
+    <value>존 그리드</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_RTPM_SENSOR" xml:space="preserve">
+    <value>RTPM 센서</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_RTPM_TEMP" xml:space="preserve">
+    <value>RTPM 온도</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_STANDARD_SENSOR" xml:space="preserve">
+    <value>기준 센서</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_STANDARD_TEMP" xml:space="preserve">
+    <value>기준 온도</value>
+  </data>
+  <data name="RUN_PROFILE_SENSOR" xml:space="preserve">
+    <value>센서</value>
+  </data>
+  <data name="RUN_PROFILE_SENSOR_OLD" xml:space="preserve">
+    <value>Old</value>
+  </data>
+  <data name="RUN_PROFILE_SENSOR_CURRENT" xml:space="preserve">
+    <value>Current</value>
+  </data>
+  <data name="RUN_PROFILE_SENSOR_DIFF" xml:space="preserve">
+    <value>Diff</value>
+  </data>
+  <data name="RUN_PROFILE_IN_OUT_TEMP" xml:space="preserve">
+    <value>입출력 온도.</value>
+  </data>
+  <data name="RUN_PROFILE_IN_OUT_TEMP_FRONT" xml:space="preserve">
+    <value>Fornt(In)</value>
+  </data>
+  <data name="RUN_PROFILE_IN_OUT_TEMP_REAR" xml:space="preserve">
+    <value>Rear(Out)</value>
+  </data>
+  <data name="RUN_PROFILE_SPEC_OVER_RANGE" xml:space="preserve">
+    <value>범위초과</value>
+  </data>
+  <data name="HW_STATUS_TSM_REAL_TEMPERATURE" xml:space="preserve">
+    <value>TSM_Real 온도 ℃</value>
+  </data>
+  <data name="RECIPE_RANGE" xml:space="preserve">
+    <value>범위</value>
+  </data>
+  <data name="USE_1_CHANNEL" xml:space="preserve">
+    <value>1채널 사용</value>
+  </data>
+  <data name="TSM_REAL_PROFILE_SENSOR_COUNT" xml:space="preserve">
+    <value>센서 수량</value>
+  </data>
+  <data name="MESSAGE_CANT_FIND_JOB_FILE" xml:space="preserve">
+    <value>Job 파일을 찾을 수 없습니다.</value>
+  </data>
+  <data name="MESSAGE_MACHINE_IS_WORKING_DO_YOU_WANT_TO_END_WORK" xml:space="preserve">
+    <value>프로그램이 동작중입니다. 종료 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_SAVE_THE_CURRENT_TEMPERATURE_OF_PROFILER" xml:space="preserve">
+    <value>현재의 Rtpms센서온도를 기준 Rtpms센서온도로 적용하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_THIS_FILE_IS_NOT_ONE_PLEASE_SET_IT_MANUALLY" xml:space="preserve">
+    <value>파일이 한개가 아닙니다. 수동으로 설정하시기 바랍니다.</value>
+  </data>
+  <data name="MESSAGE_CAN_NOT_FINE_THE_FILE_IN_PATH" xml:space="preserve">
+    <value>경로에서 파일을 찾을 수 없습니다.</value>
+  </data>
+  <data name="MESSAGE_THERE_IS_SAME_FILE_NAME" xml:space="preserve">
+    <value>같은 이름의 파일이 있습니다.</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_OVERWRITE_IT" xml:space="preserve">
+    <value>덮어쓰기 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_INI_FILE_IS_INVALID" xml:space="preserve">
+    <value>잘못된 INI 파일입니다!</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_RETURN" xml:space="preserve">
+    <value>되돌리시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_CALIBRATIONS_APPLY" xml:space="preserve">
+    <value>캘리브레이션을 적용 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_CANCEL" xml:space="preserve">
+    <value>취소하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_SPC_DATA_DELETE" xml:space="preserve">
+    <value>SPC DATA를 삭제하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_MAX_DISTANCE_500MM" xml:space="preserve">
+    <value>최대 거리 500mm</value>
+  </data>
+  <data name="MESSAGE_INI_FILE_VERSION_DOES_NOT_MATCH" xml:space="preserve">
+    <value>INI 파일 버전이 일치하지 않습니다.</value>
+  </data>
+  <data name="RUN_PROFILE_ROUND_1_DIGIT" xml:space="preserve">
+    <value>두 번째 소수점 반올림</value>
+  </data>
+  <data name="SET_VIEW_DATA_LOG_ENABLED" xml:space="preserve">
+    <value>View Data 로그 사용</value>
+  </data>
+  <data name="PROFILE_BOARD_VIEW_NUM" xml:space="preserve">
+    <value>Board 보기 개수</value>
+  </data>
+  <data name="SETTING_RightToLeft" xml:space="preserve">
+    <value>좌우반전</value>
+  </data>
+  <data name="SETTING_ViewDataLogEnabled" xml:space="preserve">
+    <value>VIEW 데이터 로그 사용</value>
+  </data>
+  <data name="SETTING_DataLogSavePath" xml:space="preserve">
+    <value>Data 로그 저장경로</value>
+  </data>
+  <data name="SETTING_UseSECSGEM" xml:space="preserve">
+    <value>섹잼 사용</value>
+  </data>
+  <data name="SETTING_Company" xml:space="preserve">
+    <value>업체</value>
+  </data>
+  <data name="SETTING_AnalysisType" xml:space="preserve">
+    <value>프로파일러 종류</value>
+  </data>
+  <data name="TsmRealProfileSensor" xml:space="preserve">
+    <value>TSM Real 온도 (℃)</value>
+  </data>
+  <data name="DisplayTo2ndDecimalPlaces" xml:space="preserve">
+    <value>소수점 첫째 자리까지 표시</value>
+  </data>
+  <data name="WouldYouLikeToContinue" xml:space="preserve">
+    <value>계속 진행하시겠습니까?</value>
+  </data>
+  <data name="msg001" xml:space="preserve">
+    <value>쿨링 기울기 범위가 유효하지 않습니다. 재입력하시기 바랍니다.</value>
+  </data>
+</root>

@@ -1,0 +1,478 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{3599716D-0801-4129-A207-8DAC37D227F2}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>RTPM</RootNamespace>
+    <AssemblyName>RTPM</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>false</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>RTPM.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Interop.ADOX, Version=2.8.0.0, Culture=neutral, processorArchitecture=x86">
+      <HintPath>..\lib\Interop.ADOX.dll</HintPath>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Office.Interop.Access, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Office.Interop.Access.15.0.4420.1018\lib\net20\Microsoft.Office.Interop.Access.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1001\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\WindowsAPICodePack-Core.1.1.1\lib\Microsoft.WindowsAPICodePack.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack.Shell, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\WindowsAPICodePack-Shell.1.1.1\lib\Microsoft.WindowsAPICodePack.Shell.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.1\lib\net40\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Windows.Forms.DataVisualization">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="01_Main\CFG.cs" />
+    <Compile Include="01_Main\Enums.cs" />
+    <Compile Include="01_Main\IMainForm.cs" />
+    <Compile Include="01_Main\MainForm_MmiLinker.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_Main\Pv.cs" />
+    <Compile Include="01_Main\Sv.cs" />
+    <Compile Include="02_Pages\01_ConfigurationView\ConfigurationSettingView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02_Pages\01_ConfigurationView\ConfigurationSettingView.Designer.cs">
+      <DependentUpon>ConfigurationSettingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02_Pages\01_ConfigurationView\PREF.cs" />
+    <Compile Include="02_Pages\02_RecipeSettingView\RecipeSettingView_PictureChange.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02_Pages\03_RtpmSensorDataView\TcSensorDataView_MMILinker.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02_Pages\03_RtpmSensorDataView\TcSensorDataView_TcSensorSerialPort.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02_Pages\03_RtpmSensorDataView\TcSensorEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02_Pages\03_RtpmSensorDataView\TcSensorEditor.Designer.cs">
+      <DependentUpon>TcSensorEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02_Pages\04_ProfileDataView\ProfileDataView_GraphOption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02_Pages\04_ProfileDataView\ProfileDataView_Public.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02_Pages\04_ProfileDataView\ProfileDataView_RtpmSimulation.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="03 Form\NMessageBox.cs" />
+    <Compile Include="05_Data\EventHandles.cs" />
+    <Compile Include="03 Form\MsgForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03 Form\MsgForm.Designer.cs">
+      <DependentUpon>MsgForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03 Form\AboutForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03 Form\AboutForm.Designer.cs">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_Main\SQLManager.cs" />
+    <Compile Include="Langs.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Langs.resx</DependentUpon>
+    </Compile>
+    <Compile Include="03 Form\MultiTaskViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03 Form\MultiTaskViewForm.Designer.cs">
+      <DependentUpon>MultiTaskViewForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="04_Communications\RtpmSerialPort.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="04_Communications\RtpmSerialPort.Designer.cs">
+      <DependentUpon>RtpmSerialPort.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05_Data\RTPMsCustomPattern.cs" />
+    <Compile Include="02_Pages\03_RtpmSensorDataView\TcSensorDataView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02_Pages\03_RtpmSensorDataView\TcSensorDataView.Designer.cs">
+      <DependentUpon>TcSensorDataView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_Main\RtpmMmiClient.cs" />
+    <Compile Include="01_Main\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_Main\MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="04_Communications\HanyoungSerialPort.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Langs.ko-KR.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Langs.ko-KR.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Langs.vi.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Langs.vi.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Langs.zh.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Langs.zh.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="02_Pages\02_RecipeSettingView\RecipeSettingView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02_Pages\02_RecipeSettingView\RecipeSettingView.Designer.cs">
+      <DependentUpon>RecipeSettingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02_Pages\04_ProfileDataView\ProfileFileLoader.cs" />
+    <Compile Include="02_Pages\04_ProfileDataView\UisysLegacyXlsReader.cs" />
+    <Compile Include="02_Pages\04_ProfileDataView\UisysProfileAnalyzer.cs" />
+    <Compile Include="02_Pages\04_ProfileDataView\Smp609ProfileReader.cs" />
+    <Compile Include="03 Form\ProfileEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03 Form\ProfileEditForm.Designer.cs">
+      <DependentUpon>ProfileEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03 Form\ExportExcelInfomationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03 Form\ExportExcelInfomationForm.Designer.cs">
+      <DependentUpon>ExportExcelInfomationForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02_Pages\04_ProfileDataView\ProfileDataView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02_Pages\04_ProfileDataView\ProfileDataView.Designer.cs">
+      <DependentUpon>ProfileDataView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03 Form\VerificationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03 Form\VerificationForm.Designer.cs">
+      <DependentUpon>VerificationForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03 Form\TcDistanceSettingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03 Form\TcDistanceSettingForm.Designer.cs">
+      <DependentUpon>TcDistanceSettingForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03 Form\TSMRealTcDistanceSettingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03 Form\TSMRealTcDistanceSettingForm.Designer.cs">
+      <DependentUpon>TSMRealTcDistanceSettingForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05_Data\StatusValues.cs" />
+    <Compile Include="02_Pages\06_ProfileLogView\ProfileLogView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02_Pages\06_ProfileLogView\ProfileLogView.Designer.cs">
+      <DependentUpon>ProfileLogView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03 Form\ProfileViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03 Form\ProfileViewForm.Designer.cs">
+      <DependentUpon>ProfileViewForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02_Pages\05_LogView\LogView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02_Pages\05_LogView\LogView.Designer.cs">
+      <DependentUpon>LogView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_Main\DualMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_Main\DualMain.Designer.cs">
+      <DependentUpon>DualMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05_Data\RTPMsViewerOptionProperties.cs" />
+    <EmbeddedResource Include="02_Pages\01_ConfigurationView\ConfigurationSettingView.resx">
+      <DependentUpon>ConfigurationSettingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02_Pages\03_RtpmSensorDataView\TcSensorEditor.resx">
+      <DependentUpon>TcSensorEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03 Form\MsgForm.resx">
+      <DependentUpon>MsgForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03 Form\AboutForm.resx">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Langs.vi.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Langs.vi.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Langs.zh.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Langs.zh.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02_Pages\03_RtpmSensorDataView\TcSensorDataView.resx">
+      <DependentUpon>TcSensorDataView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Langs.ko-KR.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Langs.ko-KR.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Langs.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Langs.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_Main\MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03 Form\MultiTaskViewForm.resx">
+      <DependentUpon>MultiTaskViewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="02_Pages\02_RecipeSettingView\RecipeSettingView.resx">
+      <DependentUpon>RecipeSettingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03 Form\ProfileEditForm.resx">
+      <DependentUpon>ProfileEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03 Form\ExportExcelInfomationForm.resx">
+      <DependentUpon>ExportExcelInfomationForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02_Pages\04_ProfileDataView\ProfileDataView.resx">
+      <DependentUpon>ProfileDataView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03 Form\VerificationForm.resx">
+      <DependentUpon>VerificationForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03 Form\TcDistanceSettingForm.resx">
+      <DependentUpon>TcDistanceSettingForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03 Form\TSMRealTcDistanceSettingForm.resx">
+      <DependentUpon>TSMRealTcDistanceSettingForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02_Pages\06_ProfileLogView\ProfileLogView.resx">
+      <DependentUpon>ProfileLogView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03 Form\ProfileViewForm.resx">
+      <DependentUpon>ProfileViewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02_Pages\05_LogView\LogView.resx">
+      <DependentUpon>LogView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_Main\DualMain.resx">
+      <DependentUpon>DualMain.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\app.manifest">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Header_Controls.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Header_Seperator.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Header_Title.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\message_delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\recipe.png" />
+    <None Include="Resources\TabHeader.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pcb.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\printer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings.png" />
+    <None Include="Resources\openFile.gif" />
+    <None Include="Resources\saveFile.gif" />
+    <None Include="Resources\showImage.gif" />
+    <None Include="Resources\TSM_logo.png" />
+    <None Include="Resources\graphedit.png" />
+    <None Include="Resources\help.png" />
+    <None Include="Resources\open.png" />
+    <None Include="Resources\save.png" />
+    <None Include="Resources\saveas.png" />
+    <None Include="Resources\viewer.png" />
+    <None Include="Resources\Refresh-2-icon.png" />
+    <None Include="Resources\blackBackColor.png" />
+    <None Include="Resources\whiteBackColor.png" />
+    <Content Include="RTPM.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\lib\NamkangControls\NamkangControls.csproj">
+      <Project>{240d8c74-ea2b-4f49-a1c6-1579f42fc11e}</Project>
+      <Name>NamkangControls</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\TsmReference\TsmReference.csproj">
+      <Project>{e5b220a9-5147-4f19-ad4a-d40ef04dbc59}</Project>
+      <Name>TsmReference</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PostBuildEvent>copy /y "$(SolutionDir)lib\mega.8590.dll" "$(TargetDir)mega.8590.dll"
+if not exist "$(TargetDir)Settings" mkdir "$(TargetDir)Settings"
+copy /y "$(SolutionDir)lib\RTPM.ini" "$(TargetDir)Settings\RTPM.ini"
+copy /y "$(SolutionDir)lib\pcb.png" "$(TargetDir)"</PostBuildEvent>
+  </PropertyGroup>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="MenuTitle" xml:space="preserve"><value>SECS/GEM</value></data>
+  <data name="ShowSettings" xml:space="preserve"><value>Mở cài đặt</value></data>
+  <data name="ShowLogs" xml:space="preserve"><value>Mở nhật ký chung</value></data>
+  <data name="ShowSecsGemLogs" xml:space="preserve"><value>Mở nhật ký SECS/GEM</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>Cài đặt DKT SECS/GEM</value></data>
+  <data name="SettingsConnection" xml:space="preserve"><value>Kết nối HSMS</value></data>
+  <data name="SettingsMonitoring" xml:space="preserve"><value>Giám sát DKT</value></data>
+  <data name="ModelName" xml:space="preserve"><value>Tên mô hình</value></data>
+  <data name="CommunicationType" xml:space="preserve"><value>Kiểu giao tiếp</value></data>
+  <data name="Active" xml:space="preserve"><value>Active</value></data>
+  <data name="Passive" xml:space="preserve"><value>Passive</value></data>
+  <data name="IpAddress" xml:space="preserve"><value>Địa chỉ IP</value></data>
+  <data name="Port" xml:space="preserve"><value>Cổng</value></data>
+  <data name="DeviceId" xml:space="preserve"><value>Device ID</value></data>
+  <data name="RetryCount" xml:space="preserve"><value>Số lần thử lại</value></data>
+  <data name="LinkTestInterval" xml:space="preserve"><value>Chu kỳ Link Test (giây)</value></data>
+  <data name="PeriodicInterval" xml:space="preserve"><value>Chu kỳ báo cáo (phút)</value></data>
+  <data name="RtpmResultDirectory" xml:space="preserve"><value>Thư mục kết quả RTPM</value></data>
+  <data name="RtpmResultDirectoryHint" xml:space="preserve"><value>Chỉ đọc kết quả RTPM hiện có.</value></data>
+  <data name="RtpmResultDirectoryInvalid" xml:space="preserve"><value>Nhập đường dẫn đầy đủ của thư mục hiện có và có thể đọc.</value></data>
+  <data name="RtpmResultPathNotConfigured" xml:space="preserve"><value>Chọn thư mục kết quả RTPM</value></data>
+  <data name="RtpmProfileWaiting" xml:space="preserve"><value>Đang chờ hồ sơ RTPM</value></data>
+  <data name="RtpmResultFileWaiting" xml:space="preserve"><value>Đang chờ kết quả RTPM đã lưu</value></data>
+  <data name="RtpmResultFileInvalid" xml:space="preserve"><value>Kiểm tra tệp kết quả RTPM</value></data>
+  <data name="RtpmResultReady" xml:space="preserve"><value>Kết quả RTPM sẵn sàng</value></data>
+  <data name="RtpmResultReferenceChanged" xml:space="preserve"><value>Chờ kết quả sau khi đổi hồ sơ</value></data>
+  <data name="RtpmResultBusy" xml:space="preserve"><value>Đang chờ truy cập tệp RTPM</value></data>
+  <data name="RtpmResultPathMissing" xml:space="preserve"><value>Kiểm tra thư mục kết quả RTPM</value></data>
+  <data name="Apply" xml:space="preserve"><value>Áp dụng</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Hủy</value></data>
+  <data name="ConfirmTitle" xml:space="preserve"><value>Áp dụng cài đặt</value></data>
+  <data name="ConfirmText" xml:space="preserve"><value>Lưu cài đặt và khởi động lại DKT SECS/GEM?</value></data>
+  <data name="ValidationTitle" xml:space="preserve"><value>Cài đặt không hợp lệ</value></data>
+  <data name="StatePassiveMode" xml:space="preserve"><value>Chế độ Passive</value></data>
+  <data name="StateIpPort" xml:space="preserve"><value>HSMS IP / Cổng</value></data>
+  <data name="StateDeviceId" xml:space="preserve"><value>Device ID</value></data>
+  <data name="StateConnected" xml:space="preserve"><value>Đã kết nối</value></data>
+  <data name="StateEstablished" xml:space="preserve"><value>Đã thiết lập</value></data>
+  <data name="StateControlState" xml:space="preserve"><value>Trạng thái điều khiển</value></data>
+  <data name="StateOffline" xml:space="preserve"><value>Offline</value></data>
+  <data name="StateLocal" xml:space="preserve"><value>Local</value></data>
+  <data name="StateRestart" xml:space="preserve"><value>Khởi động lại [SECS/GEM]</value></data>
+</root>

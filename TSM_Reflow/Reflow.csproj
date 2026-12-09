@@ -1,0 +1,1527 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{1273222B-CAEB-41F1-9726-F51C53DB32DD}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>TSM_Reflow</RootNamespace>
+    <AssemblyName>TSM_Reflow</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>TSM_logo.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>false</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup />
+  <PropertyGroup />
+  <PropertyGroup />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EZGemPlusCS_64, Version=1.0.7712.11427, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\EZGemPlusCS_64.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1001\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Microsoft.VisualBasic.PowerPacks, Version=9.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\Microsoft.VisualBasic.PowerPacks.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\WindowsAPICodePack-Core.1.1.1\lib\Microsoft.WindowsAPICodePack.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack.Shell, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\WindowsAPICodePack-Shell.1.1.1\lib\Microsoft.WindowsAPICodePack.Shell.dll</HintPath>
+    </Reference>
+    <Reference Include="MouseKeyboardLibrary, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\MouseKeyboardLibrary.1.0.1.0\lib\net35\MouseKeyboardLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.1\lib\net40\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="zlib.net, Version=1.0.3.0, Culture=neutral, PublicKeyToken=47d7877cb3620160">
+      <HintPath>..\packages\zlib.net.1.0.4.0\lib\zlib.net.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="00 Main\lib\Main_N2BalanceHost.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="00 Main\lib\Main_MovingPsa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="00 Main\lib\Main_MovingPsaInitialSync.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="00 Main\lib\Main_O2Analyzer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="00 Main\Main.ExternalPsa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="00 Main\Option\Main_DongAElectricParts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="00 Main\Option\Main_LgitGwangju.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="00 Main\Option\Main_EunilInterface.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="00 Main\Option\Main_Namuga.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="00 Main\Option\Main_STD_TSM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="00 Main\Option\Main_IljinElectronicsIcheon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="00 Main\Option\Main_DeokilDIA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="00 Main\Option\PLCSerialPort_DeokilDIA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="01 Communication\ExternalPsa\ExternalPsaBridgeClient.cs" />
+    <Compile Include="01 Communication\ExternalPsa\ExternalPsaTcpBridgeClient.cs" />
+    <Compile Include="01 Communication\ExternalPsa\ExternalPsaTcpBridgeDataClient.cs" />
+    <Compile Include="01 Communication\ExternalPsa\ExternalPsaTcpBridgeReadClient.cs" />
+    <Compile Include="01 Communication\ExternalPsa\PsaExternalDataReadController.cs" />
+    <Compile Include="01 Communication\ExternalPsa\PsaExternalDataSnapshot.cs" />
+    <Compile Include="01 Communication\ExternalPsa\PsaExternalLsCnetClient.cs" />
+    <Compile Include="01 Communication\ExternalPsa\PsaExternalSwingTimeController.cs" />
+    <Compile Include="01 Communication\ExternalPsa\PsaExternalSwingTimeResult.cs" />
+    <Compile Include="01 Communication\ExternalPsa\PsaExternalSwingTimeSettings.cs" />
+    <Compile Include="01 Communication\ExternalPsa\PsaExternalTimingReadController.cs" />
+    <Compile Include="01 Communication\ExternalPsa\PsaExternalTimingSnapshot.cs" />
+    <Compile Include="01 Communication\Navigator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01 Communication\Navigator.Designer.cs">
+      <DependentUpon>Navigator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="04 System Setting Form\ConfigurationDialog_Fields.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="04 System Setting Form\ConfigurationDialog_TempOffset.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="04 System Setting Form\ConfigurationDialog_PREF2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="04 System Setting Form\ConfigurationDialog_UpdateGUI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="04 System Setting Form\ConfigurationDialog_Language.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="04 System Setting Form\ConfigurationDialog_Acw.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="04 System Setting Form\ConfigurationDialog_MessagePage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="04 System Setting Form\ConfigurationDialog_EventHandler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05 UI\Forms\AlarmGuideLibraryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05 UI\Forms\AlarmGuideLibraryForm.Designer.cs">
+      <DependentUpon>AlarmGuideLibraryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\Forms\AlarmGuideDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05 UI\Forms\AlarmGuideDialog.Designer.cs">
+      <DependentUpon>AlarmGuideDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\Forms\CoverOpenWarningForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05 UI\Forms\CoverOpenWarningForm.designer.cs">
+      <DependentUpon>CoverOpenWarningForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\Forms\EmergencyStopForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05 UI\Forms\EmergencyStopForm.designer.cs">
+      <DependentUpon>EmergencyStopForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\Forms\EnergySleepModePassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05 UI\Forms\EnergySleepModePassword.Designer.cs">
+      <DependentUpon>EnergySleepModePassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\Forms\LotoKeyWarningForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05 UI\Forms\LotoKeyWarningForm.designer.cs">
+      <DependentUpon>LotoKeyWarningForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\Forms\EnergySleepModeDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05 UI\Forms\EnergySleepModeDialog.Designer.cs">
+      <DependentUpon>EnergySleepModeDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="07 Data\AlarmGuideImageManager.cs" />
+    <Compile Include="07 Data\AlarmGuideInfo.cs" />
+    <Compile Include="07 Data\AlarmGuideXmlManager.cs" />
+    <Compile Include="07 Data\Command.cs" />
+    <Compile Include="01 Communication\PLCSerialPort.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="07 Data\Debug Log Name Info\IOInfo.cs" />
+    <Compile Include="07 Data\Debug Log Name Info\PLCName.cs" />
+    <Compile Include="01 Communication\UpsSerialPort.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="07 Data\WD.cs" />
+    <Compile Include="09 Options\AdvancedForm_HOMonitors.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\ConfigurationDialog.MovingPsa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\MMS_CFG.cs" />
+    <Compile Include="09 Options\FrmAdvancedSettings_RPMS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\AdvancedForm_Sleep.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\ReflowSettingForm.ExternalPsa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\SleepModeSettings.cs" />
+    <Compile Include="09 Options\ManualOperationForm_ExitZone.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\SettingForm_ExitZone.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\SystemForm_ExitZone.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\AutoCleanForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\AutoCleanForm.designer.cs">
+      <DependentUpon>AutoCleanForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\AutoCleanSettings.cs" />
+    <Compile Include="09 Options\N70F82SWFdcSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\N70F82SWFdcSettingDialog.Designer.cs">
+      <DependentUpon>N70F82SWFdcSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\SvN70B82SW.cs" />
+    <Compile Include="07 Data\SCT.cs" />
+    <Compile Include="07 Data\RPPM.cs" />
+    <Compile Include="07 Data\RTPM.cs" />
+    <Compile Include="09 Options\SEGClientSocket.cs" />
+    <Compile Include="09 Options\SSGJSv.cs" />
+    <Compile Include="04 System Setting Form\PREF2.cs" />
+    <Compile Include="05 UI\UserControls\IOControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\IOControl.designer.cs">
+      <DependentUpon>IOControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\UserControls\NGradientPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\NGradientPanel.designer.cs">
+      <DependentUpon>NGradientPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\Forms\IODisplayDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05 UI\Forms\IODisplayDialog.designer.cs">
+      <DependentUpon>IODisplayDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\Forms\EfficiencyOfHeatersDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05 UI\Forms\EfficiencyOfHeatersDialog.Designer.cs">
+      <DependentUpon>EfficiencyOfHeatersDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\MaintenanceSettingDialog\UiDateTimePicker.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\MaintenanceSettingDialog\UiDateTimePicker.Designer.cs">
+      <DependentUpon>UiDateTimePicker.cs</DependentUpon>
+    </Compile>
+    <Compile Include="07 Data\Alarm.cs" />
+    <Compile Include="07 Data\Alarms.cs" />
+    <Compile Include="07 Data\Maintenance.cs" />
+    <Compile Include="07 Data\PLC.cs" />
+    <Compile Include="05 UI\UserControls\TInputTextbox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\TInputTextbox.Designer.cs">
+      <DependentUpon>TInputTextbox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="07 Data\DecimalPointable.cs" />
+    <Compile Include="07 Data\temperature1.cs" />
+    <Compile Include="07 Data\temperature2.cs" />
+    <Compile Include="08 EventStack\IMessageStackable.cs" />
+    <Compile Include="08 EventStack\MessageStackHandler.cs" />
+    <Compile Include="09 Options\SvVerifyCvs.cs" />
+    <Compile Include="09 Options\VerifyCvsViewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\VerifyCvsViewer.Designer.cs">
+      <DependentUpon>VerifyCvsViewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\TempOffset.cs" />
+    <Compile Include="01 Communication\LocalEventServer.cs" />
+    <Compile Include="09 Options\RmsPreference.cs" />
+    <Compile Include="09 Options\SmsLinker.Dispose.cs" />
+    <Compile Include="09 Options\SmsLinker.Main.cs" />
+    <Compile Include="09 Options\SmsLinkerSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\SmsLinkerSettingDialog.Designer.cs">
+      <DependentUpon>SmsLinkerSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\TmsPreference.cs" />
+    <Compile Include="09 Options\MobileLinker.Main.cs" />
+    <Compile Include="09 Options\MobileLinker.Dispose.cs" />
+    <Compile Include="09 Options\MobileSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\MobileSettingDialog.Designer.cs">
+      <DependentUpon>MobileSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\TcpClientContainer.cs" />
+    <Compile Include="09 Options\Equip.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\Equip.designer.cs">
+      <DependentUpon>Equip.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\Gem1Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\Gem1Main.designer.cs">
+      <DependentUpon>Gem1Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\HostMSG.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\HostMSG.designer.cs">
+      <DependentUpon>HostMSG.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\LogProcess.cs" />
+    <Compile Include="09 Options\TerminalMSG.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\TerminalMSG.designer.cs">
+      <DependentUpon>TerminalMSG.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\Data.cs" />
+    <Compile Include="09 Options\Socket.cs" />
+    <Compile Include="09 Options\XmlMaker.cs" />
+    <Compile Include="09 Options\KyungsinHoldings.cs" />
+    <Compile Include="09 Options\Configuration.cs" />
+    <Compile Include="09 Options\LgeMessageBuffer.cs" />
+    <Compile Include="09 Options\LgeSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\LgeSettingDialog.Designer.cs">
+      <DependentUpon>LgeSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\MessageFormat.cs" />
+    <Compile Include="09 Options\Parser.cs" />
+    <Compile Include="09 Options\StatusData.cs" />
+    <Compile Include="09 Options\TProtocol.cs" />
+    <Compile Include="09 Options\TSocket.cs" />
+    <Compile Include="09 Options\ModelChangeWaitingProgress.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\ModelChangeWaitingProgress.Designer.cs">
+      <DependentUpon>ModelChangeWaitingProgress.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\NModelChangeServer.cs" />
+    <Compile Include="09 Options\SSMCDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\SSMCDialog.Designer.cs">
+      <DependentUpon>SSMCDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\SSMCLogDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\SSMCLogDialog.Designer.cs">
+      <DependentUpon>SSMCLogDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\Form_STF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\Form_STF.Designer.cs">
+      <DependentUpon>Form_STF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\LogMessage.cs" />
+    <Compile Include="09 Options\ParseMessage.cs" />
+    <Compile Include="09 Options\STF_Client.cs" />
+    <Compile Include="09 Options\YuraTcpLinker.cs" />
+    <Compile Include="09 Options\YuraSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\YuraSettingDialog.Designer.cs">
+      <DependentUpon>YuraSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\YuraLogViewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\YuraLogViewer.Designer.cs">
+      <DependentUpon>YuraLogViewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\UiSamsungMobileSettingsDIalog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\UiSamsungMobileSettingsDIalog.Designer.cs">
+      <DependentUpon>UiSamsungMobileSettingsDIalog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\SamsungMobileSettings.cs" />
+    <Compile Include="09 Options\HaengSungSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\HaengSungSettingDialog.Designer.cs">
+      <DependentUpon>HaengSungSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\FmsTmpSettings.cs" />
+    <Compile Include="09 Options\FmsTmpSettingsDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 Options\FmsTmpSettingsDialog.designer.cs">
+      <DependentUpon>FmsTmpSettingsDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="09 Options\ModeDisplayControl_FmsTemp.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="10 BalaceMood\BalanceMoodForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="10 BalaceMood\BalanceMoodForm.Designer.cs">
+      <DependentUpon>BalanceMoodForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Langs.ko-KR.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Langs.ko-KR.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Langs.vi.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Langs.vi.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Langs.zh.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Langs.zh.resx</DependentUpon>
+    </Compile>
+    <Compile Include="07 Data\JsonManager.cs" />
+    <Compile Include="07 Data\XmlManager.cs" />
+    <Compile Include="09 Options\NotifyHighTemp.cs" />
+    <Compile Include="09 Options\Subject.cs" />
+    <Compile Include="05 UI\Forms\MaintenanceMessageDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05 UI\Forms\MaintenanceMessageDialog.Designer.cs">
+      <DependentUpon>MaintenanceMessageDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\UserControls\PCBMotionView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\PCBMotionView.Designer.cs">
+      <DependentUpon>PCBMotionView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\UserControls\TCheckBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\TCheckBox.Designer.cs">
+      <DependentUpon>TCheckBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\UserControls\TsmCheckbox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\TsmCheckbox.Designer.cs">
+      <DependentUpon>TsmCheckbox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\Forms\BacodePopupDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05 UI\Forms\BacodePopupDialog.Designer.cs">
+      <DependentUpon>BacodePopupDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\Forms\DevSetup_PlcCheckDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05 UI\Forms\DevSetup_PlcCheckDialog.Designer.cs">
+      <DependentUpon>DevSetup_PlcCheckDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\AlarmLevelForm\AlarmLevelControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\AlarmLevelForm\AlarmLevelControl.Designer.cs">
+      <DependentUpon>AlarmLevelControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\AlarmLevelForm\TempWarningControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\AlarmLevelForm\TempWarningControl.Designer.cs">
+      <DependentUpon>TempWarningControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\UserControls\InverterDisplay.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\InverterDisplay.Designer.cs">
+      <DependentUpon>InverterDisplay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\UserControls\NFluxVoltageControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\NFluxVoltageControl.designer.cs">
+      <DependentUpon>NFluxVoltageControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\UserControls\NLEDControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\NLEDControl.designer.cs">
+      <DependentUpon>NLEDControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\UserControls\Thermometer.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\Thermometer.designer.cs">
+      <DependentUpon>Thermometer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\IoMonitorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\IoMonitorForm.Designer.cs">
+      <DependentUpon>IoMonitorForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="07 Data\FluxOptionProperties.cs" />
+    <Compile Include="05 UI\UserControls\AirLimitView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\AirLimitView.Designer.cs">
+      <DependentUpon>AirLimitView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\AdvancedForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\AdvancedForm.designer.cs">
+      <DependentUpon>AdvancedForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\AlarmLevelForm\AlarmLevelForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\AlarmLevelForm\AlarmLevelForm.Designer.cs">
+      <DependentUpon>AlarmLevelForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\OilLubricationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\OilLubricationForm.Designer.cs">
+      <DependentUpon>OilLubricationForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\MaintenanceSettingDialog\MaintenanceSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\MaintenanceSettingDialog\MaintenanceSettingDialog.Designer.cs">
+      <DependentUpon>MaintenanceSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\AccountForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\5 Environment\AccountForm.Designer.cs">
+      <DependentUpon>AccountForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\Forms\AlarmMessageDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05 UI\Forms\AlarmMessageDialog.Designer.cs">
+      <DependentUpon>AlarmMessageDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\2 Recipe\RecipeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\2 Recipe\RecipeForm.Designer.cs">
+      <DependentUpon>RecipeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\7 Help\HelpDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\7 Help\HelpDialog.Designer.cs">
+      <DependentUpon>HelpDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\UserControls\TowerLampDisplay.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\TowerLampDisplay.designer.cs">
+      <DependentUpon>TowerLampDisplay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\1 Login\LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\1 Login\LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <!-- 26.10.14 ssy DKT 개별 입력 감시를 기존 Main의 별도 부분 파일로 연결 -->
+    <Compile Include="00 Main\Main.DktEmergencyStop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="00 Main\Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="00 Main\Main.Designer.cs">
+      <DependentUpon>Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\4 ManualOperate\ManualOperationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\4 ManualOperate\ManualOperationForm.Designer.cs">
+      <DependentUpon>ManualOperationForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\6 ProductionControl\PVCycleSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\6 ProductionControl\PVCycleSettingDialog.Designer.cs">
+      <DependentUpon>PVCycleSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\6 ProductionControl\MaintenanceScheduleDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\6 ProductionControl\MaintenanceScheduleDialog.Designer.cs">
+      <DependentUpon>MaintenanceScheduleDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\6 ProductionControl\PVLogViewDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\6 ProductionControl\PVLogViewDialog.Designer.cs">
+      <DependentUpon>PVLogViewDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\6 ProductionControl\ErrorLogViewDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\6 ProductionControl\ErrorLogViewDialog.Designer.cs">
+      <DependentUpon>ErrorLogViewDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\6 ProductionControl\MotorSensorStatusDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\6 ProductionControl\MotorSensorStatusDialog.Designer.cs">
+      <DependentUpon>MotorSensorStatusDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\6 ProductionControl\ElectricEnergyDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\6 ProductionControl\ElectricEnergyDialog.Designer.cs">
+      <DependentUpon>ElectricEnergyDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02 Menu\6 ProductionControl\N2FlowAmountDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\6 ProductionControl\N2FlowAmountDialog.Designer.cs">
+      <DependentUpon>N2FlowAmountDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Langs1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Langs.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="04 System Setting Form\PREF.cs" />
+    <Compile Include="04 System Setting Form\ConfigurationDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="04 System Setting Form\ConfigurationDialog.Designer.cs">
+      <DependentUpon>ConfigurationDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="07 Data\Settings.cs" />
+    <Compile Include="02 Menu\3 Settings\ReflowSettingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 Menu\3 Settings\ReflowSettingForm.Designer.cs">
+      <DependentUpon>ReflowSettingForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\UserControls\ConveyorInfoView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\ConveyorInfoView.Designer.cs">
+      <DependentUpon>ConveyorInfoView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\UserControls\NitrogenDisplay.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\NitrogenDisplay.Designer.cs">
+      <DependentUpon>NitrogenDisplay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\UserControls\IOCountDisplay.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\IOCountDisplay.Designer.cs">
+      <DependentUpon>IOCountDisplay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\UserControls\ModeDisplayControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\ModeDisplayControl.designer.cs">
+      <DependentUpon>ModeDisplayControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\UserControls\WorkingTimeDisplay.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\WorkingTimeDisplay.Designer.cs">
+      <DependentUpon>WorkingTimeDisplay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="07 Data\PV.cs" />
+    <Compile Include="05 UI\UserControls\PsaDisplay.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\PsaDisplay.designer.cs">
+      <DependentUpon>PsaDisplay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05 UI\UserControls\ConsumptionView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="05 UI\UserControls\ConsumptionView.Designer.cs">
+      <DependentUpon>ConsumptionView.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="01 Communication\Navigator.resx">
+      <DependentUpon>Navigator.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\Forms\AlarmGuideLibraryForm.resx">
+      <DependentUpon>AlarmGuideLibraryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\Forms\AlarmGuideDialog.resx">
+      <DependentUpon>AlarmGuideDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\Forms\CoverOpenWarningForm.resx">
+      <DependentUpon>CoverOpenWarningForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\Forms\EmergencyStopForm.resx">
+      <DependentUpon>EmergencyStopForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\Forms\EnergySleepModeDialog.resx">
+      <DependentUpon>EnergySleepModeDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\Forms\EnergySleepModePassword.resx">
+      <DependentUpon>EnergySleepModePassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\UserControls\IOControl.resx">
+      <DependentUpon>IOControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\Forms\IODisplayDialog.resx">
+      <DependentUpon>IODisplayDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\Forms\EfficiencyOfHeatersDialog.resx">
+      <DependentUpon>EfficiencyOfHeatersDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\5 Environment\MaintenanceSettingDialog\UiDateTimePicker.resx">
+      <DependentUpon>UiDateTimePicker.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\Forms\LotoKeyWarningForm.resx">
+      <DependentUpon>LotoKeyWarningForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\UserControls\TInputTextbox.resx">
+      <DependentUpon>TInputTextbox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\AutoCleanForm.resx">
+      <DependentUpon>AutoCleanForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\N70F82SWFdcSettingDialog.resx">
+      <DependentUpon>N70F82SWFdcSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\VerifyCvsViewer.resx">
+      <DependentUpon>VerifyCvsViewer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\SmsLinkerSettingDialog.resx">
+      <DependentUpon>SmsLinkerSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\MobileSettingDialog.resx">
+      <DependentUpon>MobileSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\Equip.resx">
+      <DependentUpon>Equip.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\Gem1Main.resx">
+      <DependentUpon>Gem1Main.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\HostMSG.resx">
+      <DependentUpon>HostMSG.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\TerminalMSG.resx">
+      <DependentUpon>TerminalMSG.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\LgeSettingDialog.resx">
+      <DependentUpon>LgeSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\ModelChangeWaitingProgress.resx">
+      <DependentUpon>ModelChangeWaitingProgress.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\SSMCDialog.resx">
+      <DependentUpon>SSMCDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\SSMCLogDialog.resx">
+      <DependentUpon>SSMCLogDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\Form_STF.resx">
+      <DependentUpon>Form_STF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\YuraSettingDialog.resx">
+      <DependentUpon>YuraSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\YuraLogViewer.resx">
+      <DependentUpon>YuraLogViewer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\UiSamsungMobileSettingsDIalog.resx">
+      <DependentUpon>UiSamsungMobileSettingsDIalog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\HaengSungSettingDialog.resx">
+      <DependentUpon>HaengSungSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 Options\FmsTmpSettingsDialog.resx">
+      <DependentUpon>FmsTmpSettingsDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Langs.ko-KR.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Langs.ko-KR.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Langs.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Langs1.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Langs.vi.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Langs.vi.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Langs.zh.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Langs.zh.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\Forms\MaintenanceMessageDialog.resx">
+      <DependentUpon>MaintenanceMessageDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\UserControls\PCBMotionView.resx">
+      <DependentUpon>PCBMotionView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\UserControls\TCheckBox.resx">
+      <DependentUpon>TCheckBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\UserControls\TsmCheckbox.resx">
+      <DependentUpon>TsmCheckbox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\Forms\BacodePopupDialog.resx">
+      <DependentUpon>BacodePopupDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\Forms\DevSetup_PlcCheckDialog.resx">
+      <DependentUpon>DevSetup_PlcCheckDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\5 Environment\AlarmLevelForm\AlarmLevelControl.resx">
+      <DependentUpon>AlarmLevelControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\5 Environment\AlarmLevelForm\TempWarningControl.resx">
+      <DependentUpon>TempWarningControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\UserControls\InverterDisplay.resx">
+      <DependentUpon>InverterDisplay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\UserControls\NFluxVoltageControl.resx">
+      <DependentUpon>NFluxVoltageControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\UserControls\ConveyorInfoView.resx">
+      <DependentUpon>ConveyorInfoView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\5 Environment\IoMonitorForm.resx">
+      <DependentUpon>IoMonitorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\UserControls\AirLimitView.resx">
+      <DependentUpon>AirLimitView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\5 Environment\AdvancedForm.resx">
+      <DependentUpon>AdvancedForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\5 Environment\AlarmLevelForm\AlarmLevelForm.resx">
+      <DependentUpon>AlarmLevelForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\5 Environment\OilLubricationForm.resx">
+      <DependentUpon>OilLubricationForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\5 Environment\MaintenanceSettingDialog\MaintenanceSettingDialog.resx">
+      <DependentUpon>MaintenanceSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\5 Environment\AccountForm.resx">
+      <DependentUpon>AccountForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\Forms\AlarmMessageDialog.resx">
+      <DependentUpon>AlarmMessageDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\2 Recipe\RecipeForm.resx">
+      <DependentUpon>RecipeForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\7 Help\HelpDialog.resx">
+      <DependentUpon>HelpDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\UserControls\TowerLampDisplay.resx">
+      <DependentUpon>TowerLampDisplay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\1 Login\LoginForm.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="00 Main\Main.resx">
+      <DependentUpon>Main.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\4 ManualOperate\ManualOperationForm.resx">
+      <DependentUpon>ManualOperationForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\6 ProductionControl\MaintenanceScheduleDialog.resx">
+      <DependentUpon>MaintenanceScheduleDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\6 ProductionControl\PVCycleSettingDialog.resx">
+      <DependentUpon>PVCycleSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\6 ProductionControl\PVLogViewDialog.resx">
+      <DependentUpon>PVLogViewDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\6 ProductionControl\ErrorLogViewDialog.resx">
+      <DependentUpon>ErrorLogViewDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\6 ProductionControl\MotorSensorStatusDialog.resx">
+      <DependentUpon>MotorSensorStatusDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\6 ProductionControl\ElectricEnergyDialog.resx">
+      <DependentUpon>ElectricEnergyDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\6 ProductionControl\N2FlowAmountDialog.resx">
+      <DependentUpon>N2FlowAmountDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="04 System Setting Form\ConfigurationDialog.resx">
+      <DependentUpon>ConfigurationDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 Menu\3 Settings\ReflowSettingForm.resx">
+      <DependentUpon>ReflowSettingForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\UserControls\NitrogenDisplay.resx">
+      <DependentUpon>NitrogenDisplay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\UserControls\IOCountDisplay.resx">
+      <DependentUpon>IOCountDisplay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\UserControls\ModeDisplayControl.resx">
+      <DependentUpon>ModeDisplayControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\UserControls\WorkingTimeDisplay.resx">
+      <DependentUpon>WorkingTimeDisplay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\UserControls\PsaDisplay.resx">
+      <DependentUpon>PsaDisplay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 UI\UserControls\ConsumptionView.resx">
+      <DependentUpon>ConsumptionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="packages.config" />
+    <None Include="PostBuildScripts\BuildNewPackage-RanAutomatically.ps1" />
+    <None Include="PostBuildScripts\New-NuGetPackage.ps1" />
+    <None Include="PostBuildScripts\UploadPackage-RunManually.bat" />
+    <None Include="PostBuildScripts\UploadPackage-RunManually.ps1" />
+    <None Include="Properties\app.manifest">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logoutM.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\advance.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\help.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\log.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logout.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\oil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\open.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\run.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\setup.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\auto.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\autostop.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\buzzeroff.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\erroroff.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\manual.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pcbcount.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pcbdelete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\conyeor.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fanspeed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\oven.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\showinfo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\o2controlauto.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tempadjust.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tempoffset.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tempphase.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\weektimer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logoutO.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\background_image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\blowerHZ.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\blowerRPM.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\conveyorCM.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\conveyorINCH.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\conveyorM.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\conveyorMM.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\n2PER.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\n2PPM.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\n2AIR.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\background_image_big.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pcb.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clean1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clean2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clean3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clean4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clean5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cleanbtn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\alramLevel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\errorLog.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\maintenanceMess.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\psa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pvLog.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\totalTime.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TSM_logo.png" />
+    <None Include="Resources\PSATank.png" />
+    <None Include="Resources\_1_middle.png" />
+    <None Include="Resources\_1_top.png" />
+    <None Include="Resources\_2_bottom.png" />
+    <None Include="Resources\_2_middle.png" />
+    <None Include="Resources\_2_top.png" />
+    <None Include="Resources\_3_bottom.png" />
+    <None Include="Resources\_3_middle.png" />
+    <None Include="Resources\_3_top.png" />
+    <None Include="Resources\_4_bottom.png" />
+    <None Include="Resources\_4_middle.png" />
+    <None Include="Resources\_4_top.png" />
+    <None Include="Resources\_5_bottom.png" />
+    <None Include="Resources\_5_middle.png" />
+    <None Include="Resources\_5_top.png" />
+    <None Include="Resources\_6_bottom.png" />
+    <None Include="Resources\_6_middle.png" />
+    <None Include="Resources\_6_top.png" />
+    <None Include="Resources\_7_bottom.png" />
+    <None Include="Resources\_7_middle.png" />
+    <None Include="Resources\_7_top.png" />
+    <None Include="Resources\_1_bottom.png" />
+    <None Include="Resources\printer.png" />
+    <None Include="Resources\background_image_big_mirror.png" />
+    <None Include="Resources\UPS_20.png" />
+    <None Include="Resources\UPS_40.png" />
+    <None Include="Resources\UPS_60.png" />
+    <None Include="Resources\UPS_80.png" />
+    <None Include="Resources\UPS_100.png" />
+    <None Include="Resources\Running_message_420x420.gif" />
+    <None Include="Resources\errorpcb.png" />
+    <None Include="Resources\buzzeron.png" />
+    <Content Include="09 Options\zlib.net.dll" />
+    <Content Include="PostBuildScripts\NuGet.exe" />
+    <None Include="Resources\sms_off.png" />
+    <None Include="Resources\sms_on.png" />
+    <None Include="Resources\mobile_on.png" />
+    <None Include="Resources\mobile_off.png" />
+    <None Include="Resources\pcb1.png" />
+    <None Include="Resources\Wafer.png" />
+    <None Include="Resources\ButtonBackImage.png" />
+    <None Include="Resources\WarnignMark.png" />
+    <Content Include="TSM_logo.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\EunilInterface\EunilInterface.csproj">
+      <Project>{641f293e-8ca1-4457-9dcc-14a1e5ffbe81}</Project>
+      <Name>EunilInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\CustomControls\CustomControls.csproj">
+      <Project>{95902af0-8b94-48e8-ac28-712530a130ba}</Project>
+      <Name>CustomControls</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\EcoScience\EcoScience.csproj">
+      <Project>{25d52da8-36cc-44eb-b063-1a2c75ba51d0}</Project>
+      <Name>EcoScience</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\GEM\GEM.csproj">
+      <Project>{cbe0b66e-d527-433e-8ec5-9ae3d45682ee}</Project>
+      <Name>GEM</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\GEM2_STANDARD\GEM2_STANDARD.csproj">
+      <Project>{5bf876ac-8268-40aa-a29a-d51fb118ac8f}</Project>
+      <Name>GEM2_STANDARD</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\KeyenceHandScanner\KeyenceHandScanner.csproj">
+      <Project>{e11524dc-27c2-4c7e-a5ca-2c522067521d}</Project>
+      <Name>KeyenceHandScanner</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\Keyence\KeyenceIOEthernet.csproj">
+      <Project>{e69b7bbc-f3aa-4130-815e-2eafa5b30a0a}</Project>
+      <Name>KeyenceIOEthernet</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\MovingPsa\MovingPsa.csproj">
+      <Project>{8865dfbc-b723-463a-9264-524a730991a1}</Project>
+      <Name>MovingPsa</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\NamkangControls\NamkangControls.csproj">
+      <Project>{240d8c74-ea2b-4f49-a1c6-1579f42fc11e}</Project>
+      <Name>NamkangControls</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\PLC\Omron\Omron.csproj">
+      <Project>{9c2c88a7-dd4a-4462-8976-ec27f94b6b35}</Project>
+      <Name>Omron</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\TsmReference\TsmReference.csproj">
+      <Project>{e5b220a9-5147-4f19-ad4a-d40ef04dbc59}</Project>
+      <Name>TsmReference</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\TSM_TCP\TsmTCP.csproj">
+      <Project>{3044de0c-83cc-4af2-abfa-2f3a9092d3c1}</Project>
+      <Name>TsmTCP</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\N2Balance\N2Balance.csproj">
+      <Project>{dbab5ce3-4d13-4a93-a76a-d67e8f29f585}</Project>
+      <Name>N2Balance</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\NAMUGA\NAMUGA.csproj">
+      <Project>{d792599e-a051-4462-8b6c-0062897ef4be}</Project>
+      <Name>NAMUGA</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\2024\HanYangSemiConductorVietnam\HanYangSemiConductorVietnam.csproj">
+      <Project>{70a4e591-d6cb-4968-a682-9a1c0bcbe153}</Project>
+      <Name>HanYangSemiConductorVietnam</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\2024\SamsungCheonanAVP\SamsungCheonanAVP.csproj">
+      <Project>{eb1b7260-c0fe-4e28-9fe8-fb535f1e4b34}</Project>
+      <Name>SamsungCheonanAVP</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\2024\SamsungMedison\SamsungMedison.csproj">
+      <Project>{e1c380df-cd89-4f1f-8c17-c3e70c9b6745}</Project>
+      <Name>SamsungMedison</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\2024\SkHynixIcheon\SkHynixIcheon.csproj">
+      <Project>{8c78d396-cda6-4d3c-b4a0-381a84677737}</Project>
+      <Name>SkHynixIcheon</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\2025\IljinElectronicsIcheon\IljinElectronicsIcheon\IljinElectronicsIcheon.csproj">
+      <Project>{858db359-986e-4d3e-8be0-c54e51857239}</Project>
+      <Name>IljinElectronicsIcheon</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\2026\DeokilDIA\DeokilDIA\DeokilDIA.csproj">
+      <Project>{25a4d17a-a6c2-4b6e-9da8-63de25c0b77d}</Project>
+      <Name>DeokilDIA</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\2025\LgitGwangju\LgitGwangju.csproj">
+      <Project>{b13ba70c-5efa-43b3-8fac-4ad3b1ddb752}</Project>
+      <Name>LgitGwangju</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\2025\SKH_ICN_2F_N70E103M\SKH_ICN_2F_N70E103M.csproj">
+      <Project>{7e3f928d-4639-4a19-bb9e-3bc9d9497757}</Project>
+      <Name>SKH_ICN_2F_N70E103M</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\2026\DongAElectricParts\DongAElectricParts\DongAElectricParts.csproj">
+      <Project>{87e07789-7f3d-40f1-a448-4f42d186a879}</Project>
+      <Name>DongAElectricParts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\2026\STD_TSM\STD_TSM.csproj">
+      <Project>{576dcee8-c4de-43a9-aeb3-fb4d2e73910d}</Project>
+      <Name>STD_TSM</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\2026\TATA\TATA.csproj">
+      <Project>{eaedd2f6-52c1-4846-a614-ccf9bc6d97f5}</Project>
+      <Name>TATA</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\2026\TSM_SECS_GEM\TSM_SECS_GEM.csproj">
+      <Project>{54161f88-e8cc-4fad-98c0-85d6b0835f61}</Project>
+      <Name>TSM_SECS_GEM</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\2026\DKT_SECS_GEM\DKT_SECS_GEM.csproj">
+      <Project>{c68e4c93-29d5-4ed3-ba33-f81fee69ea70}</Project>
+      <Name>DKT_SECS_GEM</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\Ajinextek\Ajinextek.csproj">
+      <Project>{5ba643cf-a328-4abe-a48e-2e18bbaf8843}</Project>
+      <Name>Ajinextek</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\AK_SC\AK_SC.csproj">
+      <Project>{21cd7a24-2a27-41a2-91c4-24e85cffac83}</Project>
+      <Name>AK_SC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\AntiFlex\AntiFlex.csproj">
+      <Project>{fe9ae1a5-7b0b-4a58-823d-75a68cb61455}</Project>
+      <Name>AntiFlex</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\BMMonitor\RPMS.csproj">
+      <Project>{c3c0e820-6a5a-4b2d-b21a-fde7475ede68}</Project>
+      <Name>RPMS</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\Bomare\Bomare.csproj">
+      <Project>{b0d67d57-f853-4992-9c5f-5b330156f8e4}</Project>
+      <Name>Bomare</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\DaewooElec\DaewooElec.csproj">
+      <Project>{387dcdc4-87c7-452d-9413-4f858574513c}</Project>
+      <Name>DaewooElec</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\DaumoCurrentSystemProtocol\DaumoEcMonitorHeaters.csproj">
+      <Project>{a34d7001-dd28-47fe-8fc2-23e316488372}</Project>
+      <Name>DaumoEcMonitorHeaters</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\DaumoEcMonitorMotors\DaumoEcMonitorMotors.csproj">
+      <Project>{40f7a886-31e4-438e-a207-ea452a3162c3}</Project>
+      <Name>DaumoEcMonitorMotors</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\EcocapMexico\EcocabMexico.csproj">
+      <Project>{4cddded1-48f1-46d8-99a7-64299140fbc5}</Project>
+      <Name>EcocabMexico</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\ExhaustDuctControlMonitor\ExhaustDuctControl.csproj">
+      <Project>{5450eba2-0d83-49f8-9af2-298d5c8878e2}</Project>
+      <Name>ExhaustDuctControl</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\HanwhaPrecisionMachinery\HanwhaPrecisionMachinery.csproj">
+      <Project>{2bef2429-cb8a-4551-aa44-b43eb52b1ff4}</Project>
+      <Name>HanwhaPrecisionMachinery</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\HanwhaTechwin\HanwhaTechwin.csproj">
+      <Project>{700c55d7-cb2d-45bc-9234-a4e3fd3d0240}</Project>
+      <Name>HanwhaTechwin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\HanwhaVisionVietnamFamecs\FamecsAutoCvwChange.csproj">
+      <Project>{29cf6c1a-5a8a-45b1-8354-6d13e06eb493}</Project>
+      <Name>FamecsAutoCvwChange</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\INFAC\INFAC.csproj">
+      <Project>{84d910a7-5030-4f3c-a7ef-7c05132f16b1}</Project>
+      <Name>INFAC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\JLTech\JLTech.csproj">
+      <Project>{0a131b84-1ba5-497a-9d7c-e2b75ab9d565}</Project>
+      <Name>JLTech</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\KyungSin2\KyungSin2.csproj">
+      <Project>{38165ed6-d32e-40f9-ba32-7d166741ea6d}</Project>
+      <Name>KyungSin2</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\KyungSin\KyungSin.csproj">
+      <Project>{e7f19370-2475-4db5-b33a-3b9ff518bc6d}</Project>
+      <Name>KyungSin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\LGElectronicsPyeongtaek\LGEPyeongTaek.csproj">
+      <Project>{409016ac-d6d7-4717-b8dd-364ae1ccee8b}</Project>
+      <Name>LGEPyeongTaek</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\LGE\LGE.csproj">
+      <Project>{7e6ddca7-1163-4605-9eeb-3dbd1874b91f}</Project>
+      <Name>LGE</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\MOBASE\MOBASE.csproj">
+      <Project>{f7a128e7-7140-4db5-b6ff-54b4702e6155}</Project>
+      <Name>MOBASE</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\MOBIS\MOBIS.csproj">
+      <Project>{57c803b2-3f23-4178-8793-aa53cff072fd}</Project>
+      <Name>MOBIS</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\N2FluxControlMonitoring\N2FlowrateControl.csproj">
+      <Project>{d8240fa9-6725-462d-8344-a38880167c0c}</Project>
+      <Name>N2FlowrateControl</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\PJELEC\PJELEC.csproj">
+      <Project>{9d32ad8b-4595-49ff-ba84-823903d2bf6f}</Project>
+      <Name>PJELEC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\RegulatorPressureMonitor\RegulatorPressureMonitor.csproj">
+      <Project>{c59d77df-4004-4f35-b517-ebb0fa0e6678}</Project>
+      <Name>RegulatorPressureMonitor</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\SEWafer\SEWafer.csproj">
+      <Project>{f93bc9ea-704b-46bb-8208-aa5ab27de1c3}</Project>
+      <Name>SEWafer</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\SKHynix\SKHynix.csproj">
+      <Project>{1a86e8af-c0f1-4580-951e-add3f7f85e53}</Project>
+      <Name>SKHynix</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\SLSeongseoHermes\SLSeongseoHermes.csproj">
+      <Project>{867032da-10bb-48b0-a030-b3ff29c67eab}</Project>
+      <Name>SLSeongseoHermes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\SSE_FDC\SE_FDC_LSC.csproj">
+      <Project>{530ced69-7176-4da1-b5f9-349a891264db}</Project>
+      <Name>SE_FDC_LSC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\SUCTION\RTSMProtocol.csproj">
+      <Project>{1d9b8c36-f6af-48e2-8388-53e6a363908a}</Project>
+      <Name>RTSMProtocol</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\Thailand_SEM\SEMThailand.csproj">
+      <Project>{5236904a-3b0b-4cef-b276-4c41a13efd90}</Project>
+      <Name>SEMThailand</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\TsmStandard\TsmStandard.csproj">
+      <Project>{fc3dc03c-f23c-41e1-94fc-906ff3be6f76}</Project>
+      <Name>TsmStandard</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\option\Winpac\Winpac.csproj">
+      <Project>{939a9793-fe53-4b29-9e76-ab00442fc05c}</Project>
+      <Name>Winpac</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PostBuildEvent>xcopy /y "$(SolutionDir)lib\Manual\*.*" "$(TargetDir)Manual\"
+copy /y "$(SolutionDir)lib\EZGEM.INI" "$(TargetDir)"
+copy /y "$(SolutionDir)lib\EZGEM.RPT" "$(TargetDir)"
+copy /y "$(SolutionDir)lib\GEM.INI" "$(TargetDir)"
+copy /y "$(SolutionDir)lib\FORMAT.SML" "$(TargetDir)"
+copy /y "$(SolutionDir)lib\TsmReference\NLog.config" "$(TargetDir)"
+copy /y "$(SolutionDir)MMIVersionInfo.dat" "$(TargetDir)"</PostBuildEvent>
+  </PropertyGroup>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
