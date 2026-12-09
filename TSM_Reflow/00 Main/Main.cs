@@ -1687,6 +1687,7 @@ namespace TSM_Reflow
             }
         }
 
+        // 저장된 파일 열기
         private void MenuFile_Open_Click(object sender, EventArgs e)
         {
             Debugs.Get.MMI.Info("Click the menu of recipe open.");
@@ -1732,7 +1733,7 @@ namespace TSM_Reflow
 
             dlg.ShowDialog(this);
         }
-
+        // 현재 설정된 값 저장하기
         private void MenuFile_SaveAs_Click(object sender, EventArgs e)
         {
             Debugs.Get.MMI.Info("[MMI] click the menu of the recipe save as.");
@@ -1745,7 +1746,7 @@ namespace TSM_Reflow
 
             dlg.ShowDialog(this);
         }
-
+        // Edit 수정 버튼 활성화 
         private void MenuEdit_Click(object sender, EventArgs e)
         {
             Debugs.Get.MMI.Info("[MMI] click the menu of the recipe edit.");
