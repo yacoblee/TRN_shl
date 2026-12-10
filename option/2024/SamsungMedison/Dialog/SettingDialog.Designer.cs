@@ -54,14 +54,13 @@
             this.tableLayoutPanel1.Controls.Add(this.txtMinGapBetween1And2Lane, 1, 2);
             this.tableLayoutPanel1.Controls.Add(this.chkEnabled, 1, 0);
             this.tableLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Top;
-            this.tableLayoutPanel1.Location = new System.Drawing.Point(21, 22);
-            this.tableLayoutPanel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.tableLayoutPanel1.Location = new System.Drawing.Point(15, 15);
             this.tableLayoutPanel1.Name = "tableLayoutPanel1";
             this.tableLayoutPanel1.RowCount = 3;
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
-            this.tableLayoutPanel1.Size = new System.Drawing.Size(517, 126);
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(361, 84);
             this.tableLayoutPanel1.TabIndex = 0;
             // 
             // lblEnabled
@@ -72,10 +71,10 @@
             this.lblEnabled.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lblEnabled.Font = new System.Drawing.Font("맑은 고딕", 9F, System.Drawing.FontStyle.Bold);
             this.lblEnabled.ForeColor = System.Drawing.Color.Black;
-            this.lblEnabled.Location = new System.Drawing.Point(4, 4);
-            this.lblEnabled.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.lblEnabled.Location = new System.Drawing.Point(3, 3);
+            this.lblEnabled.Margin = new System.Windows.Forms.Padding(3, 3, 3, 3);
             this.lblEnabled.Name = "lblEnabled";
-            this.lblEnabled.Size = new System.Drawing.Size(311, 34);
+            this.lblEnabled.Size = new System.Drawing.Size(216, 22);
             this.lblEnabled.TabIndex = 0;
             this.lblEnabled.Text = "사용";
             this.lblEnabled.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -88,10 +87,10 @@
             this.lblTotalCvw.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lblTotalCvw.Font = new System.Drawing.Font("맑은 고딕", 9F, System.Drawing.FontStyle.Bold);
             this.lblTotalCvw.ForeColor = System.Drawing.Color.Black;
-            this.lblTotalCvw.Location = new System.Drawing.Point(4, 46);
-            this.lblTotalCvw.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.lblTotalCvw.Location = new System.Drawing.Point(3, 31);
+            this.lblTotalCvw.Margin = new System.Windows.Forms.Padding(3, 3, 3, 3);
             this.lblTotalCvw.Name = "lblTotalCvw";
-            this.lblTotalCvw.Size = new System.Drawing.Size(311, 34);
+            this.lblTotalCvw.Size = new System.Drawing.Size(216, 22);
             this.lblTotalCvw.TabIndex = 1;
             this.lblTotalCvw.Text = "총 컨베이어 폭 (mm)";
             this.lblTotalCvw.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -104,10 +103,10 @@
             this.lblMinGapBetween1And2Lane.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lblMinGapBetween1And2Lane.Font = new System.Drawing.Font("맑은 고딕", 9F, System.Drawing.FontStyle.Bold);
             this.lblMinGapBetween1And2Lane.ForeColor = System.Drawing.Color.Black;
-            this.lblMinGapBetween1And2Lane.Location = new System.Drawing.Point(4, 88);
-            this.lblMinGapBetween1And2Lane.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.lblMinGapBetween1And2Lane.Location = new System.Drawing.Point(3, 59);
+            this.lblMinGapBetween1And2Lane.Margin = new System.Windows.Forms.Padding(3, 3, 3, 3);
             this.lblMinGapBetween1And2Lane.Name = "lblMinGapBetween1And2Lane";
-            this.lblMinGapBetween1And2Lane.Size = new System.Drawing.Size(311, 34);
+            this.lblMinGapBetween1And2Lane.Size = new System.Drawing.Size(216, 22);
             this.lblMinGapBetween1And2Lane.TabIndex = 2;
             this.lblMinGapBetween1And2Lane.Text = "1레인과 2레인 사이의 최소 간격";
             this.lblMinGapBetween1And2Lane.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -132,11 +131,10 @@
             0,
             0,
             0});
-            this.txtTotalCvw.Location = new System.Drawing.Point(323, 46);
-            this.txtTotalCvw.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.txtTotalCvw.MaxLength = 3;
+            this.txtTotalCvw.Location = new System.Drawing.Point(225, 31);
+            this.txtTotalCvw.MaxLength = 5;
             this.txtTotalCvw.Name = "txtTotalCvw";
-            this.txtTotalCvw.Size = new System.Drawing.Size(190, 28);
+            this.txtTotalCvw.Size = new System.Drawing.Size(133, 21);
             this.txtTotalCvw.TabIndex = 3;
             this.txtTotalCvw.Text = "0.0";
             this.txtTotalCvw.ToolTipDescription = "0.0 ~ 686.0 [mm]";
@@ -167,14 +165,13 @@
             0,
             0,
             0});
-            this.txtMinGapBetween1And2Lane.Location = new System.Drawing.Point(323, 88);
-            this.txtMinGapBetween1And2Lane.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.txtMinGapBetween1And2Lane.MaxLength = 3;
+            this.txtMinGapBetween1And2Lane.Location = new System.Drawing.Point(225, 59);
+            this.txtMinGapBetween1And2Lane.MaxLength = 5;
             this.txtMinGapBetween1And2Lane.Name = "txtMinGapBetween1And2Lane";
-            this.txtMinGapBetween1And2Lane.Size = new System.Drawing.Size(190, 28);
+            this.txtMinGapBetween1And2Lane.Size = new System.Drawing.Size(133, 21);
             this.txtMinGapBetween1And2Lane.TabIndex = 4;
             this.txtMinGapBetween1And2Lane.Text = "0.0";
-            this.txtMinGapBetween1And2Lane.ToolTipDescription = "0.0 ~ 100.0 [mm]";
+            this.txtMinGapBetween1And2Lane.ToolTipDescription = "0.0 ~ 500.0 [mm]";
             this.txtMinGapBetween1And2Lane.UCL = new decimal(new int[] {
             500,
             0,
@@ -186,10 +183,9 @@
             // 
             this.chkEnabled.AutoSize = true;
             this.chkEnabled.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.chkEnabled.Location = new System.Drawing.Point(323, 4);
-            this.chkEnabled.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.chkEnabled.Location = new System.Drawing.Point(225, 3);
             this.chkEnabled.Name = "chkEnabled";
-            this.chkEnabled.Size = new System.Drawing.Size(190, 34);
+            this.chkEnabled.Size = new System.Drawing.Size(133, 22);
             this.chkEnabled.TabIndex = 5;
             this.chkEnabled.UseVisualStyleBackColor = true;
             // 
@@ -201,12 +197,11 @@
             this.tableLayoutPanel2.Controls.Add(this.btnAccept1, 0, 0);
             this.tableLayoutPanel2.Controls.Add(this.btnCancel1, 1, 0);
             this.tableLayoutPanel2.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.tableLayoutPanel2.Location = new System.Drawing.Point(21, 183);
-            this.tableLayoutPanel2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.tableLayoutPanel2.Location = new System.Drawing.Point(15, 122);
             this.tableLayoutPanel2.Name = "tableLayoutPanel2";
             this.tableLayoutPanel2.RowCount = 1;
             this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tableLayoutPanel2.Size = new System.Drawing.Size(517, 63);
+            this.tableLayoutPanel2.Size = new System.Drawing.Size(361, 42);
             this.tableLayoutPanel2.TabIndex = 1;
             // 
             // btnAccept1
@@ -216,10 +211,9 @@
             this.btnAccept1.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnAccept1.Font = new System.Drawing.Font("맑은 고딕", 12F, System.Drawing.FontStyle.Bold);
             this.btnAccept1.ForeColor = System.Drawing.Color.White;
-            this.btnAccept1.Location = new System.Drawing.Point(4, 4);
-            this.btnAccept1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnAccept1.Location = new System.Drawing.Point(3, 3);
             this.btnAccept1.Name = "btnAccept1";
-            this.btnAccept1.Size = new System.Drawing.Size(250, 55);
+            this.btnAccept1.Size = new System.Drawing.Size(174, 36);
             this.btnAccept1.TabIndex = 0;
             this.btnAccept1.Text = "OK";
             this.btnAccept1.UseVisualStyleBackColor = false;
@@ -232,10 +226,9 @@
             this.btnCancel1.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnCancel1.Font = new System.Drawing.Font("맑은 고딕", 12F, System.Drawing.FontStyle.Bold);
             this.btnCancel1.ForeColor = System.Drawing.Color.DarkRed;
-            this.btnCancel1.Location = new System.Drawing.Point(262, 4);
-            this.btnCancel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnCancel1.Location = new System.Drawing.Point(183, 3);
             this.btnCancel1.Name = "btnCancel1";
-            this.btnCancel1.Size = new System.Drawing.Size(251, 55);
+            this.btnCancel1.Size = new System.Drawing.Size(175, 36);
             this.btnCancel1.TabIndex = 1;
             this.btnCancel1.Text = "CANCEL";
             this.btnCancel1.UseVisualStyleBackColor = true;
@@ -244,16 +237,15 @@
             // SettingDialog
             // 
             this.AcceptButton = this.btnAccept1;
-            this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 18F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 12F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.CancelButton = this.btnCancel1;
-            this.ClientSize = new System.Drawing.Size(559, 268);
+            this.ClientSize = new System.Drawing.Size(391, 179);
             this.ControlBox = false;
             this.Controls.Add(this.tableLayoutPanel2);
             this.Controls.Add(this.tableLayoutPanel1);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "SettingDialog";
-            this.Padding = new System.Windows.Forms.Padding(21, 22, 21, 22);
+            this.Padding = new System.Windows.Forms.Padding(15, 15, 15, 15);
             this.Text = "삼성 메디슨 설정";
             this.tableLayoutPanel1.ResumeLayout(false);
             this.tableLayoutPanel1.PerformLayout();

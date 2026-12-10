@@ -1692,16 +1692,26 @@ namespace TSM_Reflow
         {
             Debugs.Get.MMI.Info("Click the menu of recipe open.");
 
+            /* 26.12.10 학습
+             * 엘지이노텍 광주 장비일 경우 rmslevel이 2 이 아니면 mes에 연결되어야 하고 
+             * level 값이 1(lv3) 이상에 라인정보가 있으면 레시피를 연다는 true 값만 주고 그룹ID 값이 있으면 2개의 파라미터로 같이 빌드해서 Send
+             * Send 이후 데이터 receive 로직은 확인 못함
+             */
             if (!LgitGwangjuRecipeOpen()) { return; }
 
-            if (!(PREF2.Get.IsSamsungMedison && SamsungMedison.CFG.Get.Enabled))
+            /*
+             * SamsungMedison.CFG.Get.Enabled 코드는 삼성메디슨 전용 커스텀 기능(듀얼 레인 폭 제한 및 인터락 예외 처리 등)의 사용
+             */
+            if (!  (PREF2.Get.IsSamsungMedison && SamsungMedison.CFG.Get.Enabled)) 
             {
-                if (PV.Get.PcbExistsAll)
+                //물리적 센서 감지(포토 센서)로 PCB 여부 확인
+                if (PV.Get.PcbExistsAll) 
                 {
                     MessageBox.Show(Langs.M1000);
                     return;
                 }
 
+                // 생산 진행중인 내용(투입 후 배출되기까지 장비 갯수 확인)
                 if (IsPcbInReflow)
                 {
                     string msg;

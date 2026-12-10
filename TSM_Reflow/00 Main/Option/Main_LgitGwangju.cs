@@ -163,6 +163,7 @@ namespace TSM_Reflow
 
         }
 
+
         public bool LgitGwangjuRecipeOpen()
         {
             if (_lgitGwangju != null && PREF2.Get.IsLgitGwangju)

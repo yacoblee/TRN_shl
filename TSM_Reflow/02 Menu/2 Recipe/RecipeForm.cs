@@ -273,9 +273,9 @@ namespace TSM_Reflow.File
 
             TxtAirValue.Visible = true;
 
+            // 시스템 설정에서 에어 모드로 설정한 경우,
             if (PREF.Get().SetAirMode)
             {
-                // 시스템 설정에서 에어 모드로 설정한 경우,
                 LblAirUnit.Visible = false;
                 LblAirValue.Visible = false;
                 LblAirType.Visible = false;
