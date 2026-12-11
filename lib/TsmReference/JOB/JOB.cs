@@ -176,6 +176,7 @@ namespace TsmReference
                 {
                     try
                     {
+                        // 지정된 경로의 JSON 텍스트 파일을 읽어서 _rcp 변수의 데이터 타입에 맞게 자동으로 객체를 생성해서 채워넣기
                         JSON.FrJsonFile(out _rcp, filePath);
                         if (_rcp != null)
                         {

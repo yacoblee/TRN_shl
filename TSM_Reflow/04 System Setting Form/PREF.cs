@@ -1082,7 +1082,6 @@ namespace TSM_Reflow
                 adminID = value;
             }
         }
-
         public string AdminPW
         {
             get

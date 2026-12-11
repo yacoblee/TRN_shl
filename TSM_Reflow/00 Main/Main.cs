@@ -1784,6 +1784,7 @@ namespace TSM_Reflow
             dlg.ShowDialog(this);
         }
 
+        // AUTO 버튼
         private void MenuAutoRun_Click(object sender, EventArgs e)
         {
             if (InvokeRequired)
@@ -1847,7 +1848,7 @@ namespace TSM_Reflow
                 }
             }
         }
-
+        // AUTO STOP
         private void MenuAutoStop_Click(object sender, EventArgs e)
         {
             if (InvokeRequired)
@@ -1934,13 +1935,13 @@ namespace TSM_Reflow
                 }
             }
         }
-
+        // STOP 버튼
         private void MenuManualStop_Click(object sender, EventArgs e)
         {
             ChangeStop();
             OnManualStopButtonClicked();
         }
-
+        // 세정 버튼
         private void MenuCleanRun_Click(object sender, EventArgs e)
         {
             if (!Show2Btn(Langs.MESSAGE_Q_CHANGE_CLEAN_MODE))
@@ -1948,6 +1949,7 @@ namespace TSM_Reflow
             OnCleanButtonClicked();
         }
 
+        // BYPASS 버튼
         private void MenuBypass_Click(object sender, EventArgs e)
         {
             ChangeBypass();
@@ -32639,10 +32641,11 @@ namespace TSM_Reflow
         }
 
         /// <summary>
-        /// 260327 lkb 전시회 에너지 절약모드
+        /// 260327 lkb 전시회 에너지 절약모드 
         /// </summary>
         /// <param name="sender"></param>
         /// <param name="e"></param>
+        /// -> SLEEP 버튼
         private void MnuSleepMode_Click(object sender, EventArgs e)
         {
             EnergySleepModePassword energySleepModePassword = new EnergySleepModePassword();

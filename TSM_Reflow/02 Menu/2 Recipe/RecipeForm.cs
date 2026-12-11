@@ -1287,7 +1287,7 @@ namespace TSM_Reflow.File
                 TxtRecipeDirPath.Text = dlg.SelectedPath;
             }
         }
-
+        // 레시피 저장할 때 쓰는 기능
         private void BtnOK_Click(object sender, EventArgs e)
         {
             if (PREF2.Get.IsDongAElectricParts)
@@ -1842,21 +1842,23 @@ namespace TSM_Reflow.File
         {
             JOB.Load(jobFilePath);
 
-            LoadHeaters();
-            LoadInverters();
-            LoadCvSpeed();
-            LoadCvWidth();
-            LoadAcw();
-            LoadAirValue();
-            LoadAirType();
-            LoadAirUnit();
-            LoadSubFanUse();
-            LoadSmemaInterval();
-            LoadN2BlockTime();
-            LoadFlowrate();
-            LoadPcbStop();
-            LoadLowerTmpErrs();
-            LoadUpperTmpErrs();
+            LoadHeaters();      // 히팅존,냉각존의 목표 온도
+            LoadInverters();    // 각 존의 열품 순환 모터 회전속도
+            LoadCvSpeed();      // 컨베이어 이동 속도 목표값
+            LoadCvWidth();      // 컨베이어 레일 폭 목표값
+            LoadAcw();          // 자동 컨베이어 폭 조절 옵션
+            LoadAirValue();     // 질소,에어 목표 농도 수치 
+            LoadAirType();      // 제어타입
+            LoadAirUnit();      // 단위 선택 ( ppm , % ) 
+            LoadSubFanUse();    // 보조 냉각 팬 사용 여부
+            LoadSmemaInterval();   // 앞/뒤설비간 스메마 신호
+            LoadN2BlockTime();  // 질소 차단 지연시간 설정값
+            LoadFlowrate();     // 유량계 목표 유량 설정값
+            LoadPcbStop();      // 특정위치 PCB 정지 옵션 설정
+            LoadLowerTmpErrs(); // 존 별 알람 하한 편차
+            LoadUpperTmpErrs(); // 존 별 알람 상한 편차
+
+
             //LoadYuraType();
             //LoadYuraIP();
             //LoadYuraPort();
