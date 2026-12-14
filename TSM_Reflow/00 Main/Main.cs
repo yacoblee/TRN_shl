@@ -1785,6 +1785,7 @@ namespace TSM_Reflow
         }
 
         // AUTO 버튼
+        // 스메마 신호를 주고 받으며 자동으로 수행하는 모드
         private void MenuAutoRun_Click(object sender, EventArgs e)
         {
             if (InvokeRequired)
@@ -1796,6 +1797,8 @@ namespace TSM_Reflow
                 if (IsAutoRunProcessing)
                     return;
 
+                // 듀얼 레인 컨베이어 폭 간석 막는 하드웨어 충돌 방지 인터락 코드로 추정
+                // 관리자여야 수행 가능
                 if (PREF2.Get.IsSamsungMedison && SamsungMedison.CFG.Get.Enabled)
                 {
                     if (!PREF.Get().Users.ContainsKey("Manager"))
@@ -1826,13 +1829,17 @@ namespace TSM_Reflow
                     //    return;
                     if (IsPlcComError)
                         return;
-                    if (_plcPort?.IsEmptyWriteCommands() ?? false)
+                    if (_plcPort?.IsEmptyWriteCommands() ?? false) // PLC 쓰기 명령어가 없으면
                     {
-                        if (!LgitAutoRunCheck())
+                        // 엘지 이노텍 장비이면 send로 groupId 와 recipe 여부값 전송
+                        // TCP 통신
+                        if (!LgitAutoRunCheck()) 
                         {
                             OnAutoRunButtonClicked();
                             return;
                         }
+
+                        // LG 이노텍이면 ChangeAuto 실행과 
                         ChangeAutoRun();
                         OnAutoRunButtonClicked();
                     }
@@ -1848,7 +1855,7 @@ namespace TSM_Reflow
                 }
             }
         }
-        // AUTO STOP
+        // AUTOSTOP
         private void MenuAutoStop_Click(object sender, EventArgs e)
         {
             if (InvokeRequired)
@@ -1893,6 +1900,7 @@ namespace TSM_Reflow
             }
         }
 
+        // 수동 START 버튼
         private void MenuManualRun_Click(object sender, EventArgs e)
         {
             if (InvokeRequired)
@@ -1920,7 +1928,9 @@ namespace TSM_Reflow
                         return;
                     if (_plcPort?.IsEmptyWriteCommands() ?? false)
                     {
+
                         ChangeManualRun(true);
+                        // 로컬 TCP 소켓 통신
                         OnManualRunButtonClicked();
                     }
                 }
@@ -1935,7 +1945,7 @@ namespace TSM_Reflow
                 }
             }
         }
-        // STOP 버튼
+        //　수동 STOP 버튼
         private void MenuManualStop_Click(object sender, EventArgs e)
         {
             ChangeStop();
@@ -18680,8 +18690,8 @@ namespace TSM_Reflow
         {
             Debugs.Get.MMI.Info("<AUTO RUN>");
 
-            var willCvwAdjust = IsCvwPvSvDiff();
-            var willAcwAdjust = IsAcwSvNotEqualsPv();
+            var willCvwAdjust = IsCvwPvSvDiff(); // 컨베이어 이동시 하드웨어 유효범위 체크
+            var willAcwAdjust = IsAcwSvNotEqualsPv(); // 보조 컨베이어 옵션 사용시 하드웨어 유효범위 체크
             var willMultiStageRun = UseStepMode && !IsTmpInRange;
             var exeStepRun = false;
 
@@ -18767,6 +18777,7 @@ namespace TSM_Reflow
             if (!ConfirmMovingPsaSetupBeforeAutoRunIfNeeded())
                 return;
 
+            // 실제 autoRun 동작 수행 구간 -> PLC 로 동작 수행
             StartAutoRun(willCvwAdjust, willAcwAdjust, exeStepRun);
         }
 
@@ -18791,6 +18802,8 @@ namespace TSM_Reflow
             {
                 StopAutoClean(); // d39 때문에 순서가 바뀌면 안된다.
             }
+
+
             UpdateRunStateDisplay(RUN_AUTO);
             // 260116 대현
 

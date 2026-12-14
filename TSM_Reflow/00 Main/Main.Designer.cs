@@ -53,6 +53,7 @@ namespace TSM_Reflow
             this.MnuEnvironment = new System.Windows.Forms.ToolStripMenuItem();
             this.uiMenu_Environment_Advance = new System.Windows.Forms.ToolStripMenuItem();
             this.uiMenu_Environment_AlarmLevelSetup = new System.Windows.Forms.ToolStripMenuItem();
+            this.uiMenu_Enviroment_AlarmGuide = new System.Windows.Forms.ToolStripMenuItem();
             this.uiMenu_Environment_MaintenanceSchedule = new System.Windows.Forms.ToolStripMenuItem();
             this.uiMenu_Environment_Lubrication = new System.Windows.Forms.ToolStripMenuItem();
             this.Menu_ProductionControl = new System.Windows.Forms.ToolStripMenuItem();
@@ -189,7 +190,6 @@ namespace TSM_Reflow
             this.uiMainBot_SECSGEM_Btn_Remote = new System.Windows.Forms.Button();
             this._refreshTimer = new System.Windows.Forms.Timer(this.components);
             this.uiBtn_HideInfo = new System.Windows.Forms.Button();
-            this.uiMenu_Enviroment_AlarmGuide = new System.Windows.Forms.ToolStripMenuItem();
             this.uiExtendableMonitorPanel = new TSM_Reflow.Controls.NGradientPanel();
             this.uiMainMenuStrip.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.uiMainMid)).BeginInit();
@@ -340,7 +340,7 @@ namespace TSM_Reflow
             this.MnuChangeAuto.Name = "MnuChangeAuto";
             this.MnuChangeAuto.ShortcutKeyDisplayString = "F1";
             this.MnuChangeAuto.ShortcutKeys = System.Windows.Forms.Keys.F1;
-            this.MnuChangeAuto.Size = new System.Drawing.Size(145, 22);
+            this.MnuChangeAuto.Size = new System.Drawing.Size(180, 22);
             this.MnuChangeAuto.Text = "Auto";
             this.MnuChangeAuto.Click += new System.EventHandler(this.MenuAutoRun_Click);
             // 
@@ -349,7 +349,7 @@ namespace TSM_Reflow
             this.MnuChangeAutoStop.Name = "MnuChangeAutoStop";
             this.MnuChangeAutoStop.ShortcutKeyDisplayString = "F2";
             this.MnuChangeAutoStop.ShortcutKeys = System.Windows.Forms.Keys.F2;
-            this.MnuChangeAutoStop.Size = new System.Drawing.Size(145, 22);
+            this.MnuChangeAutoStop.Size = new System.Drawing.Size(180, 22);
             this.MnuChangeAutoStop.Text = "AutoStop";
             this.MnuChangeAutoStop.Click += new System.EventHandler(this.MenuAutoStop_Click);
             // 
@@ -358,7 +358,7 @@ namespace TSM_Reflow
             this.MnuChangeManual.Name = "MnuChangeManual";
             this.MnuChangeManual.ShortcutKeyDisplayString = "F3";
             this.MnuChangeManual.ShortcutKeys = System.Windows.Forms.Keys.F3;
-            this.MnuChangeManual.Size = new System.Drawing.Size(145, 22);
+            this.MnuChangeManual.Size = new System.Drawing.Size(180, 22);
             this.MnuChangeManual.Text = "Manual";
             this.MnuChangeManual.Click += new System.EventHandler(this.MenuManualRun_Click);
             // 
@@ -367,33 +367,33 @@ namespace TSM_Reflow
             this.uiMenu_Run_Clean.Name = "uiMenu_Run_Clean";
             this.uiMenu_Run_Clean.ShortcutKeyDisplayString = "F4";
             this.uiMenu_Run_Clean.ShortcutKeys = System.Windows.Forms.Keys.F4;
-            this.uiMenu_Run_Clean.Size = new System.Drawing.Size(145, 22);
+            this.uiMenu_Run_Clean.Size = new System.Drawing.Size(180, 22);
             this.uiMenu_Run_Clean.Text = "세정";
             this.uiMenu_Run_Clean.Click += new System.EventHandler(this.MenuCleanRun_Click);
             // 
             // toolStripSeparator6
             // 
             this.toolStripSeparator6.Name = "toolStripSeparator6";
-            this.toolStripSeparator6.Size = new System.Drawing.Size(142, 6);
+            this.toolStripSeparator6.Size = new System.Drawing.Size(177, 6);
             // 
             // MnuChangeBypass
             // 
             this.MnuChangeBypass.Name = "MnuChangeBypass";
-            this.MnuChangeBypass.Size = new System.Drawing.Size(145, 22);
+            this.MnuChangeBypass.Size = new System.Drawing.Size(180, 22);
             this.MnuChangeBypass.Text = "BY PASS";
             this.MnuChangeBypass.Click += new System.EventHandler(this.MenuBypass_Click);
             // 
             // MnuSleepMode
             // 
             this.MnuSleepMode.Name = "MnuSleepMode";
-            this.MnuSleepMode.Size = new System.Drawing.Size(145, 22);
+            this.MnuSleepMode.Size = new System.Drawing.Size(180, 22);
             this.MnuSleepMode.Text = "Sleep";
             this.MnuSleepMode.Click += new System.EventHandler(this.MnuSleepMode_Click);
             // 
             // MnuChangeStop
             // 
             this.MnuChangeStop.Name = "MnuChangeStop";
-            this.MnuChangeStop.Size = new System.Drawing.Size(145, 22);
+            this.MnuChangeStop.Size = new System.Drawing.Size(180, 22);
             this.MnuChangeStop.Text = "Stop";
             this.MnuChangeStop.Click += new System.EventHandler(this.MenuManualStop_Click);
             // 
@@ -437,6 +437,13 @@ namespace TSM_Reflow
             this.uiMenu_Environment_AlarmLevelSetup.Size = new System.Drawing.Size(273, 22);
             this.uiMenu_Environment_AlarmLevelSetup.Text = "Alarm Level Setup";
             this.uiMenu_Environment_AlarmLevelSetup.Click += new System.EventHandler(this.MenuAlarmLevelSetup_Click);
+            // 
+            // uiMenu_Enviroment_AlarmGuide
+            // 
+            this.uiMenu_Enviroment_AlarmGuide.Name = "uiMenu_Enviroment_AlarmGuide";
+            this.uiMenu_Enviroment_AlarmGuide.Size = new System.Drawing.Size(273, 22);
+            this.uiMenu_Enviroment_AlarmGuide.Text = "Alarm Causes and Corrective Actions";
+            this.uiMenu_Enviroment_AlarmGuide.Click += new System.EventHandler(this.uiMenu_Enviroment_AlarmGuide_Click);
             // 
             // uiMenu_Environment_MaintenanceSchedule
             // 
@@ -1948,13 +1955,6 @@ namespace TSM_Reflow
             this.uiBtn_HideInfo.Text = "정보숨김";
             this.uiBtn_HideInfo.UseVisualStyleBackColor = true;
             this.uiBtn_HideInfo.Click += new System.EventHandler(this.BtnHideInfo_Click);
-            // 
-            // uiMenu_Enviroment_AlarmGuide
-            // 
-            this.uiMenu_Enviroment_AlarmGuide.Name = "uiMenu_Enviroment_AlarmGuide";
-            this.uiMenu_Enviroment_AlarmGuide.Size = new System.Drawing.Size(273, 22);
-            this.uiMenu_Enviroment_AlarmGuide.Text = "Alarm Causes and Corrective Actions";
-            this.uiMenu_Enviroment_AlarmGuide.Click += new System.EventHandler(this.uiMenu_Enviroment_AlarmGuide_Click);
             // 
             // uiExtendableMonitorPanel
             // 

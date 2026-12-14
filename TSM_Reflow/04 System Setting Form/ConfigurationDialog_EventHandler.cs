@@ -79,7 +79,7 @@ namespace TSM_Reflow
 
         private void BtnApply_Click(object sender, EventArgs e)
         {
-            SaveConfiguration();
+             SaveConfiguration();
         }
 
         private void uiBtn_Cancel_Click(object sender, EventArgs e)
