@@ -1,0 +1,3437 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MT0000" xml:space="preserve">
+    <value>[알림] 플러스 FMS #1 청소 주기 입니다.</value>
+  </data>
+  <data name="MT0001" xml:space="preserve">
+    <value>[알림] 플럭스 OVEN 청소 주기 입니다.</value>
+  </data>
+  <data name="MT0002" xml:space="preserve">
+    <value>[알림] 플러스 FMS #2 청소 주기 입니다.</value>
+  </data>
+  <data name="MT0003" xml:space="preserve">
+    <value>[알림] 플러스 OVEN 청소 주기 입니다.</value>
+  </data>
+  <data name="MT0004" xml:space="preserve">
+    <value>[알림] 플러스 Entry Air Curtain 청소 주기 입니다.</value>
+  </data>
+  <data name="MT0005" xml:space="preserve">
+    <value>[알림] 플러스 Exit Air Curtain 청소 주기 입니다.</value>
+  </data>
+  <data name="MT0006" xml:space="preserve">
+    <value>T7 Message</value>
+  </data>
+  <data name="MT0007" xml:space="preserve">
+    <value>T8 Message</value>
+  </data>
+  <data name="MT0008" xml:space="preserve">
+    <value>T9 Message</value>
+  </data>
+  <data name="MT0009" xml:space="preserve">
+    <value>T10 Message</value>
+  </data>
+  <data name="MENU_LOGIN" xml:space="preserve">
+    <value>로그인</value>
+  </data>
+  <data name="MENU_LOGOUT" xml:space="preserve">
+    <value>로그아웃</value>
+  </data>
+  <data name="MENU_FILE" xml:space="preserve">
+    <value>파일(&amp;F)</value>
+  </data>
+  <data name="MENU_FILE_OPEN" xml:space="preserve">
+    <value>열기(&amp;O)</value>
+  </data>
+  <data name="MENU_FILE_SAVE_AS" xml:space="preserve">
+    <value>다른 이름으로 저장(&amp;A)</value>
+  </data>
+  <data name="MENU_FILE_EDIT" xml:space="preserve">
+    <value>편집(&amp;E)</value>
+  </data>
+  <data name="MENU_FILE_DELETE" xml:space="preserve">
+    <value>삭제(&amp;D)</value>
+  </data>
+  <data name="MENU_FILE_EXIT" xml:space="preserve">
+    <value>종료</value>
+  </data>
+  <data name="MENU_RUN" xml:space="preserve">
+    <value>운전(&amp;R)</value>
+  </data>
+  <data name="MENU_RUN_AUTO" xml:space="preserve">
+    <value>자동운전</value>
+  </data>
+  <data name="MENU_RUN_AUTO_STOP" xml:space="preserve">
+    <value>자동정지</value>
+  </data>
+  <data name="MENU_RUN_MANUNAL" xml:space="preserve">
+    <value>수동</value>
+  </data>
+  <data name="MENU_RUN_CLEAN" xml:space="preserve">
+    <value>세정</value>
+  </data>
+  <data name="MENU_RUN_BYPASS" xml:space="preserve">
+    <value>BY PASS</value>
+  </data>
+  <data name="MENU_RUN_STOP" xml:space="preserve">
+    <value>정지</value>
+  </data>
+  <data name="MENU_SETUP" xml:space="preserve">
+    <value>설정(&amp;S)</value>
+  </data>
+  <data name="MENU_OPERATE" xml:space="preserve">
+    <value>부분운전(&amp;O)</value>
+  </data>
+  <data name="MENU_ENVIRONMENT" xml:space="preserve">
+    <value>환경설정(&amp;E)</value>
+  </data>
+  <data name="MENU_ENVIRONMENT_ADVANCE" xml:space="preserve">
+    <value>고급</value>
+  </data>
+  <data name="MENU_ENVIRONMENT_ALARM_LEVEL_SETUP" xml:space="preserve">
+    <value>알람단계설정</value>
+  </data>
+  <data name="MENU_ENVIRONMENT_MAINTENANCE_SCHEDULE" xml:space="preserve">
+    <value>보수주기설정</value>
+  </data>
+  <data name="MENU_ENVIRONMENT_LUBRICATION" xml:space="preserve">
+    <value>오일주기설정</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL" xml:space="preserve">
+    <value>정보저장(&amp;P)</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_USER_SETTINGS" xml:space="preserve">
+    <value>사용자설정</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_PVCYCLE" xml:space="preserve">
+    <value>정보저장시간설정</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_ERROR_LOG" xml:space="preserve">
+    <value>장비에러정보</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_PV_LOG" xml:space="preserve">
+    <value>장비운영정보</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_IO_MONITOR" xml:space="preserve">
+    <value>IO 모니터</value>
+  </data>
+  <data name="MENU_HELP" xml:space="preserve">
+    <value>도움말(&amp;H)</value>
+  </data>
+  <data name="MENU_VERSION" xml:space="preserve">
+    <value>버젼(&amp;V)</value>
+  </data>
+  <data name="MENU_ERROR_LOG_AND_PV_LOG_FILE" xml:space="preserve">
+    <value>파일(&amp;F)</value>
+  </data>
+  <data name="MENU_ERROR_LOG_AND_PV_LOG_OPEN" xml:space="preserve">
+    <value>열기(&amp;O)</value>
+  </data>
+  <data name="MENU_ERROR_LOG_AND_PV_LOG_CLOSE" xml:space="preserve">
+    <value>취소(&amp;C)</value>
+  </data>
+  <data name="PRINT" xml:space="preserve">
+    <value>인쇄</value>
+  </data>
+  <data name="BROWSE" xml:space="preserve">
+    <value>폴더 찾아보기</value>
+  </data>
+  <data name="INFORMATION_BUZZER_ALARM" xml:space="preserve">
+    <value>알  람</value>
+  </data>
+  <data name="INFORMATION_BUZZER_WARNING" xml:space="preserve">
+    <value>경  고</value>
+  </data>
+  <data name="INFORMATION_BUZZER_RUN" xml:space="preserve">
+    <value>가  동</value>
+  </data>
+  <data name="INFORMATION_MODE_STATUS" xml:space="preserve">
+    <value>운   전</value>
+  </data>
+  <data name="INFORMATION_FILENAME" xml:space="preserve">
+    <value>파 일 명</value>
+  </data>
+  <data name="INFORMATION_FILEPATH" xml:space="preserve">
+    <value>파일경로</value>
+  </data>
+  <data name="MESSAGE_STATUS_ERROR" xml:space="preserve">
+    <value>오류발생</value>
+  </data>
+  <data name="MESSAGE_STATUS_MAINTENANCE" xml:space="preserve">
+    <value>유지보수</value>
+  </data>
+  <data name="MESSAGE_STATUS_NOTICE" xml:space="preserve">
+    <value>알림</value>
+  </data>
+  <data name="PCB_INPUT_COUNT" xml:space="preserve">
+    <value>투입수량</value>
+  </data>
+  <data name="PCB_OUTPUT_COUNT" xml:space="preserve">
+    <value>생산수량</value>
+  </data>
+  <data name="ACCUMULATED_RUNTIME" xml:space="preserve">
+    <value>누적시간</value>
+  </data>
+  <data name="ENERYGY" xml:space="preserve">
+    <value>전력</value>
+  </data>
+  <data name="FLOWRATE" xml:space="preserve">
+    <value>유량</value>
+  </data>
+  <data name="TOTAL_AMOUNT" xml:space="preserve">
+    <value>누적</value>
+  </data>
+  <data name="INSTANTANEOUS_AMOUNT" xml:space="preserve">
+    <value>순시</value>
+  </data>
+  <data name="SECTION" xml:space="preserve">
+    <value>구분</value>
+  </data>
+  <data name="PV" xml:space="preserve">
+    <value>현재값</value>
+  </data>
+  <data name="SV" xml:space="preserve">
+    <value>설정값</value>
+  </data>
+  <data name="HIDE_INFORMATION" xml:space="preserve">
+    <value>정보숨김</value>
+  </data>
+  <data name="SHOW_INFORMATION" xml:space="preserve">
+    <value>정보보기</value>
+  </data>
+  <data name="THERMOMETER_FRONT_ZONE" xml:space="preserve">
+    <value>입구존</value>
+  </data>
+  <data name="RUN_MODE_STATUS_AUTO" xml:space="preserve">
+    <value>자동</value>
+  </data>
+  <data name="RUN_MODE_STATUS_AUTOSTOP" xml:space="preserve">
+    <value>자동정지</value>
+  </data>
+  <data name="RUN_MODE_STATUS_CLEAN" xml:space="preserve">
+    <value>세정</value>
+  </data>
+  <data name="RUN_MODE_STATUS_MANUAL" xml:space="preserve">
+    <value>수동</value>
+  </data>
+  <data name="RUN_MODE_STATUS_STOP" xml:space="preserve">
+    <value>정지</value>
+  </data>
+  <data name="LOGIN_DIALOG_INFORMAITON" xml:space="preserve">
+    <value>로그인 정보</value>
+  </data>
+  <data name="LOGIN_DIALOG_USER_NAME" xml:space="preserve">
+    <value>사용자이름</value>
+  </data>
+  <data name="LOGIN_DIALOG_PASSWORD" xml:space="preserve">
+    <value>비밀번호</value>
+  </data>
+  <data name="LOGIN_DIALOG_GROUPBOX_AFTER_WORKING" xml:space="preserve">
+    <value>정상 로그인 후 작업</value>
+  </data>
+  <data name="LOGIN_DIALOG_GROUPBOX_AFTER_WORKING_AUTO_OPEN" xml:space="preserve">
+    <value>자동 설정파일 열기</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_AFTER_WORKING_LIST_VIEW" xml:space="preserve">
+    <value>설정 List 보기</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_AFTER_WORKING_NO_WORKING" xml:space="preserve">
+    <value>작업 없음</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_MODE_SELECT" xml:space="preserve">
+    <value>모드 선택</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_MODE_SELECT_AUTO_MODE" xml:space="preserve">
+    <value>자동 모드</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_MODE_SELECT_MANUAL_MODE" xml:space="preserve">
+    <value>수동 모드</value>
+  </data>
+  <data name="BUTTON_OK" xml:space="preserve">
+    <value>확인</value>
+  </data>
+  <data name="BUTTON_APPLY" xml:space="preserve">
+    <value>적용</value>
+  </data>
+  <data name="BUTTON_YES" xml:space="preserve">
+    <value>예</value>
+  </data>
+  <data name="BUTTON_NO" xml:space="preserve">
+    <value>아니오</value>
+  </data>
+  <data name="BUTTON_CANCEL" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="BUTTON_CLOSE" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="BUTTON_PARTIAL" xml:space="preserve">
+    <value>순차가동</value>
+  </data>
+  <data name="BUTTON_BATCH_RUN" xml:space="preserve">
+    <value>일괄가동</value>
+  </data>
+  <data name="B0001" xml:space="preserve">
+    <value>[폭] 자동모드</value>
+  </data>
+  <data name="BUTTON_AUTO_RUN" xml:space="preserve">
+    <value>자동모드</value>
+  </data>
+  <data name="FILENAME" xml:space="preserve">
+    <value>파일이름</value>
+  </data>
+  <data name="CVS" xml:space="preserve">
+    <value>컨베이어 속도</value>
+  </data>
+  <data name="CVW" xml:space="preserve">
+    <value>컨베이어 폭(mm)</value>
+  </data>
+  <data name="PWB_STOP" xml:space="preserve">
+    <value>기판정지에러 검사시간(sec)</value>
+  </data>
+  <data name="FILE_DIALOG_ONLY_FIRST_FAN_START" xml:space="preserve">
+    <value>쿨링 1번존만 팬 가동</value>
+  </data>
+  <data name="SEMEMA" xml:space="preserve">
+    <value>보드요청신호 지연시간</value>
+  </data>
+  <data name="BLOCKN2" xml:space="preserve">
+    <value>질소 차단 시간</value>
+  </data>
+  <data name="MACHINE_TYPE" xml:space="preserve">
+    <value>장비 분위기</value>
+  </data>
+  <data name="AMOUNT_OF_OXYGEN" xml:space="preserve">
+    <value>산소량</value>
+  </data>
+  <data name="UNIT" xml:space="preserve">
+    <value>단위</value>
+  </data>
+  <data name="INVERTER" xml:space="preserve">
+    <value>블로워 팬 속도</value>
+  </data>
+  <data name="SET_TEMP" xml:space="preserve">
+    <value>설정 온도(℃)</value>
+  </data>
+  <data name="TOP" xml:space="preserve">
+    <value>상부</value>
+  </data>
+  <data name="FRONT" xml:space="preserve">
+    <value>입구존</value>
+  </data>
+  <data name="BOTTOM" xml:space="preserve">
+    <value>하부</value>
+  </data>
+  <data name="COOL" xml:space="preserve">
+    <value>쿨링</value>
+  </data>
+  <data name="FmsCirculating" xml:space="preserve">
+    <value>FMS 순환</value>
+  </data>
+  <data name="FmsCooling" xml:space="preserve">
+    <value>FMS 냉각</value>
+  </data>
+  <data name="FMSMotionSensors" xml:space="preserve">
+    <value>FMS 동작 센서</value>
+  </data>
+  <data name="FMSMotionSensorNo" xml:space="preserve">
+    <value>FMS 동작 센서 수량</value>
+  </data>
+  <data name="BlowMotorStopInfo" xml:space="preserve">
+    <value>블로우 모터 정지 정보</value>
+  </data>
+  <data name="ELECTRIC_ENERGY_STATUS" xml:space="preserve">
+    <value>전력량정보</value>
+  </data>
+  <data name="FLOW_RATE_STATUS" xml:space="preserve">
+    <value>유량정보</value>
+  </data>
+  <data name="ELECTRICENERGY_USAGE_AND_AGGREGATE" xml:space="preserve">
+    <value>전력 사용 현황</value>
+  </data>
+  <data name="MONTHLY_ELECRICITY" xml:space="preserve">
+    <value>월사용량</value>
+  </data>
+  <data name="DAYS_ELECRICITY" xml:space="preserve">
+    <value>1일사용량</value>
+  </data>
+  <data name="FLOWRATE_USAGE_AND_AGGREGATE" xml:space="preserve">
+    <value>유량 사용 현황</value>
+  </data>
+  <data name="MONTHLY_FLOW_RATE" xml:space="preserve">
+    <value>월사용량</value>
+  </data>
+  <data name="DAYS_FLOW_RATE" xml:space="preserve">
+    <value>1일사용량</value>
+  </data>
+  <data name="THE_AVERGAE_MONTHLY_ELECTRICENERGY" xml:space="preserve">
+    <value>월 평균 사용량</value>
+  </data>
+  <data name="THE_AVERGAE_DAILY_ELECTRICENERGY" xml:space="preserve">
+    <value>1일 평균 사용량</value>
+  </data>
+  <data name="THE_AVERGAE_MONTHLY_FLOW_RATE" xml:space="preserve">
+    <value>월 평균 사용량</value>
+  </data>
+  <data name="THE_AVERGAE_DAILY_FLOW_RATE" xml:space="preserve">
+    <value>1일 평균 사용량</value>
+  </data>
+  <data name="THE_YEAR" xml:space="preserve">
+    <value>년</value>
+  </data>
+  <data name="THE_MONTH" xml:space="preserve">
+    <value>월</value>
+  </data>
+  <data name="TOTAL" xml:space="preserve">
+    <value>합계</value>
+  </data>
+  <data name="PCB_DROP_DELAY_TIME" xml:space="preserve">
+    <value>기판낙하지연시간</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_TEMP_SETTING" xml:space="preserve">
+    <value>온도 설정</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_TEMP_SETTING_OVEN" xml:space="preserve">
+    <value>오븐</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_TEMP_SETTING_FRONT_ZONE" xml:space="preserve">
+    <value>입구존</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_TEMP_SETTING_COOL_ZONE" xml:space="preserve">
+    <value>히터(냉각존)</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_BLOWERFAN" xml:space="preserve">
+    <value>블로워 팬</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_BLOWERFAN_BLOWERFAN" xml:space="preserve">
+    <value>블로워 팬</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_BLOWERFAN_COOL" xml:space="preserve">
+    <value>냉각</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER" xml:space="preserve">
+    <value>컨베이어</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_CVS" xml:space="preserve">
+    <value>컨베이어 속도</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_CVW" xml:space="preserve">
+    <value>컨베이어 폭</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_CVW_BUTTON" xml:space="preserve">
+    <value>자동 폭 조절 테스트</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP" xml:space="preserve">
+    <value>기판 낙하 시간</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_INSPECTION_TIME" xml:space="preserve">
+    <value>[기판정지에러] 검사시간</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_BOARD_SIZE" xml:space="preserve">
+    <value>보드 사이즈 X</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_SEC" xml:space="preserve">
+    <value>Sec</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_CVS" xml:space="preserve">
+    <value>컨베이어 속도</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_VIRTURE_TIME" xml:space="preserve">
+    <value>가상검시시간</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR" xml:space="preserve">
+    <value>N2 / Air</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_AIR_INFO" xml:space="preserve">
+    <value>N2 / Air 정보</value>
+  </data>
+  <data name="N2" xml:space="preserve">
+    <value>N2</value>
+  </data>
+  <data name="AIR" xml:space="preserve">
+    <value>Air</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_AIR_INFO_AIR_DENSITY_SETTING" xml:space="preserve">
+    <value>에어 밀도 설정</value>
+  </data>
+  <data name="PPM" xml:space="preserve">
+    <value>ppm</value>
+  </data>
+  <data name="PERCENT" xml:space="preserve">
+    <value>%</value>
+  </data>
+  <data name="ERROR" xml:space="preserve">
+    <value>에러</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_AIR_INFO_N2_BLOCK_TIME" xml:space="preserve">
+    <value>N2 차단 시간</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_OPTION_SMEMA_TIME" xml:space="preserve">
+    <value>보드요청신호 지연시간</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_OPTION_ONLY_FIRTS_FAN_START" xml:space="preserve">
+    <value>쿨링모터 1번존외 OFF</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_FLOW_RATE" xml:space="preserve">
+    <value>Eco PSA</value>
+  </data>
+  <data name="NUMBER" xml:space="preserve">
+    <value>번호</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_FLOW_RATE_FLOW_RATE" xml:space="preserve">
+    <value>유량</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_FLOW_RATE_O2" xml:space="preserve">
+    <value>O2</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_FLOW_RATE_BUTTON" xml:space="preserve">
+    <value>설정 변경</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2SUPPLY_GENERAL" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2SUPPLY_FLOW_RATE" xml:space="preserve">
+    <value>유량</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2SUPPLY_GENERAL_AND_FLOWRATE" xml:space="preserve">
+    <value>일반 &amp;&amp; 유량</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN" xml:space="preserve">
+    <value>세정</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING" xml:space="preserve">
+    <value>사용설정</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_RUN_TIME" xml:space="preserve">
+    <value>동작시간</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_RUN_TIME_UNIT" xml:space="preserve">
+    <value>(30 ~ 120분)</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_SETTING" xml:space="preserve">
+    <value>*설정</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_AFTER_WORK" xml:space="preserve">
+    <value>세정 후 자동전환모드</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_AFTER_WORK_AUTOSTOP" xml:space="preserve">
+    <value>자동 정지 모드</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_AFTER_WORK_AUTO" xml:space="preserve">
+    <value>자동 모드</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_AFTER_WORK_MANUAL" xml:space="preserve">
+    <value>수동 모드</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA" xml:space="preserve">
+    <value>PSA</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING" xml:space="preserve">
+    <value>PSA 설정</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_SETTING_TIME" xml:space="preserve">
+    <value>시간 설정</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_SWING_TIME" xml:space="preserve">
+    <value>Swing Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_VENT_TIME" xml:space="preserve">
+    <value>Vent Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_VENT_DELAY_TIME" xml:space="preserve">
+    <value>Vent Delay Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_EQ_TIME" xml:space="preserve">
+    <value>EQ Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_SWING_DELAY_TIME" xml:space="preserve">
+    <value>Swing Delay Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_ON_OFF" xml:space="preserve">
+    <value>,</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_BUTTON_DEFAULT" xml:space="preserve">
+    <value>초기화</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_BUTTON_TEST" xml:space="preserve">
+    <value>테스트</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_OPTION" xml:space="preserve">
+    <value>옵션기능</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2SUPPLY" xml:space="preserve">
+    <value>질소 공급</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME" xml:space="preserve">
+    <value>존 이름</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME_TOP_ZONE_NAME" xml:space="preserve">
+    <value>존 이름(TOP)</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME_BOT_ZONE_NAME" xml:space="preserve">
+    <value>존 이름(BOT)</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME_FRONT_ZONE_NAME" xml:space="preserve">
+    <value>입구존 이름</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME_COOL_ZONE_NAME" xml:space="preserve">
+    <value>냉각존 이름</value>
+  </data>
+  <data name="OPERATE_DIALOG_HEATER" xml:space="preserve">
+    <value>히터</value>
+  </data>
+  <data name="OPERATE_DIALOG_BLOWERFAN_INFO" xml:space="preserve">
+    <value>블로워 팬</value>
+  </data>
+  <data name="OPERATE_DIALOG_CONVEYOR_INFO" xml:space="preserve">
+    <value>컨베이어</value>
+  </data>
+  <data name="OPERATE_INTERNAL_PURITY" xml:space="preserve">
+    <value>내부 순도 확인</value>
+  </data>
+  <data name="ON" xml:space="preserve">
+    <value>사용</value>
+  </data>
+  <data name="USE" xml:space="preserve">
+    <value>사용</value>
+  </data>
+  <data name="TOP_ZONE" xml:space="preserve">
+    <value>상부존</value>
+  </data>
+  <data name="BOTTOM_ZONE" xml:space="preserve">
+    <value>하부존</value>
+  </data>
+  <data name="ADVANCE_AUTO_STOP_TIME" xml:space="preserve">
+    <value>자동 정지 시간</value>
+  </data>
+  <data name="ADVANCE_AUTO_STOP_TIME_NOTICE" xml:space="preserve">
+    <value>자동 정지 모드 시 설정 시간 경과 응용 프로그램이 자동 정지 합니다.</value>
+  </data>
+  <data name="ADVANCE_PARTIAL" xml:space="preserve">
+    <value>순차 가동</value>
+  </data>
+  <data name="ADVANCE_PARTIAL_STEP_SELECTE" xml:space="preserve">
+    <value>가동 단계 선택</value>
+  </data>
+  <data name="ADVANCE_PARTIAL_BUTTON_CHANGE" xml:space="preserve">
+    <value>순차 가동 변경</value>
+  </data>
+  <data name="ADVANCE_RESERV" xml:space="preserve">
+    <value>예약 기동</value>
+  </data>
+  <data name="ADVANCE_RESERV_WEEK" xml:space="preserve">
+    <value>요일</value>
+  </data>
+  <data name="ADVANCE_RESERV_TIME" xml:space="preserve">
+    <value>시간</value>
+  </data>
+  <data name="ADVANCE_RESERV_MONDAY" xml:space="preserve">
+    <value>월요일</value>
+  </data>
+  <data name="ADVANCE_RESERV_TUESDAY" xml:space="preserve">
+    <value>화요일</value>
+  </data>
+  <data name="ADVANCE_RESERV_WEDNESDAY" xml:space="preserve">
+    <value>수요일</value>
+  </data>
+  <data name="ADVANCE_RESERV_THURSDAY" xml:space="preserve">
+    <value>목요일</value>
+  </data>
+  <data name="ADVANCE_RESERV_FRIDAY" xml:space="preserve">
+    <value>금요일</value>
+  </data>
+  <data name="ADVANCE_RESERV_SATURDAY" xml:space="preserve">
+    <value>토요일</value>
+  </data>
+  <data name="ADVANCE_RESERV_SUNDAY" xml:space="preserve">
+    <value>일요일</value>
+  </data>
+  <data name="ADVANCE_RESERV_NOTICE" xml:space="preserve">
+    <value>자동 정지 종료시 본 설정이 적용 됩니다.</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP" xml:space="preserve">
+    <value>히터 정지</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP_PCB_DROP_TIME" xml:space="preserve">
+    <value>기판 낙하 시간</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP_PCB_DROP_TIME_NOTICE" xml:space="preserve">
+    <value>* 기판낙하 시 설정 시간 경과 후 히터가 정지 됩니다.</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP_TEMP_LIMIT_TIME" xml:space="preserve">
+    <value>온도 에러 히터 정지 시간</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP_TEMP_LIMIT_TIME_NOTICE" xml:space="preserve">
+    <value>* 온도에러 시 설정 시간 경과 후 히터가 정지 됩니다.</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS" xml:space="preserve">
+    <value>기판 낙하 / 컨베어 폭 오차 / 기타</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SENSOR_PERIOD_DISTANCE" xml:space="preserve">
+    <value>센서간의 거리</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SENSOR_PERIOD_OFFSET" xml:space="preserve">
+    <value>기판 이송 화면 보정</value>
+  </data>
+  <data name="LblCvwSettings" xml:space="preserve">
+    <value>컨베이어 폭 설정</value>
+  </data>
+  <data name="LblCvwTolerance" xml:space="preserve">
+    <value>컨베이어 폭 허용 오차 값</value>
+  </data>
+  <data name="LblAcwOffset" xml:space="preserve">
+    <value>안티 컨베이어 폭 보정</value>
+  </data>
+  <data name="LblAcwTolerance" xml:space="preserve">
+    <value>안티 컨베이어 폭 허용오차</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SETTING" xml:space="preserve">
+    <value>기타 설정</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SETTING_CVBUZZER" xml:space="preserve">
+    <value>컨베이어 부져</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SETTING_COVERBUZZER" xml:space="preserve">
+    <value>커버 부져</value>
+  </data>
+  <data name="ADVANCE_CALIBRATION" xml:space="preserve">
+    <value>켈리브레이션</value>
+  </data>
+  <data name="ADVANCE_TEMPERATURE" xml:space="preserve">
+    <value>온도계</value>
+  </data>
+  <data name="ADVANCE_N2" xml:space="preserve">
+    <value>산소계</value>
+  </data>
+  <data name="ADVANCE_START" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="ADVANCE_STOP" xml:space="preserve">
+    <value>정지</value>
+  </data>
+  <data name="ADVANCE_QUICK_CHARGE" xml:space="preserve">
+    <value>질소 퀵차지</value>
+  </data>
+  <data name="ADVANCE_SCANNER" xml:space="preserve">
+    <value>스케너</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_ALARM" xml:space="preserve">
+    <value>알  람</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_LEVEL" xml:space="preserve">
+    <value>레  벨</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_LAMP" xml:space="preserve">
+    <value>경광등</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_OPTION" xml:space="preserve">
+    <value>옵  션</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS" xml:space="preserve">
+    <value>상  태</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_EMERGENCY_STOP" xml:space="preserve">
+    <value>비상정지</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_CONVEYOR_SPEED_ERROR" xml:space="preserve">
+    <value>컨베이어 속도 에러</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_CONVEYOR_WIDTH_ERROR" xml:space="preserve">
+    <value>컨베이어 폭 에러</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_THERMAL_INTERVAL_ERROR" xml:space="preserve">
+    <value>인버터 과부하 에러</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_PCB_DROP_ERROR" xml:space="preserve">
+    <value>기판 낙하 에러</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_PCB_STOP_ERROR" xml:space="preserve">
+    <value>기판 정지 에러</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_TEMPERATURE_UPPER_LIMIT_ERROR" xml:space="preserve">
+    <value>온도 상한 에러</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_TEMPERATURE_UPPER_LIMIT_ALARM" xml:space="preserve">
+    <value>온도 상한 경고</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_TEMPERATURE_LOWER_LIMIT_ERROR" xml:space="preserve">
+    <value>온도 하한 에러</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_TEMPERATURE_LOWER_LIMIT_ALARM" xml:space="preserve">
+    <value>온도 하한 경고</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_CA_SENSOR_ERROR" xml:space="preserve">
+    <value>온도 센서 에러</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_BLOWER_FAN_OVER_HEAT" xml:space="preserve">
+    <value>블로워 팬 과열 에러</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_COVER_OPEN_ERROR" xml:space="preserve">
+    <value>커버 열림 에러</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_N2_PRESURE_ERROR" xml:space="preserve">
+    <value>질소 압력 낮음 에러</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_PERCENT_PPM_ERROR" xml:space="preserve">
+    <value>에어 설정 에러</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_CHILLER_ERROR" xml:space="preserve">
+    <value>블로워 모터 정지 에러</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_INVERTER_ERROR" xml:space="preserve">
+    <value>블로워 팬 동작 에러</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_RTPM_ALARM" xml:space="preserve">
+    <value>실시간 편차 경고</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_RTPM_ERROR" xml:space="preserve">
+    <value>실시간 편자 에러</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_HIGH" xml:space="preserve">
+    <value>상한값</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_LOW" xml:space="preserve">
+    <value>하한값</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_DEFALUT" xml:space="preserve">
+    <value>초기화</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND" xml:space="preserve">
+    <value>[참조] 레벨에 따른 장비 동작 설명</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND_SHOW_MESSAGE" xml:space="preserve">
+    <value>메세지 표시</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND_BUZZER" xml:space="preserve">
+    <value>부져 동작</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND_HEATER_STOP" xml:space="preserve">
+    <value>히터 정지</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND_CONVEYOR_STOP" xml:space="preserve">
+    <value>블로워팬, 컨베이어 정지</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_SMEMA" xml:space="preserve">
+    <value>스메마</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE" xml:space="preserve">
+    <value>유지보수메세지(단위:일)</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_SETTING" xml:space="preserve">
+    <value>유지보수메세지설정</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_SET_TIME" xml:space="preserve">
+    <value>설정기간</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_TARGET_TIME" xml:space="preserve">
+    <value>남은기간</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_RESET" xml:space="preserve">
+    <value>재설정</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_RESTART" xml:space="preserve">
+    <value>다시시작</value>
+  </data>
+  <data name="LUBRICATION" xml:space="preserve">
+    <value>오일주기설정</value>
+  </data>
+  <data name="LUBRICATION_SETTING" xml:space="preserve">
+    <value>오일주급시간설정</value>
+  </data>
+  <data name="LUBRICATION_HOUR" xml:space="preserve">
+    <value>시간</value>
+  </data>
+  <data name="LUBRICATION_NOW" xml:space="preserve">
+    <value>지금 오일 주급 하시겠습니까?</value>
+  </data>
+  <data name="USER_ACCOUNT_NEW" xml:space="preserve">
+    <value>새 계정</value>
+  </data>
+  <data name="USER_ACCUUNT_MODIFY" xml:space="preserve">
+    <value>계정 수정</value>
+  </data>
+  <data name="USER_ACCOUNT_DELETE" xml:space="preserve">
+    <value>계정 삭제</value>
+  </data>
+  <data name="USER_ACCOUNT_LEVEL" xml:space="preserve">
+    <value>계정 등급</value>
+  </data>
+  <data name="USER_ACCOUNT_USER_NAME" xml:space="preserve">
+    <value>사용자 이름</value>
+  </data>
+  <data name="USER_ACCOUNT_PASSWORD" xml:space="preserve">
+    <value>비밀번호</value>
+  </data>
+  <data name="USER_ACCOUNT_PASSWORD_CONFIRM" xml:space="preserve">
+    <value>비밀번호 확인</value>
+  </data>
+  <data name="USER_ACCOUNT_CURRENT_PASSWORD" xml:space="preserve">
+    <value>현재 비밀번호</value>
+  </data>
+  <data name="USER_ACCOUNT_NEW_PASSWORD" xml:space="preserve">
+    <value>새 비밀번호</value>
+  </data>
+  <data name="USER_ACCOUNT_BUTTON_REG" xml:space="preserve">
+    <value>등록</value>
+  </data>
+  <data name="USER_ACCOUNT_BUTTON_MODIFY" xml:space="preserve">
+    <value>수정</value>
+  </data>
+  <data name="USER_ACCOUNT_SELECTE_ACCOUNT" xml:space="preserve">
+    <value>계정 선택</value>
+  </data>
+  <data name="USER_ACCOUNT_BUTTON_DELETE" xml:space="preserve">
+    <value>삭제</value>
+  </data>
+  <data name="PVCYCLE" xml:space="preserve">
+    <value>정보저장주기</value>
+  </data>
+  <data name="PVCYCLE_USE" xml:space="preserve">
+    <value>로그저장 사용</value>
+  </data>
+  <data name="ERROR_LOG_DATE" xml:space="preserve">
+    <value>날짜</value>
+  </data>
+  <data name="ERROR_LOG_MESSAGE" xml:space="preserve">
+    <value>메시지</value>
+  </data>
+  <data name="ERROR_LOG_STATUS" xml:space="preserve">
+    <value>에러상태</value>
+  </data>
+  <data name="ERROR_LOG_FILENAME" xml:space="preserve">
+    <value>파일이름</value>
+  </data>
+  <data name="ERROR_LOG_AND_PV_LOG_BUTTON_RESET" xml:space="preserve">
+    <value>초기화</value>
+  </data>
+  <data name="USER_SETTING_MACHINE" xml:space="preserve">
+    <value>장비</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_PORT" xml:space="preserve">
+    <value>포트 번호</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_COMPANY" xml:space="preserve">
+    <value>회사</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_TYPE" xml:space="preserve">
+    <value>모델 타입</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_BLOWER" xml:space="preserve">
+    <value>블로워</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_CVS" xml:space="preserve">
+    <value>컨베이어 속도</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_CVW" xml:space="preserve">
+    <value>컨베이어 폭</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_WITDH_ORIGIN" xml:space="preserve">
+    <value>폭 원점</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_LUBRICATION" xml:space="preserve">
+    <value>오일 주급</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_SAVE_LOG" xml:space="preserve">
+    <value>로그 저장</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_MAX_TEMP" xml:space="preserve">
+    <value>최대 온도</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_TEMP_OFFSET" xml:space="preserve">
+    <value>온도 Offset</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_USE_TOP_TEMP" xml:space="preserve">
+    <value>상부 온도 사용</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_PCBMONITOR" xml:space="preserve">
+    <value>PCB 모니터(CV Rail 수)</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_AUTOSTOP_TIME" xml:space="preserve">
+    <value>자동정지시간</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_IMAGE_TYPE" xml:space="preserve">
+    <value>이미지 타입</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_COOL_MOTOR_ON_OFF" xml:space="preserve">
+    <value>쿨링모터 ON/OFF</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_LANGUAGE" xml:space="preserve">
+    <value>언어</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_FRONT_ZONE_CHANNEL" xml:space="preserve">
+    <value>입구존 채널</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_CV_DIRECTION" xml:space="preserve">
+    <value>컨베이어 방향</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_CLEAN_MODE" xml:space="preserve">
+    <value>세정모드</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_BLOWER_FAN_UNIT" xml:space="preserve">
+    <value>블로워 단위</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_SPEED_UNIT" xml:space="preserve">
+    <value>속도 단위</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_ZONE_COUNT" xml:space="preserve">
+    <value>존 수량</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_COOL_COUNT" xml:space="preserve">
+    <value>쿨링수량</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_SMEMA" xml:space="preserve">
+    <value>SMEMA 기능</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_TEMP_CLEARANCE" xml:space="preserve">
+    <value>실제 온도 보정(℃)</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP" xml:space="preserve">
+    <value>기동단계</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_SELECT" xml:space="preserve">
+    <value>기동 단계 선택</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_2STEP" xml:space="preserve">
+    <value>기동 2단계</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_3STEP" xml:space="preserve">
+    <value>기동 3단계</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_SETTING_FIRST_RUN" xml:space="preserve">
+    <value>1차 기동 설정</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_SETTING_SECOND_RUN" xml:space="preserve">
+    <value>2차 기동 설정</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_SETTING_THIRS_RUN" xml:space="preserve">
+    <value>3차 기동 설정</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_NOTICE" xml:space="preserve">
+    <value>*[에러] 미지정 존을 선택하여 주십시오!</value>
+  </data>
+  <data name="USER_SETTING_RANGE" xml:space="preserve">
+    <value>범위</value>
+  </data>
+  <data name="USER_SETTING_RANGE_TEMP_LIMIT" xml:space="preserve">
+    <value>온도제한(℃)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_ALL_APPLY" xml:space="preserve">
+    <value>모두 적용</value>
+  </data>
+  <data name="USER_SETTING_RANGE_LOWER" xml:space="preserve">
+    <value>하한</value>
+  </data>
+  <data name="USER_SETTING_RANGE_UPPER" xml:space="preserve">
+    <value>상한</value>
+  </data>
+  <data name="USER_SETTING_RANGE_CVS_LIMIT" xml:space="preserve">
+    <value>C/V 속도 제한(cm/min)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_CVW_LIMIT" xml:space="preserve">
+    <value>C/V 폭 제한(mm)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_FAN_LIMIT" xml:space="preserve">
+    <value>팬 제한(hz)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_PCB_STOP_LIMIT" xml:space="preserve">
+    <value>기판정지제한(sec)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_OXGEN_LIMIT" xml:space="preserve">
+    <value>산소제한</value>
+  </data>
+  <data name="USER_SETTING_RANGE_AUTO_PSA_SWING_TIME_SETVALUE" xml:space="preserve">
+    <value>자동 PSA Swing Time 설정값 (ppm or 전압)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_PPM_MIN" xml:space="preserve">
+    <value>ppm[Min]</value>
+  </data>
+  <data name="USER_SETTING_RANGE_PPM_MAX" xml:space="preserve">
+    <value>ppm[Max]</value>
+  </data>
+  <data name="USER_SETTING_RANGE_FLOWRATE" xml:space="preserve">
+    <value>유량[L/min]</value>
+  </data>
+  <data name="USER_SETTING_RANGE_CONTROL_PURITY" xml:space="preserve">
+    <value>제어순도[ppm]</value>
+  </data>
+  <data name="USER_SETTING_MESSAGE" xml:space="preserve">
+    <value>메시지</value>
+  </data>
+  <data name="USER_SETTING_MESSAGE_ERROR_ENGLISH" xml:space="preserve">
+    <value>에러 영문</value>
+  </data>
+  <data name="USER_SETTING_MESSAGE_ERROR_KOREAN" xml:space="preserve">
+    <value>에러 한국어</value>
+  </data>
+  <data name="USER_SETTING_MESSAGE_ERROR_MAINTENANCE" xml:space="preserve">
+    <value>유지보수</value>
+  </data>
+  <data name="USER_SETTING_FLOWRATE" xml:space="preserve">
+    <value>유량제어</value>
+  </data>
+  <data name="USER_SETTING_FLOWRATE_NUMBER" xml:space="preserve">
+    <value>번호</value>
+  </data>
+  <data name="USER_SETTING_FLOWRATE_VOLT" xml:space="preserve">
+    <value>전압[0~10V]</value>
+  </data>
+  <data name="UNIT_FLOWRATE_L_PER_MIN" xml:space="preserve">
+    <value>L/min</value>
+  </data>
+  <data name="UNIT_FLOWRATE_CUBE_PER_HOUR" xml:space="preserve">
+    <value>㎥/h</value>
+  </data>
+  <data name="UNIT_FLOWRATE_SCFH" xml:space="preserve">
+    <value>SCFH</value>
+  </data>
+  <data name="UNIT_FLOWRATE_O2_PPM" xml:space="preserve">
+    <value>ppm</value>
+  </data>
+  <data name="TEMPERATURE_CALIBRATION" xml:space="preserve">
+    <value>온도 교정중</value>
+  </data>
+  <data name="TEMPERATURE_STABILIZATION" xml:space="preserve">
+    <value>온도 안정화</value>
+  </data>
+  <data name="MANAGER" xml:space="preserve">
+    <value>관리자</value>
+  </data>
+  <data name="OPERATOR" xml:space="preserve">
+    <value>담당자</value>
+  </data>
+  <data name="FILE_INFORATION" xml:space="preserve">
+    <value>파일 정보</value>
+  </data>
+  <data name="ADVANCE_PARTIAL_COMBO_2STEP" xml:space="preserve">
+    <value>2단계</value>
+  </data>
+  <data name="ADVANCE_PARTIAL_COMBO_3STEP" xml:space="preserve">
+    <value>3단계</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SENSOR_PERIOD_SETTING" xml:space="preserve">
+    <value>기판 낙하 설정</value>
+  </data>
+  <data name="LblCvwOffset" xml:space="preserve">
+    <value>컨베이어 폭 보상 값</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_DISABLE" xml:space="preserve">
+    <value>미지정</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_NOTIFY" xml:space="preserve">
+    <value>알림단계</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_WARNING" xml:space="preserve">
+    <value>경고</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_CRITICAL_WARNING" xml:space="preserve">
+    <value>중대경고</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_CRITICAL_ALARM" xml:space="preserve">
+    <value>중대알람</value>
+  </data>
+  <data name="SERIAL_PORT" xml:space="preserve">
+    <value>시리얼 포트</value>
+  </data>
+  <data name="OPEN" xml:space="preserve">
+    <value>열기</value>
+  </data>
+  <data name="SAVE_AS" xml:space="preserve">
+    <value>다른 이름으로 저장</value>
+  </data>
+  <data name="EDIT" xml:space="preserve">
+    <value>편집</value>
+  </data>
+  <data name="DELETE" xml:space="preserve">
+    <value>삭제</value>
+  </data>
+  <data name="AUTO_OPEN" xml:space="preserve">
+    <value>자동 열기</value>
+  </data>
+  <data name="SETUP" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="OPERATE" xml:space="preserve">
+    <value>부분운전</value>
+  </data>
+  <data name="USE_TEMP_CALB" xml:space="preserve">
+    <value>온도 교정 사용</value>
+  </data>
+  <data name="USE_O2_CONTROL_AUTO" xml:space="preserve">
+    <value>O2 컨트롤 자동 동작</value>
+  </data>
+  <data name="USE_WEEK_TIMER" xml:space="preserve">
+    <value>주간타이머 동작 중</value>
+  </data>
+  <data name="NOT_USE_AUTO_PSA" xml:space="preserve">
+    <value>자동 PSA 미사용중</value>
+  </data>
+  <data name="USE_AUTO_PSA" xml:space="preserve">
+    <value>자동 PSA 사용중</value>
+  </data>
+  <data name="MAIN_ZONE_TOP" xml:space="preserve">
+    <value>존</value>
+  </data>
+  <data name="MAIN_ZONE_BOT" xml:space="preserve">
+    <value>존</value>
+  </data>
+  <data name="HELP" xml:space="preserve">
+    <value>도움말</value>
+  </data>
+  <data name="TRANSFERRING_DATA" xml:space="preserve">
+    <value>값 전송중...</value>
+  </data>
+  <data name="TOOL_TIP_AUTO" xml:space="preserve">
+    <value>자동 모드</value>
+  </data>
+  <data name="TOOL_TIP_AUTO_STOP" xml:space="preserve">
+    <value>자동 정지 모드</value>
+  </data>
+  <data name="TOOL_TIP_MANUAL" xml:space="preserve">
+    <value>수동 모드</value>
+  </data>
+  <data name="TOOL_TIP_CLEAN" xml:space="preserve">
+    <value>세정 모드</value>
+  </data>
+  <data name="TOOL_TIP_ERROR_CLEAN" xml:space="preserve">
+    <value>에러 해지</value>
+  </data>
+  <data name="TOOL_TIP_BUZZER_OFF" xml:space="preserve">
+    <value>부져 끄기</value>
+  </data>
+  <data name="TOOL_TIP_PCB_REMOVE" xml:space="preserve">
+    <value>기판 제거</value>
+  </data>
+  <data name="TOOL_TIP_BOARD_COUNT_RESET" xml:space="preserve">
+    <value>보드수량 초기화</value>
+  </data>
+  <data name="TOOL_TIP_EXIT" xml:space="preserve">
+    <value>프로그램 종료</value>
+  </data>
+  <data name="AUTO_LOGOUT_TIME_SETTING" xml:space="preserve">
+    <value>자동 로그아웃 시간</value>
+  </data>
+  <data name="FONT_SIZE" xml:space="preserve">
+    <value>폰트 크기</value>
+  </data>
+  <data name="N2_VOLUME" xml:space="preserve">
+    <value>Eco PSA</value>
+  </data>
+  <data name="AVERAGE_MONTHLY_CONSUMPTION" xml:space="preserve">
+    <value>월 평균 소모량</value>
+  </data>
+  <data name="AVERAGE_DAILY_CONSUMPTION" xml:space="preserve">
+    <value>1일 평균 소모량</value>
+  </data>
+  <data name="AVERAGE_MONTHLY_FLOW_CONSUMPTION" xml:space="preserve">
+    <value>월 평균 유량 소모량</value>
+  </data>
+  <data name="AVERAGE_DAILY_FLOW_CONSUMPTION" xml:space="preserve">
+    <value>1일 평균 유량 소모량</value>
+  </data>
+  <data name="LEGEND" xml:space="preserve">
+    <value>범례</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_MACHINE" xml:space="preserve">
+    <value>장비</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_HEATEING_STEP" xml:space="preserve">
+    <value>기동 단계</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_LIMIT" xml:space="preserve">
+    <value>제한</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_MESSAGE" xml:space="preserve">
+    <value>메세지</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_FLUX_RATE_CONTROL" xml:space="preserve">
+    <value>Eco PSA</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_MOTOR_SENSOR" xml:space="preserve">
+    <value>모터 센서, 유량/전력 전산계</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_IO_MONITORING" xml:space="preserve">
+    <value>IO 모니터</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_CHANNEL_USE" xml:space="preserve">
+    <value>채널 사용</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_N2_AIR" xml:space="preserve">
+    <value>N2/Air</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_PC_OFF" xml:space="preserve">
+    <value>PC OFF</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PORT_REFLOW" xml:space="preserve">
+    <value>포트(Reflow)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PORT_UPS" xml:space="preserve">
+    <value>포트(UPS)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_FRONT_CHANNEL" xml:space="preserve">
+    <value>입구존 채널</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_COMPANY" xml:space="preserve">
+    <value>회사</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_USE_TOP_TEMP" xml:space="preserve">
+    <value>상부온도 사용</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_SECS_GEM" xml:space="preserve">
+    <value>SECS/GEM</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CONVEYOR_DIRECTION" xml:space="preserve">
+    <value>컨베이어 방향</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_MODEL_TYPE" xml:space="preserve">
+    <value>모델타입</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_TYPE" xml:space="preserve">
+    <value>타입</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CLEANING_MODE" xml:space="preserve">
+    <value>세정모드</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_BLOWER" xml:space="preserve">
+    <value>블로워</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_BLOWER_UNIT" xml:space="preserve">
+    <value>블로워 단위</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CONVEYOR_SPEED" xml:space="preserve">
+    <value>컨베이어 속도</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_SPEED_UNIT" xml:space="preserve">
+    <value>속도 단위</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CONVEYOR_WIDTH" xml:space="preserve">
+    <value>컨베이어 폭</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_ZONE_COUNT" xml:space="preserve">
+    <value>존 수량</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CONVEYOR_ORIGIN" xml:space="preserve">
+    <value>폭 원점</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PCB_MONITOR_CONVEYOR_RAIL_COUNT" xml:space="preserve">
+    <value>PCB 모니터(CV Rail수)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_COOLING_COUNT" xml:space="preserve">
+    <value>쿨링수량</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_OIL_LUBRICATION" xml:space="preserve">
+    <value>오일주급</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_AUTO_STOP_TIME" xml:space="preserve">
+    <value>자동정지시간</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_LOG" xml:space="preserve">
+    <value>로그</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_SAVE_CYCLE" xml:space="preserve">
+    <value>저장 주기(분)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_N2_QUICK_CHARGE" xml:space="preserve">
+    <value>질소퀵차지</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_N2_EXCLUSIVE" xml:space="preserve">
+    <value>N2 전용</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_USE_SCANNER" xml:space="preserve">
+    <value>스케너 사용</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CHANGE" xml:space="preserve">
+    <value>변경</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PSA" xml:space="preserve">
+    <value>PSA</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_MAX_TEMP" xml:space="preserve">
+    <value>최대온도</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_COOL_MOTOR_ON_OFF" xml:space="preserve">
+    <value>쿨링모터 ON/OFF</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PSA_TUNING_DISPLAY" xml:space="preserve">
+    <value>PSA 튜닝 표시</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_TEMP_OFFSET" xml:space="preserve">
+    <value>온도Offset</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_LANGUAGE" xml:space="preserve">
+    <value>언어</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_SMEMA" xml:space="preserve">
+    <value>SMEMA</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_TEMPERATURE_COLOR" xml:space="preserve">
+    <value>온도계 색상</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HEATING_COLOR" xml:space="preserve">
+    <value>히팅</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_FRONT_COLOR" xml:space="preserve">
+    <value>입구</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_COOLING_COLOR" xml:space="preserve">
+    <value>쿨링</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_INNER_PURITY" xml:space="preserve">
+    <value>내부순도</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_IO_MONITOR" xml:space="preserve">
+    <value>IO 모니터</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_LEGEND" xml:space="preserve">
+    <value>범례</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_IMAGE_TYPE" xml:space="preserve">
+    <value>이미지타입</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_TEMPERATURE_SAMPLE" xml:space="preserve">
+    <value>온도계 샘플</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_ASSIGN" xml:space="preserve">
+    <value>하드웨어 채널 Assign(1~32)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_TOP" xml:space="preserve">
+    <value>상부</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_BOT" xml:space="preserve">
+    <value>하부</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_FRONT" xml:space="preserve">
+    <value>입구존</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_COOLING" xml:space="preserve">
+    <value>쿨링존</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CHANNEL_NOT_ASSIGN_DEFAULT_TEMP_SETTING" xml:space="preserve">
+    <value>Channel Not Assign, 기본 온도 설정</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CHANNEL_NOT_ASSIGN_DEFAULT_TEMP_SETTING_CHANNEL" xml:space="preserve">
+    <value>채널</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CHANNEL_NOT_ASSIGN_DEFAULT_TEMP_SETTING_SET_TEMP" xml:space="preserve">
+    <value>설정온도</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CALIBRATION_TEMP" xml:space="preserve">
+    <value>실제 보정온도(℃)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CALIBRATION_TEMP_ALL_APPLY" xml:space="preserve">
+    <value>모두적용</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CALIBRATION_TEMP_TOP" xml:space="preserve">
+    <value>상부</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CALIBRATION_TEMP_BOTTOM" xml:space="preserve">
+    <value>하부</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP" xml:space="preserve">
+    <value>기동단계</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_SELECT_RUN_STEP" xml:space="preserve">
+    <value>기동단계 선택</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_2ND_RUN_STEP" xml:space="preserve">
+    <value>기동 2단계</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_3RD_RUN_STEP" xml:space="preserve">
+    <value>기동3 단계</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_1ST_RUN_SETTING" xml:space="preserve">
+    <value>1차 기동설정</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_2ND_RUN_SETTING" xml:space="preserve">
+    <value>2차 기동설정</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_3RD_RUN_SETTING" xml:space="preserve">
+    <value>3차 기동설정</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_ERROR_SELECT_UNSPECIFIED_ZONE" xml:space="preserve">
+    <value>[에러] 미지정 존을 선택하여 주십시오!</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_AUTO_PSA_SWING_TIME_SETTING" xml:space="preserve">
+    <value>자동 Auto PSA Swing Time 설정값(PPM or 전압)</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_FLOWRATE_L_MIN" xml:space="preserve">
+    <value>유량[L/min]</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_CONTROL_PURITY_PPM" xml:space="preserve">
+    <value>제어순도[PPM]</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_OIL_LUBRICATION" xml:space="preserve">
+    <value>오일주급시간</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_OIL_LUBRICATION_MIN" xml:space="preserve">
+    <value>Min(시간)</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_OIL_LUBRICATION_MAX" xml:space="preserve">
+    <value>Max(시간)</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_OIL_LUBRICATION_DEFAULT" xml:space="preserve">
+    <value>기본값(시간)</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_NUMBER" xml:space="preserve">
+    <value>번호</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_VOLT" xml:space="preserve">
+    <value>전압[0~10V]</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_FLOW_RATE_L_MIN" xml:space="preserve">
+    <value>유량[L/min]</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_FLOW_RATE_M3_H" xml:space="preserve">
+    <value>유량[㎥/h]</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_FLOW_RATE_SCFH" xml:space="preserve">
+    <value>유량[SCFH]</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_SWINGTIME" xml:space="preserve">
+    <value>스윙타임[Sec]</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_OPERATE_TYPE" xml:space="preserve">
+    <value>장비형식</value>
+  </data>
+  <data name="SYSTEM_SETTING_LINE_NUMBER" xml:space="preserve">
+    <value>라인번호</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE" xml:space="preserve">
+    <value>전력</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_USE_VOLTAGE" xml:space="preserve">
+    <value>전력 표시 사용</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_USE_FLOWRATE" xml:space="preserve">
+    <value>유량 표시 사용.</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_USE_MOTOR_SENSOR" xml:space="preserve">
+    <value>모터 센서 사용</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_FLOW_RATE_UNIT" xml:space="preserve">
+    <value>유량 단위</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_TOP" xml:space="preserve">
+    <value>상부</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_BOTTOM" xml:space="preserve">
+    <value>하부</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_COOLING" xml:space="preserve">
+    <value>쿨링</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_IO_MONITOR_INI_FILE" xml:space="preserve">
+    <value>IO 모니터 INI 파일</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_EXPORT_INI" xml:space="preserve">
+    <value>INI 출력</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_INPUT" xml:space="preserve">
+    <value>입력</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_OUTPUT" xml:space="preserve">
+    <value>출력</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_ADDRESS" xml:space="preserve">
+    <value>주소</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_NAME" xml:space="preserve">
+    <value>이름</value>
+  </data>
+  <data name="SYSTEM_SETTING" xml:space="preserve">
+    <value>시스템 설정</value>
+  </data>
+  <data name="IO_MONITOR_MODULE" xml:space="preserve">
+    <value>모듈</value>
+  </data>
+  <data name="IO_MONITOR_SYSTEM" xml:space="preserve">
+    <value>IO 모니터링 시스템</value>
+  </data>
+  <data name="MULTI_TASKING" xml:space="preserve">
+    <value>멀티태스킹(&amp;M)</value>
+  </data>
+  <data name="START" xml:space="preserve">
+    <value>서버시작</value>
+  </data>
+  <data name="CLOSE" xml:space="preserve">
+    <value>서버닫기</value>
+  </data>
+  <data name="YURA_SERVER_IP" xml:space="preserve">
+    <value>서버 IP</value>
+  </data>
+  <data name="YURA_SERVER_PORT" xml:space="preserve">
+    <value>서버 Port</value>
+  </data>
+  <data name="YURA_SERVER_NETWORK_USE" xml:space="preserve">
+    <value>네트워크 사용</value>
+  </data>
+  <data name="YURA_SERVER_MARK_NUMBER" xml:space="preserve">
+    <value>업체번호</value>
+  </data>
+  <data name="YURA_SERVER_SELECT_CODE" xml:space="preserve">
+    <value>조회 코드</value>
+  </data>
+  <data name="YURA_SERVER_INSERT_CODE" xml:space="preserve">
+    <value>입력 코드</value>
+  </data>
+  <data name="YURA_PHASE" xml:space="preserve">
+    <value>차수</value>
+  </data>
+  <data name="YURA_USE_COMPRESS" xml:space="preserve">
+    <value>압축 사용</value>
+  </data>
+  <data name="YURA_INSERT_WHEN_ENTR" xml:space="preserve">
+    <value>투입 시 품질 정보 전송</value>
+  </data>
+  <data name="YURA_INSERT_WHEN_EXIT" xml:space="preserve">
+    <value>배출 시 품질 정보 전송</value>
+  </data>
+  <data name="YURA_PROC_SELECT_CODE" xml:space="preserve">
+    <value>공정 조회 코드</value>
+  </data>
+  <data name="YURA_PROC_INSERT_CODE" xml:space="preserve">
+    <value>공정 입력 코드</value>
+  </data>
+  <data name="YURA_PROC_VALID_NUM" xml:space="preserve">
+    <value>공정 유효 횟수</value>
+  </data>
+  <data name="YURA_PROC_CHECK" xml:space="preserve">
+    <value>공정 체크 사용</value>
+  </data>
+  <data name="YURA_EQID" xml:space="preserve">
+    <value>설비 ID</value>
+  </data>
+  <data name="CompanyLabel_Preference" xml:space="preserve">
+    <value>고객사</value>
+  </data>
+  <data name="CFG_BUZZER_DISABLE" xml:space="preserve">
+    <value>부저미사용</value>
+  </data>
+  <data name="CFG_COOL_SV_INVISIBLE" xml:space="preserve">
+    <value>쿨링SV 감추기</value>
+  </data>
+  <data name="OPERATOR_EX" xml:space="preserve">
+    <value>담당자 Ex</value>
+  </data>
+  <data name="MESSAGE_OPERATOR_EX_LOGIN" xml:space="preserve">
+    <value>담당자 Ex로 로그인 하셨습니다.</value>
+  </data>
+  <data name="TmpErrAlarmSetting" xml:space="preserve">
+    <value>온도에러설정(℃)</value>
+  </data>
+  <data name="TmpUpperLimit" xml:space="preserve">
+    <value>상한</value>
+  </data>
+  <data name="TmpLowerLimit" xml:space="preserve">
+    <value>하한</value>
+  </data>
+  <data name="TmpUpperLimit1" xml:space="preserve">
+    <value>상한</value>
+  </data>
+  <data name="TmpLowerLimit1" xml:space="preserve">
+    <value>하한</value>
+  </data>
+  <data name="TmpAllApply" xml:space="preserve">
+    <value>모두적용</value>
+  </data>
+  <data name="AutoAcwTitle" xml:space="preserve">
+    <value>안티 컨베이어 폭 (mm)</value>
+  </data>
+  <data name="TmpWarnHeat" xml:space="preserve">
+    <value>히팅</value>
+  </data>
+  <data name="TmpWarnEnt" xml:space="preserve">
+    <value>입구</value>
+  </data>
+  <data name="TmpWarnCool" xml:space="preserve">
+    <value>쿨링</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_ERROR" xml:space="preserve">
+    <value>통신에러</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_PORT_OPEN_FAILED" xml:space="preserve">
+    <value>원인: 시리얼 포트 열기 실패</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_PORT_CLOSED" xml:space="preserve">
+    <value>원인: 시리얼 포트 닫힘</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_NO_RESPONSE" xml:space="preserve">
+    <value>원인: PLC 응답 없음</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_INVALID_RESPONSE" xml:space="preserve">
+    <value>원인: PLC 응답 데이터 오류</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_PLC_RESPONSE_ERROR" xml:space="preserve">
+    <value>원인: PLC 응답 코드 오류</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_SERIAL_PORT_ERROR" xml:space="preserve">
+    <value>원인: 시리얼 포트 오류</value>
+  </data>
+  <data name="MESSAGE_WEEKLY_TIMER_IS_IN_OPERATION_CAN_NOT_BE_SHUT_DOWN" xml:space="preserve">
+    <value>주간타이머가 작동중입니다. 종료 할 수 없습니다.</value>
+  </data>
+  <data name="MESSAGE_MACHINE_IS_WORKING_DO_YOU_WANT_TO_END_WORK" xml:space="preserve">
+    <value>장비가 작동중입니다. 작업을 종료하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_AUTO_MODE" xml:space="preserve">
+    <value>자동 모드로 전환 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_AUTO_MODE_WITH_CONVEYOR_WIDTH_ADJUST" xml:space="preserve">
+    <value>컨베이어 폭이 설정 값과 현재 값이 다릅니다. 자동 모드로 전환 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_AUTOSTOP_MODE" xml:space="preserve">
+    <value>자동정지 모드로 전환 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_MANUAL_MODE" xml:space="preserve">
+    <value>수동 모드로 전환 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_CLEAN_MODE" xml:space="preserve">
+    <value>세정 모드로 전환 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_STOP_MODE" xml:space="preserve">
+    <value>정지 모드로 전환 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_BYPASS_MODE" xml:space="preserve">
+    <value>BY PASS 모드로 전환 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_STOP_OF_OPERATION_CAN_STRESS_THE_EQUIPMENT_REALLY_SURE_YOU_WANT_TO_STOP" xml:space="preserve">
+    <value>운전 중 정지시 장비에 무리를 줄 수 있습니다. 정말 정지 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_REMOVE_PCB" xml:space="preserve">
+    <value>PCB를 제거 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_INITIALIZE_THE_QUANTITY_PCB_PRODUCTION" xml:space="preserve">
+    <value>PCB 생산 수량을 초기화 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_INITIALIZE_THE_DATA" xml:space="preserve">
+    <value>데이터를 초기화 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_AUTOMATIC_LOGIN" xml:space="preserve">
+    <value>자동 로그인 하였습니다.</value>
+  </data>
+  <data name="MESSAGE_LOGIN_REQUIRED" xml:space="preserve">
+    <value>로그인이 필요합니다.</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_1_DIEFFERS_FROM_THE_SET_VALUE" xml:space="preserve">
+    <value>컨베이어 1 폭이 설정값과 다릅니다.</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_2_DIEFFERS_FROM_THE_SET_VALUE" xml:space="preserve">
+    <value>컨베이어 2 폭이 설정값과 다릅니다.</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_1_WIDTH_CHANGE" xml:space="preserve">
+    <value>컨베이어 1 폭을 변경중입니다.</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_2_WIDTH_CHANGE" xml:space="preserve">
+    <value>컨베이어 2 폭을 변경중입니다.</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_1_WIDTH_WAS_A_COMPLETE_CHANGE" xml:space="preserve">
+    <value>컨베이어 1 폭을 변경하였습니다.</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_2_WIDTH_WAS_A_COMPLETE_CHANGE" xml:space="preserve">
+    <value>컨베이어 2 폭을 변경하였습니다.</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_1_WIDTH_CHANGE" xml:space="preserve">
+    <value>안티 컨베이어 1 폭을 변경중입니다.</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_2_WIDTH_CHANGE" xml:space="preserve">
+    <value>안티 컨베이어 2 폭을 변경중입니다.</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_1_WIDTH_WAS_A_COMPLETE_CHANGE" xml:space="preserve">
+    <value>안티 컨베이어 1 폭을 변경하였습니다.</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_2_WIDTH_WAS_A_COMPLETE_CHANGE" xml:space="preserve">
+    <value>안티 컨베이어 2 폭을 변경하였습니다.</value>
+  </data>
+  <data name="MESSAGE_TEMPERATURE_STABILIZATION_HAS_BEEN_COMPLETED" xml:space="preserve">
+    <value>온도 안정화가 완료 되었습니다.</value>
+  </data>
+  <data name="MESSAGE_TEMPERATURE_SETTING_CAHNGE_AND_STABILIZTION" xml:space="preserve">
+    <value>온도 설정 및 안정화 중입니다.</value>
+  </data>
+  <data name="MESSAGE_CLEAN_IS_COMPLETE" xml:space="preserve">
+    <value>세정 완료 되었습니다.</value>
+  </data>
+  <data name="MESSAGE_ADMINISTRATOR_LOGIN" xml:space="preserve">
+    <value>관리자로 로그인하였습니다.</value>
+  </data>
+  <data name="MESSAGE_OPERATOR_LOGIN" xml:space="preserve">
+    <value>담당자로 로그인하였습니다.</value>
+  </data>
+  <data name="MESSAGE_CHANGE_AUTO_MODE" xml:space="preserve">
+    <value>자동 모드로 변경하였습니다.</value>
+  </data>
+  <data name="MESSAGE_CHANGE_AUTOSTOP_MODE" xml:space="preserve">
+    <value>자동정지 모드로 변경하였습니다.</value>
+  </data>
+  <data name="MESSAGE_CHANGE_MANUAL_MODE" xml:space="preserve">
+    <value>수동 모드로 변경하였습니다.</value>
+  </data>
+  <data name="MESSAGE_CHANGE_CLEAN_MODE" xml:space="preserve">
+    <value>세정 모드로 변경하였습니다.</value>
+  </data>
+  <data name="MESSAGE_CHANGE_STOP_MODE" xml:space="preserve">
+    <value>정지 모드로 변경하였습니다.</value>
+  </data>
+  <data name="MESSAGE_CHANGE_BYPASS_MODE" xml:space="preserve">
+    <value>BY PASS 모드로 변경하였습니다.</value>
+  </data>
+  <data name="MESSAGE_FILE_NOTICE_N2BLOCKTIME" xml:space="preserve">
+    <value>*질소 차단 시간 : 보드 미 감지시 설정시간 경과 후 질소 차단</value>
+  </data>
+  <data name="MESSAGE_PASSWORD_IS_INCORRECT" xml:space="preserve">
+    <value>패스워드가 올바르지 않습니다.</value>
+  </data>
+  <data name="MESSAGE_USER_NAME_DOES_NOT_EXIST" xml:space="preserve">
+    <value>사용자 이름이 없습니다.</value>
+  </data>
+  <data name="MESSAGE_FILE_DELETE" xml:space="preserve">
+    <value>삭제 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_FILE_EDIT" xml:space="preserve">
+    <value>편집 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_FILE_OPEN" xml:space="preserve">
+    <value>열기 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_FILE_SAVE" xml:space="preserve">
+    <value>저장 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_THE_SAME_FILE_NAE_ALREADY_EXISTS_DO_YOU_WANT_TO_OVERWRITE_IT" xml:space="preserve">
+    <value>같은 파일명이 존재 합니다. 덮어 쓰시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_DELETE_FILE" xml:space="preserve">
+    <value>파일을 삭제 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_WIDTH_ADJUST" xml:space="preserve">
+    <value>컨베이어 폭을 조정 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_WIDTH_ADJUST" xml:space="preserve">
+    <value>안티 컨베이어 폭을 조정 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_WIDTH_ADJUST_WHEN_DIFFERENCE_SV_WITH_PV" xml:space="preserve">
+    <value>컨베이어 폭이 설정 값과 현재 값이 다릅니다. 컨베어 폭을 변경하시겠습니까?</value>
+  </data>
+  <data name="M0001" xml:space="preserve">
+    <value>안티 컨베이어 폭이 설정 값과 현재 값이 다릅니다.</value>
+  </data>
+  <data name="M0002" xml:space="preserve">
+    <value>안티 컨베이어 폭을 변경하시겠습니까?</value>
+  </data>
+  <data name="M0003" xml:space="preserve">
+    <value>자동 모드로 변경하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_SET_VALUE_IS_INCORRECT_PLEASE_RE_ENTER" xml:space="preserve">
+    <value>설정값이 올바르지 않습니다. 다시 입력하여 주십시오.</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_DOES_NOT_WORK_CONVEYOR_TO_OPERATE" xml:space="preserve">
+    <value>컨베어가 작동하지 않습니다. 컨베이어 운전 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_LUBRICATION_IS_NOT_TO_STOP_THE_CONVEYOR" xml:space="preserve">
+    <value>컨베이어가 정지해서 오일주급이 불가합니다.</value>
+  </data>
+  <data name="MESSAGE_MODIFIED_COMPLETE" xml:space="preserve">
+    <value>수정 완료하였습니다.</value>
+  </data>
+  <data name="MESSAGE_REALLY_WANT_TO_EDIT_IT" xml:space="preserve">
+    <value>정말 수정하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_PLEASE_ENTER_THE_ID" xml:space="preserve">
+    <value>ID를 입력하여 주십시오.</value>
+  </data>
+  <data name="MESSAGE_ITS_NAME_IS_NOT_REGISTERED" xml:space="preserve">
+    <value>ID가 올바르지 않습니다.</value>
+  </data>
+  <data name="MESSAGE_PASSWORD_YOU_ENTERED_DO_NOT_MATCH_PLEASE_CHECK" xml:space="preserve">
+    <value>패스워드가 일치 하지 않습니다. 확인 하여 주십시오.</value>
+  </data>
+  <data name="MESSAGE_USERNAME_OR_PASSWORD_IS_NOT_CORRECT" xml:space="preserve">
+    <value>사용자 이름 또는 패스워드가 올바르지 않습니다.</value>
+  </data>
+  <data name="MESSAGE_ADD_MANAGER_TO_COMPLEATE" xml:space="preserve">
+    <value>관리자를 추가 하였습니다.</value>
+  </data>
+  <data name="MESSAGE_THE_SAME_USER_NAME_ALREADY_EXISTS" xml:space="preserve">
+    <value>이미 사용자 이름이 존재합니다.</value>
+  </data>
+  <data name="MESSAGE_ADD_OPERATOR_TO_COMPLEATE" xml:space="preserve">
+    <value>담당자를 추가하였습니다.</value>
+  </data>
+  <data name="MESSAGE_REALLY_WANT_TO_DELETE_IT" xml:space="preserve">
+    <value>정말 삭제 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_DELETE_TO_COMPLETE" xml:space="preserve">
+    <value>삭제 완료 하였습니다.</value>
+  </data>
+  <data name="MESSAGE_DELETE_THE_DATA_SAVED_TODAY" xml:space="preserve">
+    <value>금일 저장된 데이터를 삭제 합니다. 계속 진행하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_APPLY" xml:space="preserve">
+    <value>적용하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_NEED_32_CHANNEL" xml:space="preserve">
+    <value>32개 채널이 필요합니다!</value>
+  </data>
+  <data name="MESSAGE_YOU_CAN_NOT_USE_MORE_THAN_32_CHANNELS" xml:space="preserve">
+    <value>32개 이상의 채널을 사용할 수 없습니다.</value>
+  </data>
+  <data name="MESSAGE_CAN_NOT_BE_OPENED" xml:space="preserve">
+    <value>열 수 없습니다</value>
+  </data>
+  <data name="MESSAGE_PSA_TO_OPERATE" xml:space="preserve">
+    <value>PSA를 운전 하시겠습니까?</value>
+  </data>
+  <data name="MESSAGE_PSA_ON_WHEN_AUTO_CLEAN_MODE_TO_CHANGED" xml:space="preserve">
+    <value>* 자동, 세정 모드 변경 시 PSA 구동</value>
+  </data>
+  <data name="MESSAGE_PSA_OFF_WHEN_AUTOSTOP_STOP_MODE_TO_CHANGED" xml:space="preserve">
+    <value>* 자동 정지, 정지 모드 변경 시 PSA 정지</value>
+  </data>
+  <data name="MESSAGE_START_TEMPERATURE_CALIBRATION" xml:space="preserve">
+    <value>온도 켈리브레이션이 시작되었습니다.</value>
+  </data>
+  <data name="MESSAGE_COMPLETE_TEMPERATURE_CALIBRATION" xml:space="preserve">
+    <value>온도 켈리브레이션이 완료되었습니다.</value>
+  </data>
+  <data name="MESSAGE_STOP_TEMPERATURE_CALIBRATION" xml:space="preserve">
+    <value>온도 켈리브레이션이 정지되었습니다.</value>
+  </data>
+  <data name="MESSAGE_START_N2_CALIBRATION" xml:space="preserve">
+    <value>N2 켈리브레이션이 시작되었습니다.</value>
+  </data>
+  <data name="MESSAGE_COMPLETE_N2_CALIBRATION" xml:space="preserve">
+    <value>N2 켈리브레이션이 완료되었습니다.</value>
+  </data>
+  <data name="MESSAGE_STOP_N2_CALIBRATION" xml:space="preserve">
+    <value>N2 켈리브레이션이 정지되었습니다.</value>
+  </data>
+  <data name="MESSAGE_NOTE_OXYGEN_AND_THERMOMETER_CALIBRATION_CONCURRENT_OPERATIONS" xml:space="preserve">
+    <value>주의 : 온도계, 산소계 캘리브레이션은 동시작업은 불가합니다.</value>
+  </data>
+  <data name="MESSAGE_PLEASE_COMPLETE_OR_STOP_BY_AFTER_WORK_ONE_DEVICE" xml:space="preserve">
+    <value>하나의 장치가 완료 또는 정지 후 작업하여 주십시오!</value>
+  </data>
+  <data name="MESSAGE_IS_GETTING_READY_TO_START_THE_CALIBRATION_REMINDING_TIME" xml:space="preserve">
+    <value>캘리브레이션을 시작하려고 준비 중입니다. 남은시간</value>
+  </data>
+  <data name="MESSAGE_INI_FILE_INVALID" xml:space="preserve">
+    <value>잘못된 INI 파일입니다.</value>
+  </data>
+  <data name="MESSAGE_PCB_WAS_NOT_DETECTED_N2_IS_BLOCKED" xml:space="preserve">
+    <value>PCB가 투입되지 않아 질소공급을 중단합니다.</value>
+  </data>
+  <data name="MESSAGE_PCB_WAS_DETECTED_N2_SUPPLY_TO_START" xml:space="preserve">
+    <value>PCB가 투입되어 질소공급을 시작합니다.</value>
+  </data>
+  <data name="MESSAGE_INI_FILE_VERSION_DOES_NOT_MATCH" xml:space="preserve">
+    <value>INI 파일 버전이 일치하지 않습니다.</value>
+  </data>
+  <data name="MESSAGE_SSMC_SERVER_PORT_IS_IN_USE" xml:space="preserve">
+    <value>SSMC서버의 포트가 사용중 입니다.</value>
+  </data>
+  <data name="AL0001" xml:space="preserve">
+    <value>[X008] 비상정지</value>
+  </data>
+  <data name="AL0002" xml:space="preserve">
+    <value>컨베이어 속도 에러</value>
+  </data>
+  <data name="AL0003" xml:space="preserve">
+    <value>[X109] 컨베이어 폭 제한 초과</value>
+  </data>
+  <data name="AL0004" xml:space="preserve">
+    <value>[X309] 안티 컨베이어 폭 제한 초과</value>
+  </data>
+  <data name="AL0005" xml:space="preserve">
+    <value>[X011] 과부하 알람 - 인버터 접점/과부하차단기(OCR) 동작</value>
+  </data>
+  <data name="AL0006" xml:space="preserve">
+    <value>기판 낙하 에러</value>
+  </data>
+  <data name="AL0007" xml:space="preserve">
+    <value>[X006_X002_X004_X015] 기판 정지 에러</value>
+  </data>
+  <data name="AL0008" xml:space="preserve">
+    <value>온도 상한 에러</value>
+  </data>
+  <data name="AL0009" xml:space="preserve">
+    <value>온도 하한 에러</value>
+  </data>
+  <data name="AL0010" xml:space="preserve">
+    <value>온도 센서 에러</value>
+  </data>
+  <data name="AL0011" xml:space="preserve">
+    <value>[X215] 고온 에러</value>
+  </data>
+  <data name="AL0012" xml:space="preserve">
+    <value>[X115] BM/모터 과열 인디케이터 에러</value>
+  </data>
+  <data name="AL0013" xml:space="preserve">
+    <value>[X300] 커버 열림</value>
+  </data>
+  <data name="AL0014" xml:space="preserve">
+    <value>기판 낙하 타임 오버</value>
+  </data>
+  <data name="AL0015" xml:space="preserve">
+    <value>온도 상한 타임 오버</value>
+  </data>
+  <data name="AL0016" xml:space="preserve">
+    <value>[X000] 화재 경보 에러</value>
+  </data>
+  <data name="AL0017" xml:space="preserve">
+    <value>[X208] 질소 압력 낮음</value>
+  </data>
+  <data name="AL0018" xml:space="preserve">
+    <value>[X204] 에어 압력 낮음</value>
+  </data>
+  <data name="AL0019" xml:space="preserve">
+    <value>PPM 에러</value>
+  </data>
+  <data name="AL0020" xml:space="preserve">
+    <value>[X010] 세이프티 컨트롤러 에러</value>
+  </data>
+  <data name="AL0021" xml:space="preserve">
+    <value>[X311] 배기 정지 에러 | [X012 (N70B92SD)] 배기 정지 에러</value>
+  </data>
+  <data name="AL0022" xml:space="preserve">
+    <value>RPPM 스펙 아웃</value>
+  </data>
+  <data name="AL0023" xml:space="preserve">
+    <value>컨베이어 폭 허용 범위 초과</value>
+  </data>
+  <data name="AL0024" xml:space="preserve">
+    <value>RS485 타임 아웃</value>
+  </data>
+  <data name="AL0025" xml:space="preserve">
+    <value>인버터 알람 - 상하한 초과</value>
+  </data>
+  <data name="AL0026" xml:space="preserve">
+    <value>RTPM 스펙 아웃</value>
+  </data>
+  <data name="AL0027" xml:space="preserve">
+    <value>[X205] 플럭스 상한 에러 | 질소 유량 에러 | 칠러 에러</value>
+  </data>
+  <data name="AL0028" xml:space="preserve">
+    <value>온도 상한 경고</value>
+  </data>
+  <data name="AL0029" xml:space="preserve">
+    <value>온도 하한 경고</value>
+  </data>
+  <data name="AL0030" xml:space="preserve">
+    <value>[X012] 체인 오일 하한 에러 | [X204 (N70B92SD)] 질소 차단 에러 (5분 초과)</value>
+  </data>
+  <data name="AL0031" xml:space="preserve">
+    <value>[X205] 정전 에러 | [X304 (N70B92SD)] 질소 공급 에러 (30분 초과)</value>
+  </data>
+  <data name="AL0032" xml:space="preserve">
+    <value>[X510] O2 분석기 유량 에러 (150 L 미만) | 칠러 에러 | [X305 (N70B92SD)] 산소 분석기 고장 (300 mV 미만)</value>
+  </data>
+  <data name="AL0033" xml:space="preserve">
+    <value>모터 정지 에러</value>
+  </data>
+  <data name="AL0034" xml:space="preserve">
+    <value>스캐너 에러</value>
+  </data>
+  <data name="AL0035" xml:space="preserve">
+    <value>[SSMD] No PGM exists</value>
+  </data>
+  <data name="AL0036" xml:space="preserve">
+    <value>[SSMD] ADC Host Error</value>
+  </data>
+  <data name="AL0037" xml:space="preserve">
+    <value>안티 컨베이어 폭 허용 범위 초과</value>
+  </data>
+  <data name="AL0038" xml:space="preserve">
+    <value>안티 컨베이어 폭 제한 초과</value>
+  </data>
+  <data name="AL0039" xml:space="preserve">
+    <value>흡입력 허용 범위 초과</value>
+  </data>
+  <data name="AL0040" xml:space="preserve">
+    <value>[RPMS] COM 에러</value>
+  </data>
+  <data name="AL0041" xml:space="preserve">
+    <value>[RPMS] RPM 에러</value>
+  </data>
+  <data name="AL0042" xml:space="preserve">
+    <value>MES 통신 두절 | [PJ] MES 미응답 에러</value>
+  </data>
+  <data name="AL0043" xml:space="preserve">
+    <value>1L Barcode Error | RTPM 통신 두절 | [PJ] 바코드 에러</value>
+  </data>
+  <data name="AL0044" xml:space="preserve">
+    <value>2L Barcode Erro | FMS 온도 에러</value>
+  </data>
+  <data name="AL0045" xml:space="preserve">
+    <value>3L Barcode Error</value>
+  </data>
+  <data name="AL0046" xml:space="preserve">
+    <value>4L Barcode Error</value>
+  </data>
+  <data name="AL0047" xml:space="preserve">
+    <value>1L Scanner Error</value>
+  </data>
+  <data name="AL0048" xml:space="preserve">
+    <value>2L Scanner Error</value>
+  </data>
+  <data name="AL0049" xml:space="preserve">
+    <value>3L Scanner Error</value>
+  </data>
+  <data name="AL0050" xml:space="preserve">
+    <value>4L Scanner Error</value>
+  </data>
+  <data name="MESSAGE_OPERATOR_01" xml:space="preserve">
+    <value>블로워 모터가 체크 해제되어 있습니다. 블로워 모터를 체크해야 히터 사용이 가능합니다.</value>
+  </data>
+  <data name="MESSAGE_OPERATOR_02" xml:space="preserve">
+    <value>블로워 모터가 체크 해제되어, 히터 사용이 제한됩니다.</value>
+  </data>
+  <data name="M1000" xml:space="preserve">
+    <value>생산이 아직 완료되지 않았습니다. 잠시만 기다려주십시요.</value>
+  </data>
+  <data name="MOBIS_MENU" xml:space="preserve">
+    <value>현대모비스</value>
+  </data>
+  <data name="MOBIS_SETTING" xml:space="preserve">
+    <value>설정 보기</value>
+  </data>
+  <data name="MOBIS_LOG" xml:space="preserve">
+    <value>로그 보기</value>
+  </data>
+  <data name="MOBIS_EFFICIENCY" xml:space="preserve">
+    <value>히터 효율 보기</value>
+  </data>
+  <data name="AutoStopDisable" xml:space="preserve">
+    <value>제품 생산 중이므로 생산 완료 후 자동 운전으로 변경이 가능합니다.</value>
+  </data>
+  <data name="SleepModeInterval" xml:space="preserve">
+    <value>지연 시간 (시:분:초)</value>
+  </data>
+  <data name="SleepModeAutoExe" xml:space="preserve">
+    <value>자동 실행 여부</value>
+  </data>
+  <data name="SleepModeLv1" xml:space="preserve">
+    <value>슬립 모드 Lv 1</value>
+  </data>
+  <data name="SleepModeLv2" xml:space="preserve">
+    <value>슬립 모드 Lv 2</value>
+  </data>
+  <data name="WakeupMode" xml:space="preserve">
+    <value>웨이크업 모드</value>
+  </data>
+  <data name="SleepMode" xml:space="preserve">
+    <value>슬립모드</value>
+  </data>
+  <data name="SleepModeEnabled" xml:space="preserve">
+    <value>슬립 모드 활성화</value>
+  </data>
+  <data name="UseMonitoringOfFmsCirculationTemperature" xml:space="preserve">
+    <value>FMS 순환 온도 모니터링 사용</value>
+  </data>
+  <data name="EnabledFlashingUI" xml:space="preserve">
+    <value>안정화 시 UI 점등 기능 활성화</value>
+  </data>
+  <data name="Enabled display out of range" xml:space="preserve">
+    <value>상/하한 범위 벗어남 표시 기능 활성화</value>
+  </data>
+  <data name="EnableDisplay_TC" xml:space="preserve">
+    <value>온도 안정화 상태 표시 사용</value>
+  </data>
+  <data name="EnableDisplay_SMEMA" xml:space="preserve">
+    <value>스메마 상태 표시 사용</value>
+  </data>
+  <data name="EnableDisplay_N2" xml:space="preserve">
+    <value>질소 안정화 상태 표시 사용</value>
+  </data>
+  <data name="RPMS_chkHideUI" xml:space="preserve">
+    <value>UI 숨기기</value>
+  </data>
+  <data name="ChkUseRPMS" xml:space="preserve">
+    <value>RPMS 사용</value>
+  </data>
+  <data name="RPMS_Tab" xml:space="preserve">
+    <value>RPMS 모니터</value>
+  </data>
+  <data name="RPMS_Sets" xml:space="preserve">
+    <value>설정값</value>
+  </data>
+  <data name="RPMS_Ucls" xml:space="preserve">
+    <value>상한값 (rpm)</value>
+  </data>
+  <data name="RPMS_Lcls" xml:space="preserve">
+    <value>하한값 (rpm)</value>
+  </data>
+  <data name="RPMS_enableCoolMotors" xml:space="preserve">
+    <value>쿨링 모터 사용</value>
+  </data>
+  <data name="RPMS_HideValues" xml:space="preserve">
+    <value>값 숨기기</value>
+  </data>
+  <data name="RPMS_ChkUseBot" xml:space="preserve">
+    <value>하부 사용</value>
+  </data>
+  <data name="EnableHoMonitor" xml:space="preserve">
+    <value>히터 출력 모니터 사용</value>
+  </data>
+  <data name="HOMonitorOption" xml:space="preserve">
+    <value>HO 모니터 옵션</value>
+  </data>
+  <data name="HOMonitor" xml:space="preserve">
+    <value>HO 모니터</value>
+  </data>
+  <data name="AutoCleanMode" xml:space="preserve">
+    <value>클리닝</value>
+  </data>
+  <data name="TabAutoClean" xml:space="preserve">
+    <value>자동세척</value>
+  </data>
+  <data name="AcmLblOption" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="AcmLblUptime" xml:space="preserve">
+    <value>자동 세적 가능 시간 (시:분:초)</value>
+  </data>
+  <data name="MessageBox_AcmSetAgain" xml:space="preserve">
+    <value>설정이 잘못 되었습니다. 재설정해주십시요.</value>
+  </data>
+  <data name="AcmGrpModeAfterCleaning" xml:space="preserve">
+    <value>세정 후 모드</value>
+  </data>
+  <data name="AcmRdoChangeAutoStopMode" xml:space="preserve">
+    <value>자동 정지 모드로 변경</value>
+  </data>
+  <data name="AcmRdoChangeAutoRunMode" xml:space="preserve">
+    <value>자동 운전 모드로 변경</value>
+  </data>
+  <data name="AcmRdoChangeManualRunMode" xml:space="preserve">
+    <value>수동 운전 모드로 변경</value>
+  </data>
+  <data name="LblDistancePerRotation" xml:space="preserve">
+    <value>엔코더 이동 거리</value>
+  </data>
+  <data name="LblPulsePerRotation" xml:space="preserve">
+    <value>엔코더 펄스 수</value>
+  </data>
+  <data name="LblConveyorLength" xml:space="preserve">
+    <value>컨베이어 길이</value>
+  </data>
+  <data name="AL51" xml:space="preserve">
+    <value>[X900] 커버 쿨링팬 과열 에러</value>
+  </data>
+  <data name="AL52" xml:space="preserve">
+    <value>[X313] 도어 오픈 에러</value>
+  </data>
+  <data name="AL53" xml:space="preserve">
+    <value>온도 안정화 지연 에러</value>
+  </data>
+  <data name="AL54" xml:space="preserve">
+    <value>[X1106_X1107 (TRN3A124S)] 입출구 배기 모터 동작 에러</value>
+  </data>
+  <data name="AL55" xml:space="preserve">
+    <value>[X1006(삼성전자 무선/삼성전자VD)] HEATER 과전류 (OCR) 알람</value>
+  </data>
+  <data name="AL56" xml:space="preserve">
+    <value>[X100] 변압기 과열 에러</value>
+  </data>
+  <data name="AL57" xml:space="preserve">
+    <value>[X315 (삼성전자 무선)] UISYS Error</value>
+  </data>
+  <data name="AL58" xml:space="preserve">
+    <value>[X1200] 핸드 벨브 압력 에러</value>
+  </data>
+  <data name="AL59" xml:space="preserve">
+    <value>파멕스 쿨링 버퍼 통신 에러</value>
+  </data>
+  <data name="AL60" xml:space="preserve">
+    <value>통신 에러 : PLC 2</value>
+  </data>
+  <data name="AL61" xml:space="preserve">
+    <value>통신 에러 : 배기 덕트 제어 용 스텝 모터</value>
+  </data>
+  <data name="AL62" xml:space="preserve">
+    <value>MES 알람 발생</value>
+  </data>
+  <data name="AL63" xml:space="preserve">
+    <value>SMC 유량 컨트롤러 에러</value>
+  </data>
+  <data name="AL64" xml:space="preserve">
+    <value>질소 유량계 에러</value>
+  </data>
+  <data name="AL65" xml:space="preserve">
+    <value>레귤레이터 압력 에러</value>
+  </data>
+  <data name="AL66" xml:space="preserve">
+    <value>배기 덕트 압력 에러</value>
+  </data>
+  <data name="btnTurnOffTowerLampInManualMode1" xml:space="preserve">
+    <value>램프 OFF</value>
+  </data>
+  <data name="chkUseTurningOffTowerLampInManualMode" xml:space="preserve">
+    <value>수동 모드에서 타워 램프 끄기 사용</value>
+  </data>
+  <data name="btnTurnOffTowerLampInManualModeClickMessage1" xml:space="preserve">
+    <value>타워 램프를 끄시겠습니까?</value>
+  </data>
+  <data name="btnTurnOffTowerLampInManualModeClickMessage2" xml:space="preserve">
+    <value>타워 램프를 켜시겠습니까?</value>
+  </data>
+  <data name="btnTurnOffTowerLampInManualMode2" xml:space="preserve">
+    <value>램프 ON</value>
+  </data>
+  <data name="FTD_MenuShowSettings" xml:space="preserve">
+    <value>FMS 모니터</value>
+  </data>
+  <data name="FMSTemperatureMonitorSettingDialog" xml:space="preserve">
+    <value>FMS 온도 모니터링 설정</value>
+  </data>
+  <data name="LblFmsTemperatureUpLoAlarmSetting" xml:space="preserve">
+    <value>상하한 설정</value>
+  </data>
+  <data name="GrpUpperLimit" xml:space="preserve">
+    <value>상한(초과 시 알람 발생)</value>
+  </data>
+  <data name="GrpLowerLimit" xml:space="preserve">
+    <value>하한(미만 시 알람 발생)</value>
+  </data>
+  <data name="FmsTmpMntSettingOkConfirm" xml:space="preserve">
+    <value>적용하시겠습니까?</value>
+  </data>
+  <data name="LblSensorCount" xml:space="preserve">
+    <value>센서수</value>
+  </data>
+  <data name="LblExitZone" xml:space="preserve">
+    <value>출구존</value>
+  </data>
+  <data name="TmpWarnExit" xml:space="preserve">
+    <value>출구</value>
+  </data>
+  <data name="AutoClean" xml:space="preserve">
+    <value>자동 세정</value>
+  </data>
+  <data name="AutoCleanSettings" xml:space="preserve">
+    <value>자동 세정 설정</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>적용</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="WouldYouLikeToApply" xml:space="preserve">
+    <value>적용하시겠습니까?</value>
+  </data>
+  <data name="minutes" xml:space="preserve">
+    <value>분</value>
+  </data>
+  <data name="seconds" xml:space="preserve">
+    <value>초</value>
+  </data>
+  <data name="hours" xml:space="preserve">
+    <value>시</value>
+  </data>
+  <data name="ThisFileDoesNotExist" xml:space="preserve">
+    <value>이 파일은 존재하지 않습니다.</value>
+  </data>
+  <data name="RecipeChangeFailed" xml:space="preserve">
+    <value>레시피 변경 실패</value>
+  </data>
+  <data name="AutoCleaning" xml:space="preserve">
+    <value>자동 세정</value>
+  </data>
+  <data name="UseEntry" xml:space="preserve">
+    <value>입구존 사용</value>
+  </data>
+  <data name="UseExit" xml:space="preserve">
+    <value>출구존 사용</value>
+  </data>
+  <data name="WeeklyTimer01" xml:space="preserve">
+    <value>[주간타이머 시작 (1)] 마지막 정보로 로그인했습니다.</value>
+  </data>
+  <data name="WeeklyTimer02" xml:space="preserve">
+    <value>[주간타이머 시작 (2)] 장비를 [수동모드]로 변경했습니다.</value>
+  </data>
+  <data name="WeeklyTimer03" xml:space="preserve">
+    <value>[주간타이머 시작 (3)] 마지막 레시피로 변경했습니다.</value>
+  </data>
+  <data name="WeeklyTimer04" xml:space="preserve">
+    <value>[주간타이머 시작 (4)] 장비를 [자동모드]로 변경했습니다.</value>
+  </data>
+  <data name="UseEcMonitor" xml:space="preserve">
+    <value>EC 모니터 사용</value>
+  </data>
+  <data name="EcMonitor" xml:space="preserve">
+    <value>EC 모니터</value>
+  </data>
+  <data name="EcMonitorOption" xml:space="preserve">
+    <value>EC 모니터 옵션</value>
+  </data>
+  <data name="LblLogInterval" xml:space="preserve">
+    <value>로그 주기 (초)</value>
+  </data>
+  <data name="ChkEnabledPlc2" xml:space="preserve">
+    <value>PLC 2 사용</value>
+  </data>
+  <data name="ChkEnabledFlowrateMonitor" xml:space="preserve">
+    <value>질소 유량계 모니터 사용</value>
+  </data>
+  <data name="ChkEnabledDuctMonitor" xml:space="preserve">
+    <value>배기 덕트 모니터 사용</value>
+  </data>
+  <data name="ChkEnabledRegulatorMonitor" xml:space="preserve">
+    <value>레귤레이터 모니터 사용</value>
+  </data>
+  <data name="ThereIsNoID" xml:space="preserve">
+    <value>등록된 매니저 ID가 없습니다. 등록 후 재시도해주시기 바랍니다.</value>
+  </data>
+  <data name="Error01" xml:space="preserve">
+    <value>1레인이 제품이 생산 중 입니다. 컨베이어 폭 설정을 적용하지 않습니다.</value>
+  </data>
+  <data name="Error02" xml:space="preserve">
+    <value>2레인이 제품이 생산 중 입니다. 컨베이어 폭 설정을 적용하지 않습니다.</value>
+  </data>
+  <data name="Error03" xml:space="preserve">
+    <value>1레인이 제품이 생산 중 입니다. 안티 컨베이어 폭 설정을 적용하지 않습니다.</value>
+  </data>
+  <data name="Error04" xml:space="preserve">
+    <value>2레인이 제품이 생산 중 입니다. 안티 컨베이어 폭 설정을 적용하지 않습니다.</value>
+  </data>
+  <data name="LblTemperatureStabilizationDelayCheckTime" xml:space="preserve">
+    <value>온도 안정화 지연 알람 시간</value>
+  </data>
+  <data name="EmergencyForm_Title1" xml:space="preserve">
+    <value>비상 정지</value>
+  </data>
+  <data name="EmergencyForm_Title2" xml:space="preserve">
+    <value>경고</value>
+  </data>
+  <data name="EmergencyForm_Title3" xml:space="preserve">
+    <value>비상 정지 상황</value>
+  </data>
+  <data name="WarningForm_Title1" xml:space="preserve">
+    <value>LOTO Key S/W 작동</value>
+  </data>
+  <data name="WarningForm_Title2" xml:space="preserve">
+    <value>조작 금지</value>
+  </data>
+  <data name="WarningForm_Title3" xml:space="preserve">
+    <value>비정상작업중</value>
+  </data>
+  <data name="CoverOpen" xml:space="preserve">
+    <value>커버 열림</value>
+  </data>
+  <data name="CoverOpenSituation" xml:space="preserve">
+    <value>커버 열림 상황</value>
+  </data>
+  <data name="UseConfirmationMessage" xml:space="preserve">
+    <value>확인 메시지 사용</value>
+  </data>
+  <data name="STABILIZATION_TIME" xml:space="preserve">
+    <value>안정화 시간</value>
+  </data>
+  <data name="MESSAGE_HEATER_POWER_TIME_OUT_ALARM" xml:space="preserve">
+    <value>히터 타임 아웃 알람</value>
+  </data>
+  <data name="STD_TSM_DLL_ERROR" xml:space="preserve">
+    <value>바코드 스캐너 모듈 초기화 중 오류가 발생했습니다.
+PC를 재부팅한 후 다시 실행해 주십시오.
+문제가 계속 발생하면 관리자에게 문의하십시오.</value>
+  </data>
+  <data name="STOP" xml:space="preserve">
+    <value>정지</value>
+  </data>
+  <data name="PleaseSetTheN2Supply" xml:space="preserve">
+    <value>질소 공급을 설정해주세요.</value>
+  </data>
+  <data name="O2AnalyzerSupply" xml:space="preserve">
+    <value>공급 순도</value>
+  </data>
+  <data name="O2AnalyzerReflow" xml:space="preserve">
+    <value>리플로우</value>
+  </data>
+  <data name="O2Analyzer" xml:space="preserve">
+    <value>O2 분석기</value>
+  </data>
+  <data name="N2FlowRate" xml:space="preserve">
+    <value>N2 유량</value>
+  </data>
+  <data name="FrontCurtainZone" xml:space="preserve">
+    <value>입구 커튼존</value>
+  </data>
+  <data name="ExitCurtainZone" xml:space="preserve">
+    <value>출구 커튼존</value>
+  </data>
+  <data name="CYCLE_TIME_AUTO" xml:space="preserve">
+    <value>입출구 사이클 타임</value>
+  </data>
+  <data name="AutoStartInProgress" xml:space="preserve">
+    <value>자동 시작이 진행 중입니다.</value>
+  </data>
+  <data name="AUTO" xml:space="preserve">
+    <value>자동</value>
+  </data>
+  <data name="N2Pressure" xml:space="preserve">
+    <value>N2 압력</value>
+  </data>
+  <data name="Enery_Sleep_Mode_Title" xml:space="preserve">
+    <value>에너지 효율을 선택해 주세요.</value>
+  </data>
+  <data name="Energy_Sleep_Run_Message" xml:space="preserve">
+    <value>에너지 세이브 모드를 시작 하시겠습니까?</value>
+  </data>
+  <data name="Is_N2Mode_Message" xml:space="preserve">
+    <value>N2 모드가 아닙니다.</value>
+  </data>
+  <data name="Energy_SaveMode_Modifiy_Text" xml:space="preserve">
+    <value>변경</value>
+  </data>
+  <data name="Energy_SaveMode_Password_Text" xml:space="preserve">
+    <value>비밀번호</value>
+  </data>
+  <data name="PasswordIncorrect" xml:space="preserve">
+    <value>비밀번호가 일치하지 않습니다.</value>
+  </data>
+  <data name="NotConnectedToMES" xml:space="preserve">
+    <value>MES에 연결되지않았습니다</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2_MODE_NAME" xml:space="preserve">
+    <value>질소모드 이름</value>
+  </data>
+  <data name="MPSA_MENU_CONNECTION_SETTINGS" xml:space="preserve">
+    <value>연결 설정</value>
+  </data>
+  <data name="MPSA_PASSWORD" xml:space="preserve">
+    <value>비밀번호</value>
+  </data>
+  <data name="MPSA_PASSWORD_INCORRECT" xml:space="preserve">
+    <value>비밀번호가 일치하지 않습니다.</value>
+  </data>
+  <data name="MPSA_MENU_LOG" xml:space="preserve">
+    <value>로그</value>
+  </data>
+  <data name="MPSA_TANK_VALVE" xml:space="preserve">
+    <value>(M)PSA 탱크 밸브</value>
+  </data>
+  <data name="MPSA_SETUP" xml:space="preserve">
+    <value>(M)PSA 설정</value>
+  </data>
+  <data name="MPSA_SET_TIME" xml:space="preserve">
+    <value>시간 설정</value>
+  </data>
+  <data name="MPSA_SWING_TIME" xml:space="preserve">
+    <value>스윙 시간</value>
+  </data>
+  <data name="MPSA_VENT_TIME" xml:space="preserve">
+    <value>배기 시간</value>
+  </data>
+  <data name="MPSA_AUTO_CALCULATE_VENT" xml:space="preserve">
+    <value>Vent Time 자동 계산</value>
+  </data>
+  <data name="MPSA_VENT_DELAY_TIME" xml:space="preserve">
+    <value>배기 지연 시간</value>
+  </data>
+  <data name="MPSA_EQ_TIME" xml:space="preserve">
+    <value>EQ 시간</value>
+  </data>
+  <data name="MPSA_SWING_DELAY_TIME" xml:space="preserve">
+    <value>스윙 지연 시간</value>
+  </data>
+  <data name="MPSA_CHECKING_STATUS" xml:space="preserve">
+    <value>(M)PSA 상태 확인 중...</value>
+  </data>
+  <data name="MPSA_PROCESSING" xml:space="preserve">
+    <value>(M)PSA 처리 중...</value>
+  </data>
+  <data name="MPSA_CONNECTION_SETTINGS_TITLE" xml:space="preserve">
+    <value>(M)PSA 연결 설정</value>
+  </data>
+  <data name="MPSA_CONNECTION_LOG_INTERVAL" xml:space="preserve">
+    <value>연결 설정 / 로그 기록 인터벌</value>
+  </data>
+  <data name="MPSA_CONNECTION" xml:space="preserve">
+    <value>연결 방식</value>
+  </data>
+  <data name="MPSA_PORT_NAME" xml:space="preserve">
+    <value>포트 이름</value>
+  </data>
+  <data name="MPSA_REFRESH" xml:space="preserve">
+    <value>새로고침</value>
+  </data>
+  <data name="MPSA_CONNECT" xml:space="preserve">
+    <value>연결 확인</value>
+  </data>
+  <data name="MPSA_ENABLE_LOG" xml:space="preserve">
+    <value>로그 기록 사용</value>
+  </data>
+  <data name="MPSA_AUTORUN_PROMPT" xml:space="preserve">
+    <value>자동운전 진입 전 (M)PSA 설정 확인 메시지 표시</value>
+  </data>
+  <data name="MPSA_LOG_INTERVAL" xml:space="preserve">
+    <value>로그 기록 인터벌</value>
+  </data>
+  <data name="MPSA_SECONDS" xml:space="preserve">
+    <value>초</value>
+  </data>
+  <data name="MPSA_DIRECT_COM" xml:space="preserve">
+    <value>COM 포트 직접 연결</value>
+  </data>
+  <data name="MPSA_TCP_CONVERTER" xml:space="preserve">
+    <value>TCP 연결 (C# 변환 프로그램을 통한 연결)</value>
+  </data>
+  <data name="MPSA_NO_COM" xml:space="preserve">
+    <value>연결된 COM 포트가 없습니다. TCP 연결을 사용하거나 포트 연결 후 새로고침을 누르십시오.</value>
+  </data>
+  <data name="MPSA_SAVED_COM_RETAINED" xml:space="preserve">
+    <value>저장된 COM 포트를 기억했습니다. 현재 PC에서 보이지 않으면 연결 후 새로고침을 누르십시오.</value>
+  </data>
+  <data name="MPSA_DIRECT_COM_DESCRIPTION" xml:space="preserve">
+    <value>COM 포트 직접 연결: 저장된 포트를 우선 사용하고, 포트 점유 시 TCP 연결로 자동 전환합니다.</value>
+  </data>
+  <data name="MPSA_TCP_DESCRIPTION" xml:space="preserve">
+    <value>TCP 연결: C# 변환 프로그램을 우선 사용하고, TCP 끊김 시 저장된 COM 포트로 자동 전환합니다.</value>
+  </data>
+  <data name="MPSA_CHECKING_CONNECTION" xml:space="preserve">
+    <value>(M)PSA 연결 확인 중...</value>
+  </data>
+  <data name="MPSA_LOG_TITLE" xml:space="preserve">
+    <value>(M)PSA 로그</value>
+  </data>
+  <data name="MPSA_MENU_FILE" xml:space="preserve">
+    <value>파일(&amp;F)</value>
+  </data>
+  <data name="MPSA_MENU_OPEN" xml:space="preserve">
+    <value>열기...(&amp;O)</value>
+  </data>
+  <data name="MPSA_MENU_CLOSE" xml:space="preserve">
+    <value>닫기(&amp;C)</value>
+  </data>
+  <data name="MPSA_COLUMN_TIME" xml:space="preserve">
+    <value>시간</value>
+  </data>
+  <data name="MPSA_COLUMN_SWING" xml:space="preserve">
+    <value>스윙</value>
+  </data>
+  <data name="MPSA_COLUMN_VENT" xml:space="preserve">
+    <value>배기</value>
+  </data>
+  <data name="MPSA_COLUMN_VENT_DELAY" xml:space="preserve">
+    <value>배기 지연</value>
+  </data>
+  <data name="MPSA_COLUMN_EQ" xml:space="preserve">
+    <value>EQ</value>
+  </data>
+  <data name="MPSA_COLUMN_SWING_DELAY" xml:space="preserve">
+    <value>스윙 지연</value>
+  </data>
+  <data name="MPSA_COLUMN_N2_PRESSURE" xml:space="preserve">
+    <value>N2 압력</value>
+  </data>
+  <data name="MPSA_COLUMN_AIR_PRESSURE" xml:space="preserve">
+    <value>AIR 압력</value>
+  </data>
+  <data name="MPSA_COLUMN_N2_FLOW" xml:space="preserve">
+    <value>N2 유량</value>
+  </data>
+  <data name="MPSA_LOG_FILTER" xml:space="preserve">
+    <value>(M)PSA 로그 파일 (*.log)|*.log|모든 파일 (*.*)|*.*</value>
+  </data>
+  <data name="MPSA_LOG_OPEN_ERROR" xml:space="preserve">
+    <value>로그 파일을 열 수 없습니다.</value>
+  </data>
+  <data name="MPSA_RUNNING" xml:space="preserve">
+    <value>(M)PSA 작업 중...</value>
+  </data>
+  <data name="MPSA_WAIT_COMPLETE" xml:space="preserve">
+    <value>작업이 완료될 때까지 잠시 기다려 주십시오.</value>
+  </data>
+  <data name="MPSA_STATUS_DISCONNECTED" xml:space="preserve">
+    <value>(M)PSA [연결 안 됨]</value>
+  </data>
+  <data name="MPSA_STATUS_CONNECTED" xml:space="preserve">
+    <value>(M)PSA [연결됨]</value>
+  </data>
+  <data name="MPSA_STATUS_CONNECTING" xml:space="preserve">
+    <value>(M)PSA [연결 중...]</value>
+  </data>
+  <data name="MPSA_STATUS_SENDING" xml:space="preserve">
+    <value>(M)PSA [전송 중...]</value>
+  </data>
+  <data name="MPSA_STATUS_AUTO" xml:space="preserve">
+    <value>(M)PSA [자동]</value>
+  </data>
+  <data name="MPSA_STATUS_STANDBY" xml:space="preserve">
+    <value>(M)PSA [대기]</value>
+  </data>
+  <data name="MPSA_STATUS_REFLOW" xml:space="preserve">
+    <value>(M)PSA [리플로우]</value>
+  </data>
+  <data name="MPSA_TOOLTIP_CONNECTED_PREFIX" xml:space="preserve">
+    <value>(M)PSA 연결 성공 / </value>
+  </data>
+  <data name="MPSA_TOOLTIP_SENDING_PREFIX" xml:space="preserve">
+    <value>(M)PSA 설정 전송 중 / </value>
+  </data>
+  <data name="MPSA_TOOLTIP_DISCONNECTED_PREFIX" xml:space="preserve">
+    <value>(M)PSA 미연결 또는 전송 실패 / </value>
+  </data>
+  <data name="MPSA_STATUS_READ_FAILED" xml:space="preserve">
+    <value>(M)PSA 상태를 읽을 수 없습니다.
+장비 전원, PSA C# 앱, TCP/COM 연결 상태를 확인하십시오.
+
+</value>
+  </data>
+  <data name="MPSA_SEND_STATUS_QUESTION" xml:space="preserve">
+    <value>현재 Moving PSA가 Auto 제어 상태가 아닙니다.
+Moving PSA 상태 명령을 함께 전송하시겠습니까?</value>
+  </data>
+  <data name="MPSA_SENDING_SETTINGS" xml:space="preserve">
+    <value>(M)PSA 설정 전송 중...</value>
+  </data>
+  <data name="MPSA_SEND_SETTINGS_FAILED" xml:space="preserve">
+    <value>(M)PSA 설정 전송이 실패했습니다.
+
+</value>
+  </data>
+  <data name="MPSA_AUTORUN_DISCONNECTED_PROMPT" xml:space="preserve">
+    <value>(M)PSA 옵션이 사용 중이지만 현재 상태가 연결 안 됨입니다.
+자동운전 진입 전에 (M)PSA 연결/설정을 확인하시겠습니까?
+
+</value>
+  </data>
+  <data name="MPSA_CONNECTION_CHECK_TITLE" xml:space="preserve">
+    <value>(M)PSA 연결 확인</value>
+  </data>
+  <data name="UseRtsmConnectAlarmTimer" xml:space="preserve">
+    <value>RTSM 연결 알람 타이머 사용</value>
+  </data>
+  <data name="UseRppmConnectAlarmTimer" xml:space="preserve">
+    <value>RPPM 연결 알람 타이머 사용</value>
+  </data>
+  <data name="UseRtpmConnectAlarmTimer" xml:space="preserve">
+    <value>RTPM 연결 알람 타이머 사용</value>
+  </data>
+  <data name="ALARM_GUIDE_ACTION" xml:space="preserve">
+    <value>조치 방법</value>
+  </data>
+  <data name="ALARM_GUIDE_ACTIVE_LIST" xml:space="preserve">
+    <value>알람 목록</value>
+  </data>
+  <data name="ALARM_GUIDE_BUTTON" xml:space="preserve">
+    <value>알람 정보</value>
+  </data>
+  <data name="ALARM_GUIDE_CAUSE" xml:space="preserve">
+    <value>발생 원인</value>
+  </data>
+  <data name="ALARM_GUIDE_CLOSE" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="ALARM_GUIDE_CLOSE_CONFIRM" xml:space="preserve">
+    <value>수정한 내용을 저장하지 않고 닫으시겠습니까?</value>
+  </data>
+  <data name="ALARM_GUIDE_LIBRARY_TITLE" xml:space="preserve">
+    <value>알람 원인 및 조치 수정</value>
+  </data>
+  <data name="ALARM_GUIDE_MESSAGE" xml:space="preserve">
+    <value>알람 내용</value>
+  </data>
+  <data name="ALARM_GUIDE_NOT_REGISTERED" xml:space="preserve">
+    <value>등록된 원인 및 조치 내용이 없습니다.</value>
+  </data>
+  <data name="ALARM_GUIDE_NO_ACTIVE_ALARM" xml:space="preserve">
+    <value>현재 발생한 알람이 없습니다.</value>
+  </data>
+  <data name="ALARM_GUIDE_RESET" xml:space="preserve">
+    <value>기본값</value>
+  </data>
+  <data name="ALARM_GUIDE_SAVE" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="ALARM_GUIDE_SAVE_COMPLETE" xml:space="preserve">
+    <value>원인 및 조치 내용이 저장되었습니다.</value>
+  </data>
+  <data name="ALARM_GUIDE_SELECT_ALARM" xml:space="preserve">
+    <value>확인할 알람을 선택하십시오.</value>
+  </data>
+  <data name="ALARM_GUIDE_TITLE" xml:space="preserve">
+    <value>알람 원인 및 조치</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_ERROR_CAUSE" xml:space="preserve">
+    <value>PLC와의 통신이 끊기면 발생합니다.</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_ERROR_ACTION" xml:space="preserve">
+    <value>PC의 시리얼 포트 연결 상태와 PLC 통신 상태를 점검합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_001" xml:space="preserve">
+    <value>비상정지 스위치를 누르면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_001" xml:space="preserve">
+    <value>비상정지 스위치를 해제합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_002" xml:space="preserve">
+    <value>컨베이어 속도가 설정 범위를 벗어나면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_002" xml:space="preserve">
+    <value>1. 컨베이어 속도 설정 범위를 확인합니다.
+2. 기구적인 부하가 발생하는지 확인합니다.
+3. 모터의 동작 상태를 확인합니다.
+4. 출력 신호(Y406)를 확인합니다.
+5. 기어 사이에 이물질이 있는지 확인합니다.
+6. 엔코더의 고장 여부를 확인합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_003" xml:space="preserve">
+    <value>폭 리미트 센서가 감지되면 발생합니다.
+자동 폭 변경 시간이 5분을 초과하면 발생합니다.
+자동 폭 변경 중 생산 중인 제품이 존재하면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_003" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_004" xml:space="preserve">
+    <value>안티 컨베이어가 폭 리미트 센서에 감지되면 발생합니다.
+안티 컨베이어의 폭 변경 시간이 5분을 초과하면 발생합니다.
+안티 컨베이어 폭 변경 중 생산 중인 제품이 존재하면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_004" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_005" xml:space="preserve">
+    <value>인버터 이상 접점 또는 과부하 차단기(OCR)의 동작 신호가 감지되면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_005" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_006" xml:space="preserve">
+    <value>기판이 입구 센서에 감지된 후 일정 시간 이내에 출구 센서에 감지되지 않으면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_006" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_007" xml:space="preserve">
+    <value>출구 센서가 설정 시간을 초과하여 계속 감지되면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_007" xml:space="preserve">
+    <value>출구 센서 위치에서 기판을 제거한 후 알람을 리셋합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_008" xml:space="preserve">
+    <value>현재 온도가 설정된 상한 범위보다 높으면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_008" xml:space="preserve">
+    <value>온도 상한 설정 범위를 확인합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_009" xml:space="preserve">
+    <value>현재 온도가 설정된 하한 범위보다 낮으면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_009" xml:space="preserve">
+    <value>온도 하한 설정 범위를 확인합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_010" xml:space="preserve">
+    <value>CA 온도 센서에 이상이 발생하면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_010" xml:space="preserve">
+    <value>CA 온도 센서의 연결 상태를 확인하고, 센서 고장 시 교체합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_011" xml:space="preserve">
+    <value>히터 온도가 390℃ 이상으로 측정되면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_011" xml:space="preserve">
+    <value>히터와 온도 측정 상태를 점검합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_012" xml:space="preserve">
+    <value>모터 과열 신호가 감지되면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_012" xml:space="preserve">
+    <value>모터의 과열 여부와 동작 상태를 점검합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_013" xml:space="preserve">
+    <value>히터가 가동 중일 때 오븐 커버가 열리면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_013" xml:space="preserve">
+    <value>오븐 커버를 닫고 커버 감지 센서 상태를 확인합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_014" xml:space="preserve">
+    <value>기판 낙하 에러가 발생한 상태로 설정 시간이 초과되어 히터가 강제로 정지되면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_014" xml:space="preserve">
+    <value>장비 내부의 기판 낙하 여부와 컨베이어 이송 상태를 점검합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_015" xml:space="preserve">
+    <value>온도 상한 에러가 발생한 상태로 설정 시간이 초과되어 히터가 강제로 정지되면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_015" xml:space="preserve">
+    <value>히터 상태와 온도 상한 설정 범위를 점검합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_016" xml:space="preserve">
+    <value>화재감지기에서 화재 감지 신호가 입력되면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_016" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_017" xml:space="preserve">
+    <value>외부에서 공급되는 질소 압력이 설정값보다 낮으면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_017" xml:space="preserve">
+    <value>질소 공급 압력과 질소 공급 배관 상태를 점검합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_018" xml:space="preserve">
+    <value>외부에서 공급되는 에어 압력이 설정값보다 낮으면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_018" xml:space="preserve">
+    <value>에어 공급 압력과 에어 공급 배관 상태를 점검합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_019" xml:space="preserve">
+    <value>산소 농도가 설정된 허용 범위를 벗어나면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_019" xml:space="preserve">
+    <value>산소 농도 허용 범위와 질소 공급량을 점검합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_020" xml:space="preserve">
+    <value>세이프티 컨트롤러에서 이상 감지 신호가 입력되면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_020" xml:space="preserve">
+    <value>1. 부저를 정지합니다.
+2. 비상정지 버튼 상태를 점검합니다.
+3. 오븐 커버 열림 감지 센서를 점검합니다.
+4. 히터 과열 감지 센서를 점검합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_021" xml:space="preserve">
+    <value>배기 팬 또는 냉각 팬의 정지 신호가 감지되면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_021" xml:space="preserve">
+    <value>배기 팬과 냉각 팬의 동작 상태를 점검합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_022" xml:space="preserve">
+    <value>RPPM 측정값이 설정된 규격 범위를 벗어나면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_022" xml:space="preserve">
+    <value>산소 농도와 RPPM 설정 범위를 점검합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_023" xml:space="preserve">
+    <value>현재 컨베이어 폭이 설정된 허용 범위를 벗어나면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_023" xml:space="preserve">
+    <value>컨베이어 폭 설정 범위를 확인한 후 폭 변경을 다시 실행합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_024" xml:space="preserve">
+    <value>RS485 통신 응답이 설정 시간 이내에 수신되지 않으면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_024" xml:space="preserve">
+    <value>RS485 통신 배선, 통신 설정 및 연결 장치의 동작 상태를 점검합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_025" xml:space="preserve">
+    <value>인버터 동작값이 설정된 허용 범위를 벗어나면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_025" xml:space="preserve">
+    <value>인버터의 설정 범위와 현재 동작값을 확인합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_026" xml:space="preserve">
+    <value>RTPM 측정값이 설정된 규격 범위를 벗어나면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_026" xml:space="preserve">
+    <value>RTPM 측정값이 SPEC IN 범위로 복귀하면 알람이 해제됩니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_027" xml:space="preserve">
+    <value>FMS Flux 근접 센서가 감지된 상태로 설정 시간이 지나면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_027" xml:space="preserve">
+    <value>FMS Drain Box를 분리한 후 내부를 청소합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_028" xml:space="preserve">
+    <value>현재 온도가 설정된 경고 상한값을 초과하면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_028" xml:space="preserve">
+    <value>온도 경고 상한 설정값과 현재 온도를 확인합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_029" xml:space="preserve">
+    <value>현재 온도가 설정된 경고 하한값보다 낮으면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_029" xml:space="preserve">
+    <value>온도 경고 하한 설정값과 현재 온도를 확인합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_030" xml:space="preserve">
+    <value>체인 오일 감지 센서에서 오일이 감지되지 않으면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_030" xml:space="preserve">
+    <value>체인 오일 잔량을 확인하고 부족하면 보충합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_031" xml:space="preserve">
+    <value>칠러에서 에러 신호가 입력되면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_031" xml:space="preserve">
+    <value>칠러의 알람 내용과 동작 상태를 확인합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_032" xml:space="preserve">
+    <value>질소 유량이 30 L/min 미만인 상태로 120초 동안 유지되면 발생합니다.</value>
+  </data>
+  <data name="ALARM_ACTION_032" xml:space="preserve">
+    <value>1. 질소 유량계가 정상적으로 동작하는지 점검합니다.
+2. 유량계가 정상적으로 동작하면 PV 로그에서 질소 유량값을 확인합니다.
+3. 질소 유량값에 변화가 없으면 유량계의 전원을 차단한 후 다시 인가합니다.</value>
+  </data>
+  <data name="ALARM_CAUSE_033" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_033" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_034" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_034" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_035" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_035" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_036" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_036" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_037" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_037" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_038" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_038" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_039" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_039" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_040" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_040" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_041" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_041" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_042" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_042" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_043" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_043" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_044" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_044" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_045" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_045" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_046" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_046" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_047" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_047" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_048" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_048" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_049" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_049" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_050" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_050" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_051" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_051" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_052" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_052" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_053" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_053" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_054" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_054" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_055" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_055" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_056" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_056" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_057" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_057" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_058" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_058" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_059" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_059" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_060" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_060" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_061" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_061" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_062" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_062" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_063" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_063" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_064" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_064" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_065" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_065" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_066" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_066" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_GUIDE_IMAGE" xml:space="preserve">
+    <value>알람 이미지</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_ADD" xml:space="preserve">
+    <value>이미지 추가</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_CHANGED" xml:space="preserve">
+    <value>저장 버튼을 누르면 이미지 변경 내용이 적용됩니다.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_COUNT" xml:space="preserve">
+    <value>이미지 {0} / {1}</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_DELETE" xml:space="preserve">
+    <value>이미지 삭제</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_DELETE_CONFIRM" xml:space="preserve">
+    <value>선택한 이미지를 삭제하시겠습니까?</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_FILE_NOT_FOUND" xml:space="preserve">
+    <value>이미지 파일을 찾을 수 없습니다.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_INVALID_FORMAT" xml:space="preserve">
+    <value>PNG, JPG, JPEG, BMP 형식만 사용할 수 있습니다.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_LOAD_FAILED" xml:space="preserve">
+    <value>이미지 파일을 불러올 수 없습니다.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_MAX_COUNT" xml:space="preserve">
+    <value>알람별로 이미지를 최대 3장까지 등록할 수 있습니다.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_NEXT" xml:space="preserve">
+    <value>다음</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_NONE" xml:space="preserve">
+    <value>등록된 이미지가 없습니다.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_PREVIOUS" xml:space="preserve">
+    <value>이전</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_REPLACE" xml:space="preserve">
+    <value>이미지 교체</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_SAVE_FAILED" xml:space="preserve">
+    <value>알람 이미지를 저장하지 못했습니다.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_SELECT" xml:space="preserve">
+    <value>알람 이미지 선택</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_SIZE_LIMIT" xml:space="preserve">
+    <value>이미지 파일의 크기는 5MB를 초과할 수 없습니다.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_ZOOM" xml:space="preserve">
+    <value>확대 보기</value>
+  </data>
+  <data name="ALARM_GUIDE_EDIT_ENABLE" xml:space="preserve">
+    <value>편집 활성화</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_AIR_INFO_PRODUCT_INPUT_O2_INTERLOCK_SETTING" xml:space="preserve">
+    <value>제품 투입 O₂ 기준값(상한/하한)</value>
+  </data>
+  <data name="DongAElectricPartsModelName" xml:space="preserve">
+    <value>모델명</value>
+  </data>
+  <data name="DktEmergencyStopLocation1" xml:space="preserve">
+    <value>투입 우측</value>
+  </data>
+  <data name="DktEmergencyStopLocation2" xml:space="preserve">
+    <value>투입 좌측</value>
+  </data>
+  <data name="DktEmergencyStopLocation3" xml:space="preserve">
+    <value>배출 좌측</value>
+  </data>
+  <data name="DktEmergencyStopLocation4" xml:space="preserve">
+    <value>배출 우측</value>
+  </data>
+  <data name="N2Balance" xml:space="preserve">
+    <value>N₂ 발란스</value>
+  </data>
+  <data name="AirO2SvNotImplemented" xml:space="preserve">
+    <value>AIR 산소농도 설정 기능은 아직 연결되지 않았습니다.</value>
+  </data>
+  <data name="N2PressureLimitNotImplemented" xml:space="preserve">
+    <value>질소 압력 상·하한 설정 기능은 아직 연결되지 않았습니다.</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="CurrentPasswordIncorrect" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="PleaseSwitchToManualMode" xml:space="preserve">
+    <value>수동 모드로 변경해주세요.</value>
+  </data>
+  <data name="HeaterOverHeatAlarm" xml:space="preserve">
+    <value>히터 과열 알람</value>
+  </data>
+  <data name="AL67" xml:space="preserve">
+    <value>히터 과열 알람</value>
+  </data>
+  <data name="AL68" xml:space="preserve">
+    <value>커버 레버 리밋 센서 알람</value>
+  </data>
+  <data name="AL69" xml:space="preserve">
+    <value>커버 실린더 압력 알람</value>
+  </data>
+  <data name="AL70" xml:space="preserve">
+    <value>Alarm5_03</value>
+  </data>
+  <data name="AL71" xml:space="preserve">
+    <value>Alarm5_04</value>
+  </data>
+  <data name="AL72" xml:space="preserve">
+    <value>Alarm5_05</value>
+  </data>
+  <data name="AL73" xml:space="preserve">
+    <value>Alarm5_06</value>
+  </data>
+  <data name="AL74" xml:space="preserve">
+    <value>Alarm5_07</value>
+  </data>
+  <data name="AL75" xml:space="preserve">
+    <value>Alarm5_08</value>
+  </data>
+  <data name="AL76" xml:space="preserve">
+    <value>Alarm5_09</value>
+  </data>
+  <data name="AL77" xml:space="preserve">
+    <value>Alarm5_10</value>
+  </data>
+  <data name="AL78" xml:space="preserve">
+    <value>Alarm5_11</value>
+  </data>
+  <data name="AL79" xml:space="preserve">
+    <value>Alarm5_12</value>
+  </data>
+  <data name="AL80" xml:space="preserve">
+    <value>Alarm5_13</value>
+  </data>
+  <data name="AL81" xml:space="preserve">
+    <value>Alarm5_14</value>
+  </data>
+  <data name="AL82" xml:space="preserve">
+    <value>Alarm5_15</value>
+  </data>
+  <data name="MESSAGE_STATUS_ERROR2" xml:space="preserve">
+    <value>오류발생2</value>
+  </data>
+  <data name="OIL_LUBRICATION_STARTED" xml:space="preserve">
+    <value>오일 급유가 종료되었습니다.</value>
+  </data>
+  <data name="OIL_LUBRICATION_ENDED" xml:space="preserve">
+    <value>오일 급유가 시작되었습니다.</value>
+  </data>
+</root>

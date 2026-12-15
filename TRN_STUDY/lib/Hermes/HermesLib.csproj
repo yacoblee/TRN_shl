@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8E3E96E3-6703-4EE2-9930-6742BF08930E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>HermesLib</RootNamespace>
+    <AssemblyName>HermesLib</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.WindowsAPICodePack, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\WindowsAPICodePack-Core.1.1.1\lib\Microsoft.WindowsAPICodePack.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack.Shell, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\WindowsAPICodePack-Shell.1.1.1\lib\Microsoft.WindowsAPICodePack.Shell.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Protocol\01 fwd\HermesFwd_SendMessage.cs" />
+    <Compile Include="Message Format\IHermesMsg.cs" />
+    <Compile Include="Protocol\01 fwd\FwdConfiguration.cs" />
+    <Compile Include="Protocol\01 fwd\HermesFwd_SmemaDelay.cs" />
+    <Compile Include="Protocol\01 fwd\HermesFwd_Socket.cs" />
+    <Compile Include="Protocol\NotificationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Protocol\NotificationForm.Designer.cs">
+      <DependentUpon>NotificationForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Protocol\02 bwd\HermesBwdConfigurationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Protocol\02 bwd\HermesBwdConfigurationForm.Designer.cs">
+      <DependentUpon>HermesBwdConfigurationForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Protocol\01 fwd\HermesFwdConfigurationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Protocol\01 fwd\HermesFwdConfigurationForm.Designer.cs">
+      <DependentUpon>HermesFwdConfigurationForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Message Format\23 Supervisory_BoardArrived.cs" />
+    <Compile Include="Message Format\06 BoardAvailable.cs" />
+    <Compile Include="Message Format\16 BoardForecast.cs" />
+    <Compile Include="Message Format\28 Command.cs" />
+    <Compile Include="Message Format\21 Supervisory_CurrentConfiguration.cs" />
+    <Compile Include="Message Format\20 Supervisory_GetConfiguration.cs" />
+    <Compile Include="Message Format\05 Notification.cs" />
+    <Compile Include="Message Format\08 MachineReady.cs" />
+    <Compile Include="Message Format\17 QueryBoardInfo.cs" />
+    <Compile Include="Message Format\25 Supervisory_QueryWorkOrderInfo.cs" />
+    <Compile Include="Message Format\27 Supervisory_ReplyWorkOrderInfo.cs" />
+    <Compile Include="Message Format\07 RevokeBoardAvailable.cs" />
+    <Compile Include="Message Format\09 RevokeMachineReady.cs" />
+    <Compile Include="Message Format\18 SendBoardInfo.cs" />
+    <Compile Include="Message Format\26 Supervisory_SendWorkOrderInfo.cs" />
+    <Compile Include="Message Format\04 ServiceDescription.cs" />
+    <Compile Include="Message Format\03 CheckAlive.cs" />
+    <Compile Include="Message Format\19 Supervisory_SetConfiguration.cs" />
+    <Compile Include="Message Format\10 StartTransport.cs" />
+    <Compile Include="Message Format\11 StopTransport.cs" />
+    <Compile Include="Message Format\12 TransportFinished.cs" />
+    <Compile Include="Message Format\ENUMs.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Protocol\02 bwd\HermesBwd.cs" />
+    <Compile Include="Protocol\01 fwd\HermesFwd.cs" />
+    <Compile Include="Protocol\02 bwd\HermesBwd_ReceiveMessage.cs" />
+    <Compile Include="Protocol\01 fwd\HermesFwd_ReceiveMessage.cs" />
+    <Compile Include="Protocol\02 bwd\HermesBwd_SendMessage.cs" />
+    <Compile Include="Protocol\02 bwd\BwdConfiguration.cs" />
+    <Compile Include="Protocol\02 bwd\HermesBwd_Socket.cs" />
+    <Compile Include="Protocol\03 SupervisorySystem\HermesSupervisoryConfigurationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Protocol\03 SupervisorySystem\HermesSupervisoryConfigurationForm.Designer.cs">
+      <DependentUpon>HermesSupervisoryConfigurationForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Protocol\03 SupervisorySystem\SpvConfiguration.cs" />
+    <Compile Include="Protocol\03 SupervisorySystem\Supervisory.cs" />
+    <Compile Include="Protocol\03 SupervisorySystem\Supervisory_ReceiveMessage.cs" />
+    <Compile Include="Protocol\03 SupervisorySystem\Supervisory_SendMessage.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <Compile Include="Message Format\22 Supervisory_SupervisoryServiceDescription.cs" />
+    <Compile Include="Message Format\24 Supervisory_BoardDeparted.cs" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\TsmReference\TsmReference.csproj">
+      <Project>{e5b220a9-5147-4f19-ad4a-d40ef04dbc59}</Project>
+      <Name>TsmReference</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\TSM_TCP\TsmTCP.csproj">
+      <Project>{3044de0c-83cc-4af2-abfa-2f3a9092d3c1}</Project>
+      <Name>TsmTCP</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Protocol\NotificationForm.resx">
+      <DependentUpon>NotificationForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Protocol\02 bwd\HermesBwdConfigurationForm.resx">
+      <DependentUpon>HermesBwdConfigurationForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Protocol\01 fwd\HermesFwdConfigurationForm.resx">
+      <DependentUpon>HermesFwdConfigurationForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Protocol\03 SupervisorySystem\HermesSupervisoryConfigurationForm.resx">
+      <DependentUpon>HermesSupervisoryConfigurationForm.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

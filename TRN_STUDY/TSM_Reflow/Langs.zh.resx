@@ -1,0 +1,3434 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MT0000" xml:space="preserve">
+    <value>错误提示信息1</value>
+  </data>
+  <data name="MT0001" xml:space="preserve">
+    <value>错误提示信息2</value>
+  </data>
+  <data name="MT0002" xml:space="preserve">
+    <value>错误提示信息3</value>
+  </data>
+  <data name="MT0003" xml:space="preserve">
+    <value>错误提示信息4</value>
+  </data>
+  <data name="MT0004" xml:space="preserve">
+    <value>错误提示信息5</value>
+  </data>
+  <data name="MT0005" xml:space="preserve">
+    <value>错误提示信息6</value>
+  </data>
+  <data name="MT0006" xml:space="preserve">
+    <value>错误提示信息7</value>
+  </data>
+  <data name="MT0007" xml:space="preserve">
+    <value>错误提示信息8</value>
+  </data>
+  <data name="MT0008" xml:space="preserve">
+    <value>错误提示信息9</value>
+  </data>
+  <data name="MT0009" xml:space="preserve">
+    <value>错误提示信息10</value>
+  </data>
+  <data name="MENU_LOGIN" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="MENU_LOGOUT" xml:space="preserve">
+    <value>注销</value>
+  </data>
+  <data name="MENU_FILE" xml:space="preserve">
+    <value>文件(&amp;F)</value>
+  </data>
+  <data name="MENU_FILE_OPEN" xml:space="preserve">
+    <value>打开(&amp;O)</value>
+  </data>
+  <data name="MENU_FILE_SAVE_AS" xml:space="preserve">
+    <value>另存为(&amp;A)</value>
+  </data>
+  <data name="MENU_FILE_EDIT" xml:space="preserve">
+    <value>编辑(&amp;E)</value>
+  </data>
+  <data name="MENU_FILE_DELETE" xml:space="preserve">
+    <value>删除(&amp;D)</value>
+  </data>
+  <data name="MENU_FILE_EXIT" xml:space="preserve">
+    <value>关机</value>
+  </data>
+  <data name="MENU_RUN" xml:space="preserve">
+    <value>运转</value>
+  </data>
+  <data name="MENU_RUN_AUTO" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="MENU_RUN_AUTO_STOP" xml:space="preserve">
+    <value>自动停止</value>
+  </data>
+  <data name="MENU_RUN_MANUNAL" xml:space="preserve">
+    <value>手动</value>
+  </data>
+  <data name="MENU_RUN_CLEAN" xml:space="preserve">
+    <value>清洗</value>
+  </data>
+  <data name="MENU_RUN_BYPASS" xml:space="preserve">
+    <value>BY PASS</value>
+  </data>
+  <data name="MENU_RUN_STOP" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="MENU_SETUP" xml:space="preserve">
+    <value>设定(&amp;S)</value>
+  </data>
+  <data name="MENU_OPERATE" xml:space="preserve">
+    <value>局部运转(&amp;O)</value>
+  </data>
+  <data name="MENU_ENVIRONMENT" xml:space="preserve">
+    <value>环境设定(&amp;E)</value>
+  </data>
+  <data name="MENU_ENVIRONMENT_ADVANCE" xml:space="preserve">
+    <value>特殊功能</value>
+  </data>
+  <data name="MENU_ENVIRONMENT_ALARM_LEVEL_SETUP" xml:space="preserve">
+    <value>警报等级设定</value>
+  </data>
+  <data name="MENU_ENVIRONMENT_MAINTENANCE_SCHEDULE" xml:space="preserve">
+    <value>设定维护日程</value>
+  </data>
+  <data name="MENU_ENVIRONMENT_LUBRICATION" xml:space="preserve">
+    <value>润滑周期设定</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL" xml:space="preserve">
+    <value>保存信息(&amp;P)</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_USER_SETTINGS" xml:space="preserve">
+    <value>用户设定</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_PVCYCLE" xml:space="preserve">
+    <value>信息保存周期</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_ERROR_LOG" xml:space="preserve">
+    <value>错误日志</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_PV_LOG" xml:space="preserve">
+    <value>运转信息</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_IO_MONITOR" xml:space="preserve">
+    <value>IO显示</value>
+  </data>
+  <data name="MENU_HELP" xml:space="preserve">
+    <value>帮助(&amp;H)</value>
+  </data>
+  <data name="MENU_VERSION" xml:space="preserve">
+    <value>版本信息(&amp;V)</value>
+  </data>
+  <data name="MENU_ERROR_LOG_AND_PV_LOG_FILE" xml:space="preserve">
+    <value>文件(&amp;F)</value>
+  </data>
+  <data name="MENU_ERROR_LOG_AND_PV_LOG_OPEN" xml:space="preserve">
+    <value>打开(&amp;O)</value>
+  </data>
+  <data name="MENU_ERROR_LOG_AND_PV_LOG_CLOSE" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="PRINT" xml:space="preserve">
+    <value>打印</value>
+  </data>
+  <data name="BROWSE" xml:space="preserve">
+    <value>浏览文件夹</value>
+  </data>
+  <data name="INFORMATION_BUZZER_ALARM" xml:space="preserve">
+    <value>警报</value>
+  </data>
+  <data name="INFORMATION_BUZZER_WARNING" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="INFORMATION_BUZZER_RUN" xml:space="preserve">
+    <value>运转</value>
+  </data>
+  <data name="INFORMATION_MODE_STATUS" xml:space="preserve">
+    <value>运转</value>
+  </data>
+  <data name="INFORMATION_FILENAME" xml:space="preserve">
+    <value>文件名</value>
+  </data>
+  <data name="INFORMATION_FILEPATH" xml:space="preserve">
+    <value>文件路径</value>
+  </data>
+  <data name="MESSAGE_STATUS_ERROR" xml:space="preserve">
+    <value>出现错误</value>
+  </data>
+  <data name="MESSAGE_STATUS_MAINTENANCE" xml:space="preserve">
+    <value>维护</value>
+  </data>
+  <data name="MESSAGE_STATUS_NOTICE" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="PCB_INPUT_COUNT" xml:space="preserve">
+    <value>PCB投入数量</value>
+  </data>
+  <data name="PCB_OUTPUT_COUNT" xml:space="preserve">
+    <value>PCB生产数量</value>
+  </data>
+  <data name="ACCUMULATED_RUNTIME" xml:space="preserve">
+    <value>积累时间</value>
+  </data>
+  <data name="ENERYGY" xml:space="preserve">
+    <value>电力</value>
+  </data>
+  <data name="FLOWRATE" xml:space="preserve">
+    <value>流量</value>
+  </data>
+  <data name="TOTAL_AMOUNT" xml:space="preserve">
+    <value>合计</value>
+  </data>
+  <data name="INSTANTANEOUS_AMOUNT" xml:space="preserve">
+    <value>瞬间</value>
+  </data>
+  <data name="SECTION" xml:space="preserve">
+    <value>项目</value>
+  </data>
+  <data name="PV" xml:space="preserve">
+    <value>目前值(PV)</value>
+  </data>
+  <data name="SV" xml:space="preserve">
+    <value>设定值(SV)</value>
+  </data>
+  <data name="HIDE_INFORMATION" xml:space="preserve">
+    <value>隐藏信息</value>
+  </data>
+  <data name="SHOW_INFORMATION" xml:space="preserve">
+    <value>显示信息</value>
+  </data>
+  <data name="THERMOMETER_FRONT_ZONE" xml:space="preserve">
+    <value>入口区</value>
+  </data>
+  <data name="RUN_MODE_STATUS_AUTO" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="RUN_MODE_STATUS_AUTOSTOP" xml:space="preserve">
+    <value>自动停止</value>
+  </data>
+  <data name="RUN_MODE_STATUS_CLEAN" xml:space="preserve">
+    <value>清洗</value>
+  </data>
+  <data name="RUN_MODE_STATUS_MANUAL" xml:space="preserve">
+    <value>手动</value>
+  </data>
+  <data name="RUN_MODE_STATUS_STOP" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="LOGIN_DIALOG_INFORMAITON" xml:space="preserve">
+    <value>登录信息</value>
+  </data>
+  <data name="LOGIN_DIALOG_USER_NAME" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="LOGIN_DIALOG_PASSWORD" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="LOGIN_DIALOG_GROUPBOX_AFTER_WORKING" xml:space="preserve">
+    <value>正常登入后进行作业</value>
+  </data>
+  <data name="LOGIN_DIALOG_GROUPBOX_AFTER_WORKING_AUTO_OPEN" xml:space="preserve">
+    <value>打开自动设定文件</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_AFTER_WORKING_LIST_VIEW" xml:space="preserve">
+    <value>查看设定列表</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_AFTER_WORKING_NO_WORKING" xml:space="preserve">
+    <value>没有作业</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_MODE_SELECT" xml:space="preserve">
+    <value>选择模式</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_MODE_SELECT_AUTO_MODE" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_MODE_SELECT_MANUAL_MODE" xml:space="preserve">
+    <value>手动</value>
+  </data>
+  <data name="BUTTON_OK" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="BUTTON_APPLY" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="BUTTON_YES" xml:space="preserve">
+    <value>是</value>
+  </data>
+  <data name="BUTTON_NO" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="BUTTON_CANCEL" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="BUTTON_CLOSE" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="BUTTON_PARTIAL" xml:space="preserve">
+    <value>依序运转</value>
+  </data>
+  <data name="BUTTON_BATCH_RUN" xml:space="preserve">
+    <value>批次运转</value>
+  </data>
+  <data name="B0001" xml:space="preserve">
+    <value>[宽度]自动模式</value>
+  </data>
+  <data name="BUTTON_AUTO_RUN" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="FILENAME" xml:space="preserve">
+    <value>文件名</value>
+  </data>
+  <data name="CVS" xml:space="preserve">
+    <value>C/V速度</value>
+  </data>
+  <data name="CVW" xml:space="preserve">
+    <value>C/V宽度(mm)</value>
+  </data>
+  <data name="PWB_STOP" xml:space="preserve">
+    <value>PCB停止错误的检查时间</value>
+  </data>
+  <data name="FILE_DIALOG_ONLY_FIRST_FAN_START" xml:space="preserve">
+    <value>关闭1号冷却区以外的冷却风机</value>
+  </data>
+  <data name="SEMEMA" xml:space="preserve">
+    <value>PCB请求信号延迟</value>
+  </data>
+  <data name="BLOCKN2" xml:space="preserve">
+    <value>N2关闭时间</value>
+  </data>
+  <data name="MACHINE_TYPE" xml:space="preserve">
+    <value>设备氛围</value>
+  </data>
+  <data name="AMOUNT_OF_OXYGEN" xml:space="preserve">
+    <value>O2浓度</value>
+  </data>
+  <data name="UNIT" xml:space="preserve">
+    <value>单位</value>
+  </data>
+  <data name="INVERTER" xml:space="preserve">
+    <value>鼓风机电机速度</value>
+  </data>
+  <data name="SET_TEMP" xml:space="preserve">
+    <value>设定温度(℃)</value>
+  </data>
+  <data name="TOP" xml:space="preserve">
+    <value>上部</value>
+  </data>
+  <data name="FRONT" xml:space="preserve">
+    <value>入口区</value>
+  </data>
+  <data name="BOTTOM" xml:space="preserve">
+    <value>下部</value>
+  </data>
+  <data name="COOL" xml:space="preserve">
+    <value>冷却</value>
+  </data>
+  <data name="FmsCirculating" xml:space="preserve">
+    <value>FMS 循环</value>
+  </data>
+  <data name="FmsCooling" xml:space="preserve">
+    <value>FMS 冷却</value>
+  </data>
+  <data name="FMSMotionSensors" xml:space="preserve">
+    <value>FMS Motion Sensors</value>
+  </data>
+  <data name="FMSMotionSensorNo" xml:space="preserve">
+    <value>FMS Motion Sensor No.</value>
+  </data>
+  <data name="BlowMotorStopInfo" xml:space="preserve">
+    <value>吹气电机停止信息</value>
+  </data>
+  <data name="ELECTRIC_ENERGY_STATUS" xml:space="preserve">
+    <value>电力信息</value>
+  </data>
+  <data name="FLOW_RATE_STATUS" xml:space="preserve">
+    <value>流量信息</value>
+  </data>
+  <data name="ELECTRICENERGY_USAGE_AND_AGGREGATE" xml:space="preserve">
+    <value>电力使用状态</value>
+  </data>
+  <data name="MONTHLY_ELECRICITY" xml:space="preserve">
+    <value>每月使用量</value>
+  </data>
+  <data name="DAYS_ELECRICITY" xml:space="preserve">
+    <value>每日使用量</value>
+  </data>
+  <data name="FLOWRATE_USAGE_AND_AGGREGATE" xml:space="preserve">
+    <value>流量状态</value>
+  </data>
+  <data name="MONTHLY_FLOW_RATE" xml:space="preserve">
+    <value>每月使用量</value>
+  </data>
+  <data name="DAYS_FLOW_RATE" xml:space="preserve">
+    <value>每日使用量</value>
+  </data>
+  <data name="THE_AVERGAE_MONTHLY_ELECTRICENERGY" xml:space="preserve">
+    <value>月平均使用量</value>
+  </data>
+  <data name="THE_AVERGAE_DAILY_ELECTRICENERGY" xml:space="preserve">
+    <value>每日平均使用量</value>
+  </data>
+  <data name="THE_AVERGAE_MONTHLY_FLOW_RATE" xml:space="preserve">
+    <value>月平均使用量</value>
+  </data>
+  <data name="THE_AVERGAE_DAILY_FLOW_RATE" xml:space="preserve">
+    <value>每日平均使用量</value>
+  </data>
+  <data name="THE_YEAR" xml:space="preserve">
+    <value>年</value>
+  </data>
+  <data name="THE_MONTH" xml:space="preserve">
+    <value>月</value>
+  </data>
+  <data name="TOTAL" xml:space="preserve">
+    <value>总计</value>
+  </data>
+  <data name="PCB_DROP_DELAY_TIME" xml:space="preserve">
+    <value>基板掉落时加热器停止的延迟时间。</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_TEMP_SETTING" xml:space="preserve">
+    <value>温度的设定</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_TEMP_SETTING_OVEN" xml:space="preserve">
+    <value>炉</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_TEMP_SETTING_FRONT_ZONE" xml:space="preserve">
+    <value>入口区</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_TEMP_SETTING_COOL_ZONE" xml:space="preserve">
+    <value>加热器(冷却区)</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_BLOWERFAN" xml:space="preserve">
+    <value>鼓风机电机 </value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_BLOWERFAN_BLOWERFAN" xml:space="preserve">
+    <value>NA</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_BLOWERFAN_COOL" xml:space="preserve">
+    <value>冷却</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER" xml:space="preserve">
+    <value>输送带</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_CVS" xml:space="preserve">
+    <value>C/V速度</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_CVW" xml:space="preserve">
+    <value>C/V宽度</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_CVW_BUTTON" xml:space="preserve">
+    <value>C/V宽度测试</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP" xml:space="preserve">
+    <value>基板掉落时间</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_INSPECTION_TIME" xml:space="preserve">
+    <value>PCB停止错误的检查时间</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_BOARD_SIZE" xml:space="preserve">
+    <value>基板尺寸X</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_SEC" xml:space="preserve">
+    <value>Sec</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_CVS" xml:space="preserve">
+    <value>C/V速度</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_VIRTURE_TIME" xml:space="preserve">
+    <value>虚拟检查时间</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR" xml:space="preserve">
+    <value> N2/Air</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_AIR_INFO" xml:space="preserve">
+    <value> N2/Air info.</value>
+  </data>
+  <data name="N2" xml:space="preserve">
+    <value> N2</value>
+  </data>
+  <data name="AIR" xml:space="preserve">
+    <value>Air</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_AIR_INFO_AIR_DENSITY_SETTING" xml:space="preserve">
+    <value>设定O2浓度</value>
+  </data>
+  <data name="PPM" xml:space="preserve">
+    <value> ppm</value>
+  </data>
+  <data name="PERCENT" xml:space="preserve">
+    <value>%</value>
+  </data>
+  <data name="ERROR" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_AIR_INFO_N2_BLOCK_TIME" xml:space="preserve">
+    <value>N2关闭时间</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_OPTION_SMEMA_TIME" xml:space="preserve">
+    <value>PCB请求信号延迟</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_OPTION_ONLY_FIRTS_FAN_START" xml:space="preserve">
+    <value>关闭1号冷却区以外的冷却风机</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_FLOW_RATE" xml:space="preserve">
+    <value>Eco PSA</value>
+  </data>
+  <data name="NUMBER" xml:space="preserve">
+    <value>号码</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_FLOW_RATE_FLOW_RATE" xml:space="preserve">
+    <value>流量</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_FLOW_RATE_O2" xml:space="preserve">
+    <value>O2</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_FLOW_RATE_BUTTON" xml:space="preserve">
+    <value>改变设定</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2SUPPLY_GENERAL" xml:space="preserve">
+    <value>一般</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2SUPPLY_FLOW_RATE" xml:space="preserve">
+    <value>流量</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2SUPPLY_GENERAL_AND_FLOWRATE" xml:space="preserve">
+    <value>一般&amp;流量</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN" xml:space="preserve">
+    <value>清洗</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING" xml:space="preserve">
+    <value>设定使用</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_RUN_TIME" xml:space="preserve">
+    <value>运转时间</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_RUN_TIME_UNIT" xml:space="preserve">
+    <value>(30~120min)</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_SETTING" xml:space="preserve">
+    <value>设定</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_AFTER_WORK" xml:space="preserve">
+    <value>清洗后转换运转模式</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_AFTER_WORK_AUTOSTOP" xml:space="preserve">
+    <value>自动停止</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_AFTER_WORK_AUTO" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_AFTER_WORK_MANUAL" xml:space="preserve">
+    <value>手动</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA" xml:space="preserve">
+    <value> PSA</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING" xml:space="preserve">
+    <value>PSA设定</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_SETTING_TIME" xml:space="preserve">
+    <value>Time设定</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_SWING_TIME" xml:space="preserve">
+    <value> Swing Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_VENT_TIME" xml:space="preserve">
+    <value> Vent Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_VENT_DELAY_TIME" xml:space="preserve">
+    <value> Vent Delay Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_EQ_TIME" xml:space="preserve">
+    <value> EQ Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_SWING_DELAY_TIME" xml:space="preserve">
+    <value> Swing Delay Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_ON_OFF" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_BUTTON_DEFAULT" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_BUTTON_TEST" xml:space="preserve">
+    <value>测试</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_OPTION" xml:space="preserve">
+    <value>选项功能</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2SUPPLY" xml:space="preserve">
+    <value>N2供应</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME" xml:space="preserve">
+    <value>区名</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME_TOP_ZONE_NAME" xml:space="preserve">
+    <value>区名(下部)</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME_BOT_ZONE_NAME" xml:space="preserve">
+    <value>区名(上部)</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME_FRONT_ZONE_NAME" xml:space="preserve">
+    <value>入口区名</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME_COOL_ZONE_NAME" xml:space="preserve">
+    <value>冷却区名</value>
+  </data>
+  <data name="OPERATE_DIALOG_HEATER" xml:space="preserve">
+    <value>加热器</value>
+  </data>
+  <data name="OPERATE_DIALOG_BLOWERFAN_INFO" xml:space="preserve">
+    <value>鼓风机电机 </value>
+  </data>
+  <data name="OPERATE_DIALOG_CONVEYOR_INFO" xml:space="preserve">
+    <value>输送带</value>
+  </data>
+  <data name="OPERATE_INTERNAL_PURITY" xml:space="preserve">
+    <value>确认内部纯度</value>
+  </data>
+  <data name="ON" xml:space="preserve">
+    <value>使用</value>
+  </data>
+  <data name="USE" xml:space="preserve">
+    <value>使用</value>
+  </data>
+  <data name="TOP_ZONE" xml:space="preserve">
+    <value>上部区</value>
+  </data>
+  <data name="BOTTOM_ZONE" xml:space="preserve">
+    <value>下部区</value>
+  </data>
+  <data name="ADVANCE_AUTO_STOP_TIME" xml:space="preserve">
+    <value>自动停止时间</value>
+  </data>
+  <data name="ADVANCE_AUTO_STOP_TIME_NOTICE" xml:space="preserve">
+    <value>在自动停止模式时，经过了所设定的时间后应用程序将自动停止。</value>
+  </data>
+  <data name="ADVANCE_PARTIAL" xml:space="preserve">
+    <value>依序运转</value>
+  </data>
+  <data name="ADVANCE_PARTIAL_STEP_SELECTE" xml:space="preserve">
+    <value>选择启动阶段</value>
+  </data>
+  <data name="ADVANCE_PARTIAL_BUTTON_CHANGE" xml:space="preserve">
+    <value>设定依序运转模式</value>
+  </data>
+  <data name="ADVANCE_RESERV" xml:space="preserve">
+    <value>预约运转</value>
+  </data>
+  <data name="ADVANCE_RESERV_WEEK" xml:space="preserve">
+    <value>日期</value>
+  </data>
+  <data name="ADVANCE_RESERV_TIME" xml:space="preserve">
+    <value>时间</value>
+  </data>
+  <data name="ADVANCE_RESERV_MONDAY" xml:space="preserve">
+    <value>星期一</value>
+  </data>
+  <data name="ADVANCE_RESERV_TUESDAY" xml:space="preserve">
+    <value>星期二</value>
+  </data>
+  <data name="ADVANCE_RESERV_WEDNESDAY" xml:space="preserve">
+    <value>星期三</value>
+  </data>
+  <data name="ADVANCE_RESERV_THURSDAY" xml:space="preserve">
+    <value>星期四</value>
+  </data>
+  <data name="ADVANCE_RESERV_FRIDAY" xml:space="preserve">
+    <value>星期五</value>
+  </data>
+  <data name="ADVANCE_RESERV_SATURDAY" xml:space="preserve">
+    <value>星期六</value>
+  </data>
+  <data name="ADVANCE_RESERV_SUNDAY" xml:space="preserve">
+    <value>星期日</value>
+  </data>
+  <data name="ADVANCE_RESERV_NOTICE" xml:space="preserve">
+    <value>在自动停止模式下停止回流而没有停止电源供应时，将使用该设定内容。</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP" xml:space="preserve">
+    <value>加热器停止</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP_PCB_DROP_TIME" xml:space="preserve">
+    <value>基板掉落时间</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP_PCB_DROP_TIME_NOTICE" xml:space="preserve">
+    <value>基板掉落时，加热器将在经过一定的设定时间后停止</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP_TEMP_LIMIT_TIME" xml:space="preserve">
+    <value>温度错误时加热器停止的延迟时间。</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP_TEMP_LIMIT_TIME_NOTICE" xml:space="preserve">
+    <value>温度错误时，加热器将在经过一定的设定时间后停止。</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS" xml:space="preserve">
+    <value>基板掉落</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SENSOR_PERIOD_DISTANCE" xml:space="preserve">
+    <value>传感器之间的距离</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SENSOR_PERIOD_OFFSET" xml:space="preserve">
+    <value>补正基板移送画面</value>
+  </data>
+  <data name="LblCvwSettings" xml:space="preserve">
+    <value>C/V宽度设定</value>
+  </data>
+  <data name="LblCvwTolerance" xml:space="preserve">
+    <value>C/V宽度误差容许值</value>
+  </data>
+  <data name="LblAcwOffset" xml:space="preserve">
+    <value>防反输送带宽度校正</value>
+  </data>
+  <data name="LblAcwTolerance" xml:space="preserve">
+    <value>防反输送带宽度允许误差</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SETTING" xml:space="preserve">
+    <value>其它设定</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SETTING_CVBUZZER" xml:space="preserve">
+    <value>输送带错误用蜂鸣器</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SETTING_COVERBUZZER" xml:space="preserve">
+    <value>盖开放蜂鸣器</value>
+  </data>
+  <data name="ADVANCE_CALIBRATION" xml:space="preserve">
+    <value>校正</value>
+  </data>
+  <data name="ADVANCE_TEMPERATURE" xml:space="preserve">
+    <value>温度控制器</value>
+  </data>
+  <data name="ADVANCE_N2" xml:space="preserve">
+    <value>O2控制器</value>
+  </data>
+  <data name="ADVANCE_START" xml:space="preserve">
+    <value>开始</value>
+  </data>
+  <data name="ADVANCE_STOP" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="ADVANCE_QUICK_CHARGE" xml:space="preserve">
+    <value>快速充氮(N2)</value>
+  </data>
+  <data name="ADVANCE_SCANNER" xml:space="preserve">
+    <value>Scanner</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_ALARM" xml:space="preserve">
+    <value>警报</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_LEVEL" xml:space="preserve">
+    <value>等级</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_LAMP" xml:space="preserve">
+    <value>警告灯</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_OPTION" xml:space="preserve">
+    <value>选项</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_EMERGENCY_STOP" xml:space="preserve">
+    <value>紧急停止</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_CONVEYOR_SPEED_ERROR" xml:space="preserve">
+    <value>输送带速度错误</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_CONVEYOR_WIDTH_ERROR" xml:space="preserve">
+    <value>输送带宽度错误</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_THERMAL_INTERVAL_ERROR" xml:space="preserve">
+    <value>热转换器过负荷错误</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_PCB_DROP_ERROR" xml:space="preserve">
+    <value>PCB掉落错误</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_PCB_STOP_ERROR" xml:space="preserve">
+    <value>PCB停止错误</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_TEMPERATURE_UPPER_LIMIT_ERROR" xml:space="preserve">
+    <value>温度上限错误</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_TEMPERATURE_UPPER_LIMIT_ALARM" xml:space="preserve">
+    <value>温度上限警报</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_TEMPERATURE_LOWER_LIMIT_ERROR" xml:space="preserve">
+    <value>温度下限错误</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_TEMPERATURE_LOWER_LIMIT_ALARM" xml:space="preserve">
+    <value>温度下限警报</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_CA_SENSOR_ERROR" xml:space="preserve">
+    <value>温度传感器错误</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_BLOWER_FAN_OVER_HEAT" xml:space="preserve">
+    <value>风机过度加热错误</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_COVER_OPEN_ERROR" xml:space="preserve">
+    <value>盖被打开错误</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_N2_PRESURE_ERROR" xml:space="preserve">
+    <value>氮气压力过低</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_PERCENT_PPM_ERROR" xml:space="preserve">
+    <value>O2浓度(%或ppm)错误</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_CHILLER_ERROR" xml:space="preserve">
+    <value>风机动作错误</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_INVERTER_ERROR" xml:space="preserve">
+    <value>风机动作错误</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_RTPM_ALARM" xml:space="preserve">
+    <value>RTPM警报</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_RTPM_ERROR" xml:space="preserve">
+    <value>RTPM错误</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_HIGH" xml:space="preserve">
+    <value>上限值</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_LOW" xml:space="preserve">
+    <value>下限值</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_DEFALUT" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND" xml:space="preserve">
+    <value>[参考]各等级的设备动作说明 </value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND_SHOW_MESSAGE" xml:space="preserve">
+    <value>显示提示信息</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND_BUZZER" xml:space="preserve">
+    <value>蜂鸣器动作</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND_HEATER_STOP" xml:space="preserve">
+    <value>加热器停止</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND_CONVEYOR_STOP" xml:space="preserve">
+    <value>停止风机与输送带</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_SMEMA" xml:space="preserve">
+    <value>SMEMA</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE" xml:space="preserve">
+    <value>维护消息(单位：分钟)</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_SETTING" xml:space="preserve">
+    <value>维护消息设定</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_SET_TIME" xml:space="preserve">
+    <value>维护周期</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_TARGET_TIME" xml:space="preserve">
+    <value>剩余时间</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_RESET" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_RESTART" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="LUBRICATION" xml:space="preserve">
+    <value>润滑周期设定</value>
+  </data>
+  <data name="LUBRICATION_SETTING" xml:space="preserve">
+    <value>润滑油注射时间设定</value>
+  </data>
+  <data name="LUBRICATION_HOUR" xml:space="preserve">
+    <value>时间</value>
+  </data>
+  <data name="LUBRICATION_NOW" xml:space="preserve">
+    <value>是否要现在注入润滑油？</value>
+  </data>
+  <data name="USER_ACCOUNT_NEW" xml:space="preserve">
+    <value>新建帐户</value>
+  </data>
+  <data name="USER_ACCUUNT_MODIFY" xml:space="preserve">
+    <value>修改帐户</value>
+  </data>
+  <data name="USER_ACCOUNT_DELETE" xml:space="preserve">
+    <value>删除帐户</value>
+  </data>
+  <data name="USER_ACCOUNT_LEVEL" xml:space="preserve">
+    <value>账户等级</value>
+  </data>
+  <data name="USER_ACCOUNT_USER_NAME" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="USER_ACCOUNT_PASSWORD" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="USER_ACCOUNT_PASSWORD_CONFIRM" xml:space="preserve">
+    <value>确认密码</value>
+  </data>
+  <data name="USER_ACCOUNT_CURRENT_PASSWORD" xml:space="preserve">
+    <value>当前密码</value>
+  </data>
+  <data name="USER_ACCOUNT_NEW_PASSWORD" xml:space="preserve">
+    <value>新密码</value>
+  </data>
+  <data name="USER_ACCOUNT_BUTTON_REG" xml:space="preserve">
+    <value>注册</value>
+  </data>
+  <data name="USER_ACCOUNT_BUTTON_MODIFY" xml:space="preserve">
+    <value>修改</value>
+  </data>
+  <data name="USER_ACCOUNT_SELECTE_ACCOUNT" xml:space="preserve">
+    <value>选择帐户</value>
+  </data>
+  <data name="USER_ACCOUNT_BUTTON_DELETE" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="PVCYCLE" xml:space="preserve">
+    <value>信息保存周期</value>
+  </data>
+  <data name="PVCYCLE_USE" xml:space="preserve">
+    <value>启用PV日志</value>
+  </data>
+  <data name="ERROR_LOG_DATE" xml:space="preserve">
+    <value>日期</value>
+  </data>
+  <data name="ERROR_LOG_MESSAGE" xml:space="preserve">
+    <value>错误提示信息</value>
+  </data>
+  <data name="ERROR_LOG_STATUS" xml:space="preserve">
+    <value>错误状态</value>
+  </data>
+  <data name="ERROR_LOG_FILENAME" xml:space="preserve">
+    <value>文件名</value>
+  </data>
+  <data name="ERROR_LOG_AND_PV_LOG_BUTTON_RESET" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="USER_SETTING_MACHINE" xml:space="preserve">
+    <value>设备</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_PORT" xml:space="preserve">
+    <value>端口号</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_COMPANY" xml:space="preserve">
+    <value>公司</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_TYPE" xml:space="preserve">
+    <value>模型类型</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_BLOWER" xml:space="preserve">
+    <value>鼓风机电机 </value>
+  </data>
+  <data name="USER_SETTING_MACHINE_CVS" xml:space="preserve">
+    <value>C/V速度</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_CVW" xml:space="preserve">
+    <value>C/V宽度</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_WITDH_ORIGIN" xml:space="preserve">
+    <value>宽度原点</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_LUBRICATION" xml:space="preserve">
+    <value>喷油</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_SAVE_LOG" xml:space="preserve">
+    <value>PV日志</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_MAX_TEMP" xml:space="preserve">
+    <value>最大温度</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_TEMP_OFFSET" xml:space="preserve">
+    <value>温度偏移</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_USE_TOP_TEMP" xml:space="preserve">
+    <value>使用上部温度</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_PCBMONITOR" xml:space="preserve">
+    <value>PCB监控器(C/V轨数量)</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_AUTOSTOP_TIME" xml:space="preserve">
+    <value>自动停止时间</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_IMAGE_TYPE" xml:space="preserve">
+    <value>图像类型</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_COOL_MOTOR_ON_OFF" xml:space="preserve">
+    <value>冷却电机On</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_LANGUAGE" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_FRONT_ZONE_CHANNEL" xml:space="preserve">
+    <value>入口区通道</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_CV_DIRECTION" xml:space="preserve">
+    <value>C/V方向</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_CLEAN_MODE" xml:space="preserve">
+    <value>清洗模式</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_BLOWER_FAN_UNIT" xml:space="preserve">
+    <value>鼓风机电机速度单位</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_SPEED_UNIT" xml:space="preserve">
+    <value>速度单位</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_ZONE_COUNT" xml:space="preserve">
+    <value>区数量</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_COOL_COUNT" xml:space="preserve">
+    <value>冷却区数量</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_SMEMA" xml:space="preserve">
+    <value>SMEMA功能</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_TEMP_CLEARANCE" xml:space="preserve">
+    <value>实际温度补正</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP" xml:space="preserve">
+    <value>启动阶段</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_SELECT" xml:space="preserve">
+    <value>选择启动阶段</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_2STEP" xml:space="preserve">
+    <value>第二个启动阶段</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_3STEP" xml:space="preserve">
+    <value>第三个启动阶段</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_SETTING_FIRST_RUN" xml:space="preserve">
+    <value>设定初步启动</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_SETTING_SECOND_RUN" xml:space="preserve">
+    <value>设定第二启动</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_SETTING_THIRS_RUN" xml:space="preserve">
+    <value>设定第三启动</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_NOTICE" xml:space="preserve">
+    <value> [错误]请选择未指定区！</value>
+  </data>
+  <data name="USER_SETTING_RANGE" xml:space="preserve">
+    <value>范围</value>
+  </data>
+  <data name="USER_SETTING_RANGE_TEMP_LIMIT" xml:space="preserve">
+    <value>温度限制</value>
+  </data>
+  <data name="USER_SETTING_RANGE_ALL_APPLY" xml:space="preserve">
+    <value>全部适用</value>
+  </data>
+  <data name="USER_SETTING_RANGE_LOWER" xml:space="preserve">
+    <value>下限值</value>
+  </data>
+  <data name="USER_SETTING_RANGE_UPPER" xml:space="preserve">
+    <value>上限值</value>
+  </data>
+  <data name="USER_SETTING_RANGE_CVS_LIMIT" xml:space="preserve">
+    <value> C/V速度限制(mm)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_CVW_LIMIT" xml:space="preserve">
+    <value> C/V宽度限制(mm)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_FAN_LIMIT" xml:space="preserve">
+    <value>输入限制(hz)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_PCB_STOP_LIMIT" xml:space="preserve">
+    <value>基板停止限制</value>
+  </data>
+  <data name="USER_SETTING_RANGE_OXGEN_LIMIT" xml:space="preserve">
+    <value>氧气限制</value>
+  </data>
+  <data name="USER_SETTING_RANGE_AUTO_PSA_SWING_TIME_SETVALUE" xml:space="preserve">
+    <value>自动PSA Swing时间设定值(ppm或Voltage)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_PPM_MIN" xml:space="preserve">
+    <value> ppm[Min]</value>
+  </data>
+  <data name="USER_SETTING_RANGE_PPM_MAX" xml:space="preserve">
+    <value> ppm[Max]</value>
+  </data>
+  <data name="USER_SETTING_RANGE_FLOWRATE" xml:space="preserve">
+    <value>流量[L/min]</value>
+  </data>
+  <data name="USER_SETTING_RANGE_CONTROL_PURITY" xml:space="preserve">
+    <value>可控制的纯度[ppm]</value>
+  </data>
+  <data name="USER_SETTING_MESSAGE" xml:space="preserve">
+    <value>错误提示信息</value>
+  </data>
+  <data name="USER_SETTING_MESSAGE_ERROR_ENGLISH" xml:space="preserve">
+    <value>错误[英语]</value>
+  </data>
+  <data name="USER_SETTING_MESSAGE_ERROR_KOREAN" xml:space="preserve">
+    <value>错误[韩语]</value>
+  </data>
+  <data name="USER_SETTING_MESSAGE_ERROR_MAINTENANCE" xml:space="preserve">
+    <value>维护</value>
+  </data>
+  <data name="USER_SETTING_FLOWRATE" xml:space="preserve">
+    <value>流量控制</value>
+  </data>
+  <data name="USER_SETTING_FLOWRATE_NUMBER" xml:space="preserve">
+    <value>号码</value>
+  </data>
+  <data name="USER_SETTING_FLOWRATE_VOLT" xml:space="preserve">
+    <value>电压[0-10V]</value>
+  </data>
+  <data name="UNIT_FLOWRATE_L_PER_MIN" xml:space="preserve">
+    <value> L/min</value>
+  </data>
+  <data name="UNIT_FLOWRATE_CUBE_PER_HOUR" xml:space="preserve">
+    <value> ㎥/h</value>
+  </data>
+  <data name="UNIT_FLOWRATE_SCFH" xml:space="preserve">
+    <value>SCFH</value>
+  </data>
+  <data name="UNIT_FLOWRATE_O2_PPM" xml:space="preserve">
+    <value> ppm</value>
+  </data>
+  <data name="TEMPERATURE_CALIBRATION" xml:space="preserve">
+    <value>温度校正中</value>
+  </data>
+  <data name="TEMPERATURE_STABILIZATION" xml:space="preserve">
+    <value>温度稳定化</value>
+  </data>
+  <data name="MANAGER" xml:space="preserve">
+    <value>管理员</value>
+  </data>
+  <data name="OPERATOR" xml:space="preserve">
+    <value>负责人(RP)</value>
+  </data>
+  <data name="FILE_INFORATION" xml:space="preserve">
+    <value>文件信息</value>
+  </data>
+  <data name="ADVANCE_PARTIAL_COMBO_2STEP" xml:space="preserve">
+    <value>第二阶</value>
+  </data>
+  <data name="ADVANCE_PARTIAL_COMBO_3STEP" xml:space="preserve">
+    <value>第三阶段</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SENSOR_PERIOD_SETTING" xml:space="preserve">
+    <value>基板掉落设定</value>
+  </data>
+  <data name="LblCvwOffset" xml:space="preserve">
+    <value>C/V宽度补偿值</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_DISABLE" xml:space="preserve">
+    <value>不使用</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_NOTIFY" xml:space="preserve">
+    <value>通知阶段</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_WARNING" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_CRITICAL_WARNING" xml:space="preserve">
+    <value>严重警告</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_CRITICAL_ALARM" xml:space="preserve">
+    <value>严重警报</value>
+  </data>
+  <data name="SERIAL_PORT" xml:space="preserve">
+    <value>串行端口</value>
+  </data>
+  <data name="OPEN" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="SAVE_AS" xml:space="preserve">
+    <value>另存为</value>
+  </data>
+  <data name="EDIT" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="DELETE" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="AUTO_OPEN" xml:space="preserve">
+    <value>自动打开</value>
+  </data>
+  <data name="SETUP" xml:space="preserve">
+    <value>设定</value>
+  </data>
+  <data name="OPERATE" xml:space="preserve">
+    <value>局部运转</value>
+  </data>
+  <data name="USE_TEMP_CALB" xml:space="preserve">
+    <value>使用温度校正</value>
+  </data>
+  <data name="USE_O2_CONTROL_AUTO" xml:space="preserve">
+    <value>自动运转O2控制</value>
+  </data>
+  <data name="USE_WEEK_TIMER" xml:space="preserve">
+    <value>周(Week)计时器运转中</value>
+  </data>
+  <data name="NOT_USE_AUTO_PSA" xml:space="preserve">
+    <value>目前没有使用自动PSA</value>
+  </data>
+  <data name="USE_AUTO_PSA" xml:space="preserve">
+    <value>正在使用自动PSA</value>
+  </data>
+  <data name="MAIN_ZONE_TOP" xml:space="preserve">
+    <value>区</value>
+  </data>
+  <data name="MAIN_ZONE_BOT" xml:space="preserve">
+    <value>区</value>
+  </data>
+  <data name="HELP" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="TRANSFERRING_DATA" xml:space="preserve">
+    <value>正在传送数值。</value>
+  </data>
+  <data name="TOOL_TIP_AUTO" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="TOOL_TIP_AUTO_STOP" xml:space="preserve">
+    <value>自动停止</value>
+  </data>
+  <data name="TOOL_TIP_MANUAL" xml:space="preserve">
+    <value>手动</value>
+  </data>
+  <data name="TOOL_TIP_CLEAN" xml:space="preserve">
+    <value>清洗模式</value>
+  </data>
+  <data name="TOOL_TIP_ERROR_CLEAN" xml:space="preserve">
+    <value>清除错误</value>
+  </data>
+  <data name="TOOL_TIP_BUZZER_OFF" xml:space="preserve">
+    <value>关闭蜂鸣器</value>
+  </data>
+  <data name="TOOL_TIP_PCB_REMOVE" xml:space="preserve">
+    <value>清除基板</value>
+  </data>
+  <data name="TOOL_TIP_BOARD_COUNT_RESET" xml:space="preserve">
+    <value>基板数量重置</value>
+  </data>
+  <data name="TOOL_TIP_EXIT" xml:space="preserve">
+    <value>关闭程序</value>
+  </data>
+  <data name="AUTO_LOGOUT_TIME_SETTING" xml:space="preserve">
+    <value>自动注销时间</value>
+  </data>
+  <data name="FONT_SIZE" xml:space="preserve">
+    <value>字号</value>
+  </data>
+  <data name="N2_VOLUME" xml:space="preserve">
+    <value>Eco PSA</value>
+  </data>
+  <data name="AVERAGE_MONTHLY_CONSUMPTION" xml:space="preserve">
+    <value>月平均使用量</value>
+  </data>
+  <data name="AVERAGE_DAILY_CONSUMPTION" xml:space="preserve">
+    <value>每日平均使用量</value>
+  </data>
+  <data name="AVERAGE_MONTHLY_FLOW_CONSUMPTION" xml:space="preserve">
+    <value>月平均使用量</value>
+  </data>
+  <data name="AVERAGE_DAILY_FLOW_CONSUMPTION" xml:space="preserve">
+    <value>每日平均使用量</value>
+  </data>
+  <data name="LEGEND" xml:space="preserve">
+    <value>传说</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_MACHINE" xml:space="preserve">
+    <value>设备</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_HEATEING_STEP" xml:space="preserve">
+    <value>启动阶段</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_LIMIT" xml:space="preserve">
+    <value>限制</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_MESSAGE" xml:space="preserve">
+    <value>错误提示信息</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_FLUX_RATE_CONTROL" xml:space="preserve">
+    <value>Eco PSA</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_MOTOR_SENSOR" xml:space="preserve">
+    <value>电机传感器及流量</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_IO_MONITORING" xml:space="preserve">
+    <value>IO显示</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_CHANNEL_USE" xml:space="preserve">
+    <value>频道使用</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_N2_AIR" xml:space="preserve">
+    <value> N2</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_PC_OFF" xml:space="preserve">
+    <value>PCOFF</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PORT_REFLOW" xml:space="preserve">
+    <value>端口(Reflow)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PORT_UPS" xml:space="preserve">
+    <value>端口(UPS)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_FRONT_CHANNEL" xml:space="preserve">
+    <value>入口区通道</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_COMPANY" xml:space="preserve">
+    <value>公司</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_USE_TOP_TEMP" xml:space="preserve">
+    <value>使用上部温度</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_SECS_GEM" xml:space="preserve">
+    <value>SECS</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CONVEYOR_DIRECTION" xml:space="preserve">
+    <value>C/V方向</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_MODEL_TYPE" xml:space="preserve">
+    <value>模型类型</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_TYPE" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CLEANING_MODE" xml:space="preserve">
+    <value>清洗模式</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_BLOWER" xml:space="preserve">
+    <value>鼓风机电机 </value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_BLOWER_UNIT" xml:space="preserve">
+    <value>鼓风机电机速度单位</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CONVEYOR_SPEED" xml:space="preserve">
+    <value>C/V速度</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_SPEED_UNIT" xml:space="preserve">
+    <value>速度单位</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CONVEYOR_WIDTH" xml:space="preserve">
+    <value>C/V宽度</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_ZONE_COUNT" xml:space="preserve">
+    <value>区数量</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CONVEYOR_ORIGIN" xml:space="preserve">
+    <value>宽度原点</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PCB_MONITOR_CONVEYOR_RAIL_COUNT" xml:space="preserve">
+    <value>PCB监控器(C/V轨数量)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_COOLING_COUNT" xml:space="preserve">
+    <value>冷却区数量</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_OIL_LUBRICATION" xml:space="preserve">
+    <value>喷油</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_AUTO_STOP_TIME" xml:space="preserve">
+    <value>自动停止时间</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_LOG" xml:space="preserve">
+    <value>日志</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_SAVE_CYCLE" xml:space="preserve">
+    <value>保存周期</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_N2_QUICK_CHARGE" xml:space="preserve">
+    <value>快速充氮(N2)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_N2_EXCLUSIVE" xml:space="preserve">
+    <value> N2 专用</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_USE_SCANNER" xml:space="preserve">
+    <value>Scanner使用</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CHANGE" xml:space="preserve">
+    <value>更改</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PSA" xml:space="preserve">
+    <value>PSA</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_MAX_TEMP" xml:space="preserve">
+    <value>最大温度</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_COOL_MOTOR_ON_OFF" xml:space="preserve">
+    <value>冷却电机On</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PSA_TUNING_DISPLAY" xml:space="preserve">
+    <value>PSA调整显示</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_TEMP_OFFSET" xml:space="preserve">
+    <value>温度偏移</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_LANGUAGE" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_SMEMA" xml:space="preserve">
+    <value>SMEMA</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_TEMPERATURE_COLOR" xml:space="preserve">
+    <value>温度颜色</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HEATING_COLOR" xml:space="preserve">
+    <value>加热</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_FRONT_COLOR" xml:space="preserve">
+    <value>Front</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_COOLING_COLOR" xml:space="preserve">
+    <value>冷却</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_INNER_PURITY" xml:space="preserve">
+    <value>内部纯度</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_IO_MONITOR" xml:space="preserve">
+    <value>IO显示</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_LEGEND" xml:space="preserve">
+    <value>Legend</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_IMAGE_TYPE" xml:space="preserve">
+    <value>Image type</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_TEMPERATURE_SAMPLE" xml:space="preserve">
+    <value>Temp. Sample</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_ASSIGN" xml:space="preserve">
+    <value>Channel Assign(1~32)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_TOP" xml:space="preserve">
+    <value>上部</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_BOT" xml:space="preserve">
+    <value>下部</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_FRONT" xml:space="preserve">
+    <value>入口区</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_COOLING" xml:space="preserve">
+    <value>冷却区</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CHANNEL_NOT_ASSIGN_DEFAULT_TEMP_SETTING" xml:space="preserve">
+    <value>Channel Not Assign , Default temp set</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CHANNEL_NOT_ASSIGN_DEFAULT_TEMP_SETTING_CHANNEL" xml:space="preserve">
+    <value>频道</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CHANNEL_NOT_ASSIGN_DEFAULT_TEMP_SETTING_SET_TEMP" xml:space="preserve">
+    <value>设定温度(℃)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CALIBRATION_TEMP" xml:space="preserve">
+    <value>实际温度补正(℃)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CALIBRATION_TEMP_ALL_APPLY" xml:space="preserve">
+    <value>全部适用</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CALIBRATION_TEMP_TOP" xml:space="preserve">
+    <value>上部</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CALIBRATION_TEMP_BOTTOM" xml:space="preserve">
+    <value>下部</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP" xml:space="preserve">
+    <value>启动阶段</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_SELECT_RUN_STEP" xml:space="preserve">
+    <value>选择启动阶段</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_2ND_RUN_STEP" xml:space="preserve">
+    <value>第二个启动阶段</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_3RD_RUN_STEP" xml:space="preserve">
+    <value>第三个启动阶段</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_1ST_RUN_SETTING" xml:space="preserve">
+    <value>设定第一启动</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_2ND_RUN_SETTING" xml:space="preserve">
+    <value>设定第二启动</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_3RD_RUN_SETTING" xml:space="preserve">
+    <value>设定第三启动</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_ERROR_SELECT_UNSPECIFIED_ZONE" xml:space="preserve">
+    <value>[错误]请选择未指定区！</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_AUTO_PSA_SWING_TIME_SETTING" xml:space="preserve">
+    <value>自动PSA Swing时间设定值(ppm或Voltage)</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_FLOWRATE_L_MIN" xml:space="preserve">
+    <value>流量(L)</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_CONTROL_PURITY_PPM" xml:space="preserve">
+    <value>可控制的纯度(ppm)</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_OIL_LUBRICATION" xml:space="preserve">
+    <value>喷油时间</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_OIL_LUBRICATION_MIN" xml:space="preserve">
+    <value>MIN（时间）</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_OIL_LUBRICATION_MAX" xml:space="preserve">
+    <value>MAX（时间）</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_OIL_LUBRICATION_DEFAULT" xml:space="preserve">
+    <value>默认值(时间)</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_NUMBER" xml:space="preserve">
+    <value>Number</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_VOLT" xml:space="preserve">
+    <value>电压[0-10V]</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_FLOW_RATE_L_MIN" xml:space="preserve">
+    <value>流量[L/min]</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_FLOW_RATE_M3_H" xml:space="preserve">
+    <value>流量[㎥/h]</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_FLOW_RATE_SCFH" xml:space="preserve">
+    <value>流量[SCFH]</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_SWINGTIME" xml:space="preserve">
+    <value>SwingTime[sec]</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_OPERATE_TYPE" xml:space="preserve">
+    <value>Machine type</value>
+  </data>
+  <data name="SYSTEM_SETTING_LINE_NUMBER" xml:space="preserve">
+    <value>Line number</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE" xml:space="preserve">
+    <value>电力</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_USE_VOLTAGE" xml:space="preserve">
+    <value>使用功率显示</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_USE_FLOWRATE" xml:space="preserve">
+    <value>使用流量显示</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_USE_MOTOR_SENSOR" xml:space="preserve">
+    <value>Use motor sensor</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_FLOW_RATE_UNIT" xml:space="preserve">
+    <value>Flow rate unit</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_TOP" xml:space="preserve">
+    <value>上部</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_BOTTOM" xml:space="preserve">
+    <value>下部</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_COOLING" xml:space="preserve">
+    <value>冷却</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_IO_MONITOR_INI_FILE" xml:space="preserve">
+    <value>IO显示INI文件</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_EXPORT_INI" xml:space="preserve">
+    <value>INI显示</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_INPUT" xml:space="preserve">
+    <value>输入</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_OUTPUT" xml:space="preserve">
+    <value>输出</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_ADDRESS" xml:space="preserve">
+    <value>地址</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_NAME" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="SYSTEM_SETTING" xml:space="preserve">
+    <value>系统设定</value>
+  </data>
+  <data name="IO_MONITOR_MODULE" xml:space="preserve">
+    <value>模块</value>
+  </data>
+  <data name="IO_MONITOR_SYSTEM" xml:space="preserve">
+    <value>IO显示装置</value>
+  </data>
+  <data name="MULTI_TASKING" xml:space="preserve">
+    <value>多工作业(&amp;M)</value>
+  </data>
+  <data name="START" xml:space="preserve">
+    <value>START</value>
+  </data>
+  <data name="CLOSE" xml:space="preserve">
+    <value>CLOSE</value>
+  </data>
+  <data name="YURA_SERVER_IP" xml:space="preserve">
+    <value>Server IP</value>
+  </data>
+  <data name="YURA_SERVER_PORT" xml:space="preserve">
+    <value>Server Port</value>
+  </data>
+  <data name="YURA_SERVER_NETWORK_USE" xml:space="preserve">
+    <value>Network Use</value>
+  </data>
+  <data name="YURA_SERVER_MARK_NUMBER" xml:space="preserve">
+    <value>Mark Number</value>
+  </data>
+  <data name="YURA_SERVER_SELECT_CODE" xml:space="preserve">
+    <value>Select Code</value>
+  </data>
+  <data name="YURA_SERVER_INSERT_CODE" xml:space="preserve">
+    <value>Insert Code</value>
+  </data>
+  <data name="YURA_PHASE" xml:space="preserve">
+    <value>次数</value>
+  </data>
+  <data name="YURA_USE_COMPRESS" xml:space="preserve">
+    <value>使用压缩</value>
+  </data>
+  <data name="YURA_INSERT_WHEN_ENTR" xml:space="preserve">
+    <value>投入口时发送质量信息</value>
+  </data>
+  <data name="YURA_INSERT_WHEN_EXIT" xml:space="preserve">
+    <value>排出时发送质量信息</value>
+  </data>
+  <data name="YURA_PROC_SELECT_CODE" xml:space="preserve">
+    <value>工序查询代码</value>
+  </data>
+  <data name="YURA_PROC_INSERT_CODE" xml:space="preserve">
+    <value>工序输入代码</value>
+  </data>
+  <data name="YURA_PROC_VALID_NUM" xml:space="preserve">
+    <value>工序有效次数</value>
+  </data>
+  <data name="YURA_PROC_CHECK" xml:space="preserve">
+    <value>使用工序检查</value>
+  </data>
+  <data name="YURA_EQID" xml:space="preserve">
+    <value>设备 ID</value>
+  </data>
+  <data name="CompanyLabel_Preference" xml:space="preserve">
+    <value>公司</value>
+  </data>
+  <data name="CFG_BUZZER_DISABLE" xml:space="preserve">
+    <value>Buzzer Disable</value>
+  </data>
+  <data name="CFG_COOL_SV_INVISIBLE" xml:space="preserve">
+    <value>Cool SV Invisible</value>
+  </data>
+  <data name="OPERATOR_EX" xml:space="preserve">
+    <value>Operator Ex</value>
+  </data>
+  <data name="MESSAGE_OPERATOR_EX_LOGIN" xml:space="preserve">
+    <value>Operator Ex login.</value>
+  </data>
+  <data name="TmpErrAlarmSetting" xml:space="preserve">
+    <value>Temperature Error Setting</value>
+  </data>
+  <data name="TmpUpperLimit" xml:space="preserve">
+    <value>Upper Limit</value>
+  </data>
+  <data name="TmpLowerLimit" xml:space="preserve">
+    <value>Lower Limit</value>
+  </data>
+  <data name="TmpUpperLimit1" xml:space="preserve">
+    <value>Up</value>
+  </data>
+  <data name="TmpLowerLimit1" xml:space="preserve">
+    <value>Low</value>
+  </data>
+  <data name="TmpAllApply" xml:space="preserve">
+    <value>All Apply</value>
+  </data>
+  <data name="AutoAcwTitle" xml:space="preserve">
+    <value>防反输送带宽度（mm）</value>
+  </data>
+  <data name="TmpWarnHeat" xml:space="preserve">
+    <value>Heat</value>
+  </data>
+  <data name="TmpWarnEnt" xml:space="preserve">
+    <value>Ent</value>
+  </data>
+  <data name="TmpWarnCool" xml:space="preserve">
+    <value>Cool</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_ERROR" xml:space="preserve">
+    <value>通信错误</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_PORT_OPEN_FAILED" xml:space="preserve">
+    <value>原因：串行端口打开失败</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_PORT_CLOSED" xml:space="preserve">
+    <value>原因：串行端口已关闭</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_NO_RESPONSE" xml:space="preserve">
+    <value>原因：PLC 无响应</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_INVALID_RESPONSE" xml:space="preserve">
+    <value>原因：PLC 响应数据错误</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_PLC_RESPONSE_ERROR" xml:space="preserve">
+    <value>原因：PLC 返回错误代码</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_SERIAL_PORT_ERROR" xml:space="preserve">
+    <value>原因：串行端口错误</value>
+  </data>
+  <data name="MESSAGE_WEEKLY_TIMER_IS_IN_OPERATION_CAN_NOT_BE_SHUT_DOWN" xml:space="preserve">
+    <value>周定时器在运转中，无法结束。</value>
+  </data>
+  <data name="MESSAGE_MACHINE_IS_WORKING_DO_YOU_WANT_TO_END_WORK" xml:space="preserve">
+    <value>设备在运转中，是否要结束作业？</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_AUTO_MODE" xml:space="preserve">
+    <value>是否要转换到“自动”模式？</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_AUTO_MODE_WITH_CONVEYOR_WIDTH_ADJUST" xml:space="preserve">
+    <value>目前的输送带宽度值与设定值不同。是否要把作业模式转换到自动模式？</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_AUTOSTOP_MODE" xml:space="preserve">
+    <value>是否要转换到“自动停止”模式？</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_MANUAL_MODE" xml:space="preserve">
+    <value>是否要把作业模式转换到手动模式？</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_CLEAN_MODE" xml:space="preserve">
+    <value>是否要把作业模式转换到清洗模式？</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_STOP_MODE" xml:space="preserve">
+    <value>是否要把作业模式转换到停止模式？</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_BYPASS_MODE" xml:space="preserve">
+    <value>是否要把作业模式转换到旁通模式？</value>
+  </data>
+  <data name="MESSAGE_STOP_OF_OPERATION_CAN_STRESS_THE_EQUIPMENT_REALLY_SURE_YOU_WANT_TO_STOP" xml:space="preserve">
+    <value>设备在运转过程中停止时会对设备造成损害。是否要停止？</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_REMOVE_PCB" xml:space="preserve">
+    <value>您确定要删除的PCB板？</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_INITIALIZE_THE_QUANTITY_PCB_PRODUCTION" xml:space="preserve">
+    <value>是否要把PCB生产数量初始化？</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_INITIALIZE_THE_DATA" xml:space="preserve">
+    <value>是否要把数据初始化？</value>
+  </data>
+  <data name="MESSAGE_AUTOMATIC_LOGIN" xml:space="preserve">
+    <value>已自动登录。</value>
+  </data>
+  <data name="MESSAGE_LOGIN_REQUIRED" xml:space="preserve">
+    <value>必须登录。</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_1_DIEFFERS_FROM_THE_SET_VALUE" xml:space="preserve">
+    <value>输送带1的宽度值与设定值不同。</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_2_DIEFFERS_FROM_THE_SET_VALUE" xml:space="preserve">
+    <value>输送带2的宽度值与设定值不同。</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_1_WIDTH_CHANGE" xml:space="preserve">
+    <value>正在更改输送带1的宽度。</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_2_WIDTH_CHANGE" xml:space="preserve">
+    <value>正在更改输送带2的宽度。</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_1_WIDTH_WAS_A_COMPLETE_CHANGE" xml:space="preserve">
+    <value>正在更改输送带1的宽度。</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_2_WIDTH_WAS_A_COMPLETE_CHANGE" xml:space="preserve">
+    <value>更改了输送带2的宽度。</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_1_WIDTH_CHANGE" xml:space="preserve">
+    <value>Anti-Conveyor 1 witdh change.</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_2_WIDTH_CHANGE" xml:space="preserve">
+    <value>Anti-Conveyor 2 witdh change.</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_1_WIDTH_WAS_A_COMPLETE_CHANGE" xml:space="preserve">
+    <value>Anti-Conveyor 1 width was a complete change.</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_2_WIDTH_WAS_A_COMPLETE_CHANGE" xml:space="preserve">
+    <value>Anti-Conveyor 2 width was a complete change.</value>
+  </data>
+  <data name="MESSAGE_TEMPERATURE_STABILIZATION_HAS_BEEN_COMPLETED" xml:space="preserve">
+    <value>完成了温度稳定化。</value>
+  </data>
+  <data name="MESSAGE_TEMPERATURE_SETTING_CAHNGE_AND_STABILIZTION" xml:space="preserve">
+    <value>正在进行温度的设定及稳定化。</value>
+  </data>
+  <data name="MESSAGE_CLEAN_IS_COMPLETE" xml:space="preserve">
+    <value>清洗完毕。</value>
+  </data>
+  <data name="MESSAGE_ADMINISTRATOR_LOGIN" xml:space="preserve">
+    <value>以管理员资格完成了登录。</value>
+  </data>
+  <data name="MESSAGE_OPERATOR_LOGIN" xml:space="preserve">
+    <value>Operator login.</value>
+  </data>
+  <data name="MESSAGE_CHANGE_AUTO_MODE" xml:space="preserve">
+    <value>成功地转换到自动模式。</value>
+  </data>
+  <data name="MESSAGE_CHANGE_AUTOSTOP_MODE" xml:space="preserve">
+    <value>成功地转换到自动停止模式。</value>
+  </data>
+  <data name="MESSAGE_CHANGE_MANUAL_MODE" xml:space="preserve">
+    <value>成功地转换到手动模式。</value>
+  </data>
+  <data name="MESSAGE_CHANGE_CLEAN_MODE" xml:space="preserve">
+    <value>成功地转换到清洗模式。</value>
+  </data>
+  <data name="MESSAGE_CHANGE_STOP_MODE" xml:space="preserve">
+    <value>成功地转换到停止模式。</value>
+  </data>
+  <data name="MESSAGE_CHANGE_BYPASS_MODE" xml:space="preserve">
+    <value>成功地转换到旁通(BY PASS)模式。</value>
+  </data>
+  <data name="MESSAGE_FILE_NOTICE_N2BLOCKTIME" xml:space="preserve">
+    <value>N2关闭时间</value>
+  </data>
+  <data name="MESSAGE_PASSWORD_IS_INCORRECT" xml:space="preserve">
+    <value>密码错误。</value>
+  </data>
+  <data name="MESSAGE_USER_NAME_DOES_NOT_EXIST" xml:space="preserve">
+    <value>该用户名不存在。</value>
+  </data>
+  <data name="MESSAGE_FILE_DELETE" xml:space="preserve">
+    <value>是否要删除？</value>
+  </data>
+  <data name="MESSAGE_FILE_EDIT" xml:space="preserve">
+    <value>是否要编辑？</value>
+  </data>
+  <data name="MESSAGE_FILE_OPEN" xml:space="preserve">
+    <value>是否要打开？</value>
+  </data>
+  <data name="MESSAGE_FILE_SAVE" xml:space="preserve">
+    <value>是否要保存？</value>
+  </data>
+  <data name="MESSAGE_THE_SAME_FILE_NAE_ALREADY_EXISTS_DO_YOU_WANT_TO_OVERWRITE_IT" xml:space="preserve">
+    <value>该文件名已存在。是否要覆盖？</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_DELETE_FILE" xml:space="preserve">
+    <value>是否要删除该文件？</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_WIDTH_ADJUST" xml:space="preserve">
+    <value>是否要调整输送带宽度？ </value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_WIDTH_ADJUST" xml:space="preserve">
+    <value>Would you want to adjust the anti-conveyor width?</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_WIDTH_ADJUST_WHEN_DIFFERENCE_SV_WITH_PV" xml:space="preserve">
+    <value>目前的输送带宽度值与设定值不同。是否要更改输送带宽度值？ </value>
+  </data>
+  <data name="M0001" xml:space="preserve">
+    <value>The SV and PV of the anti-conveyor width are different.</value>
+  </data>
+  <data name="M0002" xml:space="preserve">
+    <value>Would you adjust the anti-conveyor width?</value>
+  </data>
+  <data name="M0003" xml:space="preserve">
+    <value>Would you change the auto mode?</value>
+  </data>
+  <data name="MESSAGE_SET_VALUE_IS_INCORRECT_PLEASE_RE_ENTER" xml:space="preserve">
+    <value>设定值不正确。请重新输入。</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_DOES_NOT_WORK_CONVEYOR_TO_OPERATE" xml:space="preserve">
+    <value>输送带不动作。是否要运转输送带？ </value>
+  </data>
+  <data name="MESSAGE_LUBRICATION_IS_NOT_TO_STOP_THE_CONVEYOR" xml:space="preserve">
+    <value>输送带处于停止状态，无法注油。</value>
+  </data>
+  <data name="MESSAGE_MODIFIED_COMPLETE" xml:space="preserve">
+    <value>调整完毕，</value>
+  </data>
+  <data name="MESSAGE_REALLY_WANT_TO_EDIT_IT" xml:space="preserve">
+    <value>确定要修改吗？</value>
+  </data>
+  <data name="MESSAGE_PLEASE_ENTER_THE_ID" xml:space="preserve">
+    <value>请输入ID。</value>
+  </data>
+  <data name="MESSAGE_ITS_NAME_IS_NOT_REGISTERED" xml:space="preserve">
+    <value>ID不正确。</value>
+  </data>
+  <data name="MESSAGE_PASSWORD_YOU_ENTERED_DO_NOT_MATCH_PLEASE_CHECK" xml:space="preserve">
+    <value>密码不一致，请确认密码。</value>
+  </data>
+  <data name="MESSAGE_USERNAME_OR_PASSWORD_IS_NOT_CORRECT" xml:space="preserve">
+    <value>用户名或密码不正确。</value>
+  </data>
+  <data name="MESSAGE_ADD_MANAGER_TO_COMPLEATE" xml:space="preserve">
+    <value>添加了管理员。</value>
+  </data>
+  <data name="MESSAGE_THE_SAME_USER_NAME_ALREADY_EXISTS" xml:space="preserve">
+    <value>该用户名已经存在。</value>
+  </data>
+  <data name="MESSAGE_ADD_OPERATOR_TO_COMPLEATE" xml:space="preserve">
+    <value>添加了负责人。</value>
+  </data>
+  <data name="MESSAGE_REALLY_WANT_TO_DELETE_IT" xml:space="preserve">
+    <value>确定要删除吗？</value>
+  </data>
+  <data name="MESSAGE_DELETE_TO_COMPLETE" xml:space="preserve">
+    <value>删除完毕。</value>
+  </data>
+  <data name="MESSAGE_DELETE_THE_DATA_SAVED_TODAY" xml:space="preserve">
+    <value>将删除今天保存的数据。确定要继续进行吗？</value>
+  </data>
+  <data name="MESSAGE_APPLY" xml:space="preserve">
+    <value>是否要应用？</value>
+  </data>
+  <data name="MESSAGE_NEED_32_CHANNEL" xml:space="preserve">
+    <value>32个通道是必需的。</value>
+  </data>
+  <data name="MESSAGE_YOU_CAN_NOT_USE_MORE_THAN_32_CHANNELS" xml:space="preserve">
+    <value>你不能使用超过32个频道。</value>
+  </data>
+  <data name="MESSAGE_CAN_NOT_BE_OPENED" xml:space="preserve">
+    <value>无法打开。</value>
+  </data>
+  <data name="MESSAGE_PSA_TO_OPERATE" xml:space="preserve">
+    <value>是否要运行PSA？</value>
+  </data>
+  <data name="MESSAGE_PSA_ON_WHEN_AUTO_CLEAN_MODE_TO_CHANGED" xml:space="preserve">
+    <value>转换清洗模式时运转PSA(自动模式，清洗模式)</value>
+  </data>
+  <data name="MESSAGE_PSA_OFF_WHEN_AUTOSTOP_STOP_MODE_TO_CHANGED" xml:space="preserve">
+    <value>转换模式时停止PSA(自动停止模式，停止模式)</value>
+  </data>
+  <data name="MESSAGE_START_TEMPERATURE_CALIBRATION" xml:space="preserve">
+    <value>温度校正开始。</value>
+  </data>
+  <data name="MESSAGE_COMPLETE_TEMPERATURE_CALIBRATION" xml:space="preserve">
+    <value>温度校正完毕。</value>
+  </data>
+  <data name="MESSAGE_STOP_TEMPERATURE_CALIBRATION" xml:space="preserve">
+    <value>温度校正停止。</value>
+  </data>
+  <data name="MESSAGE_START_N2_CALIBRATION" xml:space="preserve">
+    <value>N2校正开始。</value>
+  </data>
+  <data name="MESSAGE_COMPLETE_N2_CALIBRATION" xml:space="preserve">
+    <value>N2校正完毕。</value>
+  </data>
+  <data name="MESSAGE_STOP_N2_CALIBRATION" xml:space="preserve">
+    <value>N2校正停止。</value>
+  </data>
+  <data name="MESSAGE_NOTE_OXYGEN_AND_THERMOMETER_CALIBRATION_CONCURRENT_OPERATIONS" xml:space="preserve">
+    <value>注意：不能同时校正温度控制器与氧气控制器。</value>
+  </data>
+  <data name="MESSAGE_PLEASE_COMPLETE_OR_STOP_BY_AFTER_WORK_ONE_DEVICE" xml:space="preserve">
+    <value>等到一个设备结束或停止后再停止作业！</value>
+  </data>
+  <data name="MESSAGE_IS_GETTING_READY_TO_START_THE_CALIBRATION_REMINDING_TIME" xml:space="preserve">
+    <value>正在准备开始校正作业。剩余时间</value>
+  </data>
+  <data name="MESSAGE_INI_FILE_INVALID" xml:space="preserve">
+    <value>*.INI文件不正确。</value>
+  </data>
+  <data name="MESSAGE_PCB_WAS_NOT_DETECTED_N2_IS_BLOCKED" xml:space="preserve">
+    <value>由于没有投入PCB，将停止氮气(N2)供应。</value>
+  </data>
+  <data name="MESSAGE_PCB_WAS_DETECTED_N2_SUPPLY_TO_START" xml:space="preserve">
+    <value>由于投入了PCB，将开始供应氮气(N2)。</value>
+  </data>
+  <data name="MESSAGE_INI_FILE_VERSION_DOES_NOT_MATCH" xml:space="preserve">
+    <value>INI版本不匹配。</value>
+  </data>
+  <data name="MESSAGE_SSMC_SERVER_PORT_IS_IN_USE" xml:space="preserve">
+    <value>SSMC Server Port is in Use.</value>
+  </data>
+  <data name="AL0001" xml:space="preserve">
+    <value>紧急停止</value>
+  </data>
+  <data name="AL0002" xml:space="preserve">
+    <value>输送带速度错误</value>
+  </data>
+  <data name="AL0003" xml:space="preserve">
+    <value>输送带宽度错误</value>
+  </data>
+  <data name="AL0004" xml:space="preserve">
+    <value>调宽(防弯)错误</value>
+  </data>
+  <data name="AL0005" xml:space="preserve">
+    <value>过负荷错误</value>
+  </data>
+  <data name="AL0006" xml:space="preserve">
+    <value>PCB掉落错误</value>
+  </data>
+  <data name="AL0007" xml:space="preserve">
+    <value>PCB停止错误</value>
+  </data>
+  <data name="AL0008" xml:space="preserve">
+    <value>温度上限错误</value>
+  </data>
+  <data name="AL0009" xml:space="preserve">
+    <value>温度下限错误</value>
+  </data>
+  <data name="AL0010" xml:space="preserve">
+    <value>温度传感器错误</value>
+  </data>
+  <data name="AL0011" xml:space="preserve">
+    <value>高温错误</value>
+  </data>
+  <data name="AL0012" xml:space="preserve">
+    <value>[X115] BM/电机过热指示器错误</value>
+  </data>
+  <data name="AL0013" xml:space="preserve">
+    <value>盖被打开错误</value>
+  </data>
+  <data name="AL0014" xml:space="preserve">
+    <value>由于基板掉落而发生加热器停止错误</value>
+  </data>
+  <data name="AL0015" xml:space="preserve">
+    <value>由于温度错误而发生加热器停止错误</value>
+  </data>
+  <data name="AL0016" xml:space="preserve">
+    <value>[X000] 火灾报警错误</value>
+  </data>
+  <data name="AL0017" xml:space="preserve">
+    <value>氮气压力过低</value>
+  </data>
+  <data name="AL0018" xml:space="preserve">
+    <value>空气压力过低</value>
+  </data>
+  <data name="AL0019" xml:space="preserve">
+    <value>PPM设定错误</value>
+  </data>
+  <data name="AL0020" xml:space="preserve">
+    <value>[X010] 安全控制器错误</value>
+  </data>
+  <data name="AL0021" xml:space="preserve">
+    <value>排气错误</value>
+  </data>
+  <data name="AL0022" xml:space="preserve">
+    <value>RPPM 超出规格</value>
+  </data>
+  <data name="AL0023" xml:space="preserve">
+    <value>输送带宽度设定错误</value>
+  </data>
+  <data name="AL0024" xml:space="preserve">
+    <value>RS485通信错误</value>
+  </data>
+  <data name="AL0025" xml:space="preserve">
+    <value>风机动作错误</value>
+  </data>
+  <data name="AL0026" xml:space="preserve">
+    <value>RTPM错误</value>
+  </data>
+  <data name="AL0027" xml:space="preserve">
+    <value>N2流量誤差</value>
+  </data>
+  <data name="AL0028" xml:space="preserve">
+    <value>温度上限警报</value>
+  </data>
+  <data name="AL0029" xml:space="preserve">
+    <value>温度下限警报</value>
+  </data>
+  <data name="AL0030" xml:space="preserve">
+    <value>冷却器错误 (X012)</value>
+  </data>
+  <data name="AL0031" xml:space="preserve">
+    <value>停電 (X205)</value>
+  </data>
+  <data name="AL0032" xml:space="preserve">
+    <value>[X510] O₂ 分析仪流量错误（低于 150 L） | 冷水机错误 | [X305 (N70B92SD)] 氧分析仪故障（低于 300 mV）</value>
+  </data>
+  <data name="AL0033" xml:space="preserve">
+    <value>MOTOR STOP ERROR</value>
+  </data>
+  <data name="AL0034" xml:space="preserve">
+    <value>BARCODE SCANNER ERROR</value>
+  </data>
+  <data name="AL0035" xml:space="preserve">
+    <value>[SSMD] No PGM exists</value>
+  </data>
+  <data name="AL0036" xml:space="preserve">
+    <value>[SSMD] ADC Host Error</value>
+  </data>
+  <data name="AL0037" xml:space="preserve">
+    <value>防反输送带宽度超出允许范围</value>
+  </data>
+  <data name="AL0038" xml:space="preserve">
+    <value>防反输送带宽度超限</value>
+  </data>
+  <data name="AL0039" xml:space="preserve">
+    <value>吸力超出允许范围</value>
+  </data>
+  <data name="AL0040" xml:space="preserve">
+    <value>[RPMS] COM 错误</value>
+  </data>
+  <data name="AL0041" xml:space="preserve">
+    <value>[RPMS] RPM 错误</value>
+  </data>
+  <data name="AL0042" xml:space="preserve">
+    <value>MES 通信中断 | [PJ] MES 无响应错误</value>
+  </data>
+  <data name="AL0043" xml:space="preserve">
+    <value>1L 条码错误 | RTPM 通信中断 | [PJ] 条码错误</value>
+  </data>
+  <data name="AL0044" xml:space="preserve">
+    <value>2L 条码错误 | FMS 温度错误</value>
+  </data>
+  <data name="AL0045" xml:space="preserve">
+    <value>3L Barcode Error</value>
+  </data>
+  <data name="AL0046" xml:space="preserve">
+    <value>4L Barcode Error</value>
+  </data>
+  <data name="AL0047" xml:space="preserve">
+    <value>1L Scanner Error</value>
+  </data>
+  <data name="AL0048" xml:space="preserve">
+    <value>2L Scanner Error</value>
+  </data>
+  <data name="AL0049" xml:space="preserve">
+    <value>3L Scanner Error</value>
+  </data>
+  <data name="AL0050" xml:space="preserve">
+    <value>4L Scanner Error</value>
+  </data>
+  <data name="MESSAGE_OPERATOR_01" xml:space="preserve">
+    <value>All the blower Motors have not checked. Please, check all the blower Motors.</value>
+  </data>
+  <data name="MESSAGE_OPERATOR_02" xml:space="preserve">
+    <value>All the blower Motors have not checked. If you want to turn on the heaters, you have to check all the blower motors.</value>
+  </data>
+  <data name="M1000" xml:space="preserve">
+    <value>The production is NOT completed yet! Please, wait for minute.</value>
+  </data>
+  <data name="MOBIS_MENU" xml:space="preserve">
+    <value>现代摩比斯</value>
+  </data>
+  <data name="MOBIS_SETTING" xml:space="preserve">
+    <value>查看设置</value>
+  </data>
+  <data name="MOBIS_LOG" xml:space="preserve">
+    <value>查看日志</value>
+  </data>
+  <data name="MOBIS_EFFICIENCY" xml:space="preserve">
+    <value>查看加热器效率</value>
+  </data>
+  <data name="AutoStopDisable" xml:space="preserve">
+    <value>产品正在生产中，生产完成后才能切换为自动运行模式。</value>
+  </data>
+  <data name="SleepModeInterval" xml:space="preserve">
+    <value>延迟时间（时:分:秒）</value>
+  </data>
+  <data name="SleepModeAutoExe" xml:space="preserve">
+    <value>是否自动运行</value>
+  </data>
+  <data name="SleepModeLv1" xml:space="preserve">
+    <value>睡眠模式 Lv 1</value>
+  </data>
+  <data name="SleepModeLv2" xml:space="preserve">
+    <value>睡眠模式 Lv 2</value>
+  </data>
+  <data name="WakeupMode" xml:space="preserve">
+    <value>唤醒模式</value>
+  </data>
+  <data name="SleepMode" xml:space="preserve">
+    <value>睡眠模式</value>
+  </data>
+  <data name="SleepModeEnabled" xml:space="preserve">
+    <value>启用睡眠模式</value>
+  </data>
+  <data name="UseMonitoringOfFmsCirculationTemperature" xml:space="preserve">
+    <value>使用 FMS 循环温度监控</value>
+  </data>
+  <data name="EnabledFlashingUI" xml:space="preserve">
+    <value>启用稳定时 UI 点亮功能</value>
+  </data>
+  <data name="Enabled display out of range" xml:space="preserve">
+    <value>启用超出上/下限范围显示功能</value>
+  </data>
+  <data name="EnableDisplay_TC" xml:space="preserve">
+    <value>使用温度稳定状态显示</value>
+  </data>
+  <data name="EnableDisplay_SMEMA" xml:space="preserve">
+    <value>使用 SMEMA 状态显示</value>
+  </data>
+  <data name="EnableDisplay_N2" xml:space="preserve">
+    <value>使用氮气稳定状态显示</value>
+  </data>
+  <data name="RPMS_chkHideUI" xml:space="preserve">
+    <value>隐藏 UI</value>
+  </data>
+  <data name="ChkUseRPMS" xml:space="preserve">
+    <value>使用 RPMS</value>
+  </data>
+  <data name="RPMS_Tab" xml:space="preserve">
+    <value>RPMS 监控</value>
+  </data>
+  <data name="RPMS_Sets" xml:space="preserve">
+    <value>设定值</value>
+  </data>
+  <data name="RPMS_Ucls" xml:space="preserve">
+    <value>上限值（rpm）</value>
+  </data>
+  <data name="RPMS_Lcls" xml:space="preserve">
+    <value>下限值（rpm）</value>
+  </data>
+  <data name="RPMS_enableCoolMotors" xml:space="preserve">
+    <value>使用冷却电机</value>
+  </data>
+  <data name="RPMS_HideValues" xml:space="preserve">
+    <value>隐藏数值</value>
+  </data>
+  <data name="RPMS_ChkUseBot" xml:space="preserve">
+    <value>使用下部</value>
+  </data>
+  <data name="EnableHoMonitor" xml:space="preserve">
+    <value>使用加热器输出监控</value>
+  </data>
+  <data name="HOMonitorOption" xml:space="preserve">
+    <value>HO 监控选项</value>
+  </data>
+  <data name="HOMonitor" xml:space="preserve">
+    <value>HO 监控</value>
+  </data>
+  <data name="AutoCleanMode" xml:space="preserve">
+    <value>CLEANING</value>
+  </data>
+  <data name="TabAutoClean" xml:space="preserve">
+    <value>自动清洗</value>
+  </data>
+  <data name="AcmLblOption" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="AcmLblUptime" xml:space="preserve">
+    <value>可自动清洗时间（时:分:秒）</value>
+  </data>
+  <data name="MessageBox_AcmSetAgain" xml:space="preserve">
+    <value>设置不正确。请重新设置。</value>
+  </data>
+  <data name="AcmGrpModeAfterCleaning" xml:space="preserve">
+    <value>清洗后模式</value>
+  </data>
+  <data name="AcmRdoChangeAutoStopMode" xml:space="preserve">
+    <value>切换到自动停止模式</value>
+  </data>
+  <data name="AcmRdoChangeAutoRunMode" xml:space="preserve">
+    <value>切换到自动运行模式</value>
+  </data>
+  <data name="AcmRdoChangeManualRunMode" xml:space="preserve">
+    <value>切换到手动运行模式</value>
+  </data>
+  <data name="LblDistancePerRotation" xml:space="preserve">
+    <value>编码器移动距离</value>
+  </data>
+  <data name="LblPulsePerRotation" xml:space="preserve">
+    <value>编码器脉冲数</value>
+  </data>
+  <data name="LblConveyorLength" xml:space="preserve">
+    <value>输送带长度</value>
+  </data>
+  <data name="AL51" xml:space="preserve">
+    <value>[X900] 盖板冷却风扇过热故障</value>
+  </data>
+  <data name="AL52" xml:space="preserve">
+    <value>[X313] 门开启错误</value>
+  </data>
+  <data name="AL53" xml:space="preserve">
+    <value>温度稳定延迟错误</value>
+  </data>
+  <data name="AL54" xml:space="preserve">
+    <value>[X1106_X1107 (TRN3A124S)] 进出口排气电机动作错误</value>
+  </data>
+  <data name="AL55" xml:space="preserve">
+    <value>[X1006（三星电子无线 / 三星电子VD）] 加热器过电流（OCR）报警</value>
+  </data>
+  <data name="AL56" xml:space="preserve">
+    <value>[X100] 变压器过热错误</value>
+  </data>
+  <data name="AL57" xml:space="preserve">
+    <value>[X315（三星电子无线）] UISYS 错误</value>
+  </data>
+  <data name="AL58" xml:space="preserve">
+    <value>[X1200] 手动阀压力错误</value>
+  </data>
+  <data name="AL59" xml:space="preserve">
+    <value>Pamex 冷却缓冲区通信错误</value>
+  </data>
+  <data name="AL60" xml:space="preserve">
+    <value>通信错误：PLC 2</value>
+  </data>
+  <data name="AL61" xml:space="preserve">
+    <value>通信错误：排气管道控制步进电机</value>
+  </data>
+  <data name="AL62" xml:space="preserve">
+    <value>MES Alarm Occurred</value>
+  </data>
+  <data name="AL63" xml:space="preserve">
+    <value>SMC Flow Rate Controler Error</value>
+  </data>
+  <data name="AL64" xml:space="preserve">
+    <value>N2 流量计误差</value>
+  </data>
+  <data name="AL65" xml:space="preserve">
+    <value>调节器压力错误</value>
+  </data>
+  <data name="AL66" xml:space="preserve">
+    <value>排气管压力错误</value>
+  </data>
+  <data name="btnTurnOffTowerLampInManualMode1" xml:space="preserve">
+    <value>Lamp OFF</value>
+  </data>
+  <data name="chkUseTurningOffTowerLampInManualMode" xml:space="preserve">
+    <value>Use turning off tower lamp in manual mode</value>
+  </data>
+  <data name="btnTurnOffTowerLampInManualModeClickMessage1" xml:space="preserve">
+    <value>Would you like to turn off tower lamp?</value>
+  </data>
+  <data name="btnTurnOffTowerLampInManualModeClickMessage2" xml:space="preserve">
+    <value>Would you like to turn on tower lamp?</value>
+  </data>
+  <data name="btnTurnOffTowerLampInManualMode2" xml:space="preserve">
+    <value>Lamp ON</value>
+  </data>
+  <data name="FTD_MenuShowSettings" xml:space="preserve">
+    <value>FMS 监控</value>
+  </data>
+  <data name="FMSTemperatureMonitorSettingDialog" xml:space="preserve">
+    <value>FMS 温度监控设置</value>
+  </data>
+  <data name="LblFmsTemperatureUpLoAlarmSetting" xml:space="preserve">
+    <value>上/下限设置</value>
+  </data>
+  <data name="GrpUpperLimit" xml:space="preserve">
+    <value>上限（超出时发生报警）</value>
+  </data>
+  <data name="GrpLowerLimit" xml:space="preserve">
+    <value>下限（低于时发生报警）</value>
+  </data>
+  <data name="FmsTmpMntSettingOkConfirm" xml:space="preserve">
+    <value>是否要应用？</value>
+  </data>
+  <data name="LblSensorCount" xml:space="preserve">
+    <value>传感器数量</value>
+  </data>
+  <data name="LblExitZone" xml:space="preserve">
+    <value>出口区</value>
+  </data>
+  <data name="TmpWarnExit" xml:space="preserve">
+    <value>出口</value>
+  </data>
+  <data name="AutoClean" xml:space="preserve">
+    <value>自动清洗</value>
+  </data>
+  <data name="AutoCleanSettings" xml:space="preserve">
+    <value>自动清洗设置</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="WouldYouLikeToApply" xml:space="preserve">
+    <value>是否要应用？</value>
+  </data>
+  <data name="minutes" xml:space="preserve">
+    <value>minutes</value>
+  </data>
+  <data name="seconds" xml:space="preserve">
+    <value>seconds</value>
+  </data>
+  <data name="hours" xml:space="preserve">
+    <value>hours</value>
+  </data>
+  <data name="ThisFileDoesNotExist" xml:space="preserve">
+    <value>This file does not exist.</value>
+  </data>
+  <data name="RecipeChangeFailed" xml:space="preserve">
+    <value>Recipe Change Failed</value>
+  </data>
+  <data name="AutoCleaning" xml:space="preserve">
+    <value>自动清洗</value>
+  </data>
+  <data name="UseEntry" xml:space="preserve">
+    <value>Use Entry</value>
+  </data>
+  <data name="UseExit" xml:space="preserve">
+    <value>Use Exit</value>
+  </data>
+  <data name="WeeklyTimer01" xml:space="preserve">
+    <value>[周定时器开始（1）] 已使用最后的信息登录。</value>
+  </data>
+  <data name="WeeklyTimer02" xml:space="preserve">
+    <value>[周定时器开始（2）] 已将设备切换为 [手动模式]。</value>
+  </data>
+  <data name="WeeklyTimer03" xml:space="preserve">
+    <value>[周定时器开始（3）] 已切换为最后的配方。</value>
+  </data>
+  <data name="WeeklyTimer04" xml:space="preserve">
+    <value>[周定时器开始（4）] 已将设备切换为 [自动模式]。</value>
+  </data>
+  <data name="UseEcMonitor" xml:space="preserve">
+    <value>使用 EC 监控</value>
+  </data>
+  <data name="EcMonitor" xml:space="preserve">
+    <value>EC 监控</value>
+  </data>
+  <data name="EcMonitorOption" xml:space="preserve">
+    <value>EC 监控选项</value>
+  </data>
+  <data name="LblLogInterval" xml:space="preserve">
+    <value>日志周期（秒）</value>
+  </data>
+  <data name="ChkEnabledPlc2" xml:space="preserve">
+    <value>使用 PLC 2</value>
+  </data>
+  <data name="ChkEnabledFlowrateMonitor" xml:space="preserve">
+    <value>使用氮气流量计监控</value>
+  </data>
+  <data name="ChkEnabledDuctMonitor" xml:space="preserve">
+    <value>使用排气管道监控</value>
+  </data>
+  <data name="ChkEnabledRegulatorMonitor" xml:space="preserve">
+    <value>使用调压器监控</value>
+  </data>
+  <data name="ThereIsNoID" xml:space="preserve">
+    <value>未注册管理员 ID。请注册后再重试。</value>
+  </data>
+  <data name="Error01" xml:space="preserve">
+    <value>1 号线正在生产中，不应用输送带宽度设置。</value>
+  </data>
+  <data name="Error02" xml:space="preserve">
+    <value>2 号线正在生产中，不应用输送带宽度设置。</value>
+  </data>
+  <data name="Error03" xml:space="preserve">
+    <value>1 号线正在生产中，不应用防反输送带宽度设置。</value>
+  </data>
+  <data name="Error04" xml:space="preserve">
+    <value>2 号线正在生产中，不应用防反输送带宽度设置。</value>
+  </data>
+  <data name="LblTemperatureStabilizationDelayCheckTime" xml:space="preserve">
+    <value>温度稳定延迟报警时间</value>
+  </data>
+  <data name="EmergencyForm_Title1" xml:space="preserve">
+    <value>紧急停止</value>
+  </data>
+  <data name="EmergencyForm_Title2" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="EmergencyForm_Title3" xml:space="preserve">
+    <value>紧急停止情况</value>
+  </data>
+  <data name="WarningForm_Title1" xml:space="preserve">
+    <value>LOTO 钥匙开关操作</value>
+  </data>
+  <data name="WarningForm_Title2" xml:space="preserve">
+    <value>请勿操作</value>
+  </data>
+  <data name="WarningForm_Title3" xml:space="preserve">
+    <value>操作异常</value>
+  </data>
+  <data name="CoverOpen" xml:space="preserve">
+    <value>盖子打开</value>
+  </data>
+  <data name="CoverOpenSituation" xml:space="preserve">
+    <value>盖子打开的情况</value>
+  </data>
+  <data name="UseConfirmationMessage" xml:space="preserve">
+    <value>使用确认信息</value>
+  </data>
+  <data name="STABILIZATION_TIME" xml:space="preserve">
+    <value>稳定时间</value>
+  </data>
+  <data name="MESSAGE_HEATER_POWER_TIME_OUT_ALARM" xml:space="preserve">
+    <value>加热器功率超时报警</value>
+  </data>
+  <data name="STD_TSM_DLL_ERROR" xml:space="preserve">
+    <value>初始化条码扫描模块时发生错误。
+请重新启动电脑后再试。
+如果问题仍然存在，请联系管理员。</value>
+  </data>
+  <data name="STOP" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="PleaseSetTheN2Supply" xml:space="preserve">
+    <value>请设置 N2 供应。</value>
+  </data>
+  <data name="O2AnalyzerSupply" xml:space="preserve">
+    <value>Supply</value>
+  </data>
+  <data name="O2AnalyzerReflow" xml:space="preserve">
+    <value>Reflow</value>
+  </data>
+  <data name="O2Analyzer" xml:space="preserve">
+    <value>氧气分析仪</value>
+  </data>
+  <data name="N2FlowRate" xml:space="preserve">
+    <value>N2 流量</value>
+  </data>
+  <data name="FrontCurtainZone" xml:space="preserve">
+    <value>Front Zone</value>
+  </data>
+  <data name="ExitCurtainZone" xml:space="preserve">
+    <value>Exit Zone</value>
+  </data>
+  <data name="CYCLE_TIME_AUTO" xml:space="preserve">
+    <value>Cycle Time Auto</value>
+  </data>
+  <data name="AutoStartInProgress" xml:space="preserve">
+    <value>自动启动进行中。</value>
+  </data>
+  <data name="AUTO" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="N2Pressure" xml:space="preserve">
+    <value>氮气压力</value>
+  </data>
+  <data name="Enery_Sleep_Mode_Title" xml:space="preserve">
+    <value>请选择能效等级。</value>
+  </data>
+  <data name="Energy_Sleep_Run_Message" xml:space="preserve">
+    <value>是否应用所选的节能模式？</value>
+  </data>
+  <data name="Is_N2Mode_Message" xml:space="preserve">
+    <value>当前不是 N2 模式。</value>
+  </data>
+  <data name="Energy_SaveMode_Modifiy_Text" xml:space="preserve">
+    <value>更改</value>
+  </data>
+  <data name="Energy_SaveMode_Password_Text" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="PasswordIncorrect" xml:space="preserve">
+    <value>密码不正确</value>
+  </data>
+  <data name="NotConnectedToMES" xml:space="preserve">
+    <value>未连接MES</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2_MODE_NAME" xml:space="preserve">
+    <value>N2 Mode Name</value>
+  </data>
+  <data name="MPSA_MENU_CONNECTION_SETTINGS" xml:space="preserve">
+    <value>连接设置</value>
+  </data>
+  <data name="MPSA_PASSWORD" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="MPSA_PASSWORD_INCORRECT" xml:space="preserve">
+    <value>密码不正确。</value>
+  </data>
+  <data name="MPSA_MENU_LOG" xml:space="preserve">
+    <value>日志</value>
+  </data>
+  <data name="MPSA_TANK_VALVE" xml:space="preserve">
+    <value>(M)PSA 储罐阀门</value>
+  </data>
+  <data name="MPSA_SETUP" xml:space="preserve">
+    <value>(M)PSA 设置</value>
+  </data>
+  <data name="MPSA_SET_TIME" xml:space="preserve">
+    <value>时间设置</value>
+  </data>
+  <data name="MPSA_SWING_TIME" xml:space="preserve">
+    <value>摆动时间</value>
+  </data>
+  <data name="MPSA_VENT_TIME" xml:space="preserve">
+    <value>排气时间</value>
+  </data>
+  <data name="MPSA_AUTO_CALCULATE_VENT" xml:space="preserve">
+    <value>自动计算排气时间</value>
+  </data>
+  <data name="MPSA_VENT_DELAY_TIME" xml:space="preserve">
+    <value>排气延迟时间</value>
+  </data>
+  <data name="MPSA_EQ_TIME" xml:space="preserve">
+    <value>均压时间</value>
+  </data>
+  <data name="MPSA_SWING_DELAY_TIME" xml:space="preserve">
+    <value>摆动延迟时间</value>
+  </data>
+  <data name="MPSA_CHECKING_STATUS" xml:space="preserve">
+    <value>正在检查 (M)PSA 状态...</value>
+  </data>
+  <data name="MPSA_PROCESSING" xml:space="preserve">
+    <value>(M)PSA 正在处理...</value>
+  </data>
+  <data name="MPSA_CONNECTION_SETTINGS_TITLE" xml:space="preserve">
+    <value>(M)PSA 连接设置</value>
+  </data>
+  <data name="MPSA_CONNECTION_LOG_INTERVAL" xml:space="preserve">
+    <value>连接设置 / 日志记录间隔</value>
+  </data>
+  <data name="MPSA_CONNECTION" xml:space="preserve">
+    <value>连接方式</value>
+  </data>
+  <data name="MPSA_PORT_NAME" xml:space="preserve">
+    <value>端口名称</value>
+  </data>
+  <data name="MPSA_REFRESH" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="MPSA_CONNECT" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="MPSA_ENABLE_LOG" xml:space="preserve">
+    <value>启用日志记录</value>
+  </data>
+  <data name="MPSA_AUTORUN_PROMPT" xml:space="preserve">
+    <value>自动运行前显示 (M)PSA 设置确认</value>
+  </data>
+  <data name="MPSA_LOG_INTERVAL" xml:space="preserve">
+    <value>日志记录间隔</value>
+  </data>
+  <data name="MPSA_SECONDS" xml:space="preserve">
+    <value>秒</value>
+  </data>
+  <data name="MPSA_DIRECT_COM" xml:space="preserve">
+    <value>COM 端口直接连接</value>
+  </data>
+  <data name="MPSA_TCP_CONVERTER" xml:space="preserve">
+    <value>TCP 连接（通过 C# 转换程序）</value>
+  </data>
+  <data name="MPSA_NO_COM" xml:space="preserve">
+    <value>没有连接 COM 端口。请使用 TCP，或连接端口后选择刷新。</value>
+  </data>
+  <data name="MPSA_SAVED_COM_RETAINED" xml:space="preserve">
+    <value>已保留保存的 COM 端口。若当前电脑未显示，请连接后选择刷新。</value>
+  </data>
+  <data name="MPSA_DIRECT_COM_DESCRIPTION" xml:space="preserve">
+    <value>COM 端口直接连接：优先使用保存的端口；端口被占用时自动切换到 TCP。</value>
+  </data>
+  <data name="MPSA_TCP_DESCRIPTION" xml:space="preserve">
+    <value>TCP 连接：优先使用 C# 转换程序；TCP 断开时自动切换到已保存的 COM 端口。</value>
+  </data>
+  <data name="MPSA_CHECKING_CONNECTION" xml:space="preserve">
+    <value>正在检查 (M)PSA 连接...</value>
+  </data>
+  <data name="MPSA_LOG_TITLE" xml:space="preserve">
+    <value>(M)PSA 日志</value>
+  </data>
+  <data name="MPSA_MENU_FILE" xml:space="preserve">
+    <value>文件(&amp;F)</value>
+  </data>
+  <data name="MPSA_MENU_OPEN" xml:space="preserve">
+    <value>打开...(&amp;O)</value>
+  </data>
+  <data name="MPSA_MENU_CLOSE" xml:space="preserve">
+    <value>关闭(&amp;C)</value>
+  </data>
+  <data name="MPSA_COLUMN_TIME" xml:space="preserve">
+    <value>时间</value>
+  </data>
+  <data name="MPSA_COLUMN_SWING" xml:space="preserve">
+    <value>摆动</value>
+  </data>
+  <data name="MPSA_COLUMN_VENT" xml:space="preserve">
+    <value>排气</value>
+  </data>
+  <data name="MPSA_COLUMN_VENT_DELAY" xml:space="preserve">
+    <value>排气延迟</value>
+  </data>
+  <data name="MPSA_COLUMN_EQ" xml:space="preserve">
+    <value>均压</value>
+  </data>
+  <data name="MPSA_COLUMN_SWING_DELAY" xml:space="preserve">
+    <value>摆动延迟</value>
+  </data>
+  <data name="MPSA_COLUMN_N2_PRESSURE" xml:space="preserve">
+    <value>N2 压力</value>
+  </data>
+  <data name="MPSA_COLUMN_AIR_PRESSURE" xml:space="preserve">
+    <value>空气压力</value>
+  </data>
+  <data name="MPSA_COLUMN_N2_FLOW" xml:space="preserve">
+    <value>N2 流量</value>
+  </data>
+  <data name="MPSA_LOG_FILTER" xml:space="preserve">
+    <value>(M)PSA 日志文件 (*.log)|*.log|所有文件 (*.*)|*.*</value>
+  </data>
+  <data name="MPSA_LOG_OPEN_ERROR" xml:space="preserve">
+    <value>无法打开日志文件。</value>
+  </data>
+  <data name="MPSA_RUNNING" xml:space="preserve">
+    <value>(M)PSA 正在运行...</value>
+  </data>
+  <data name="MPSA_WAIT_COMPLETE" xml:space="preserve">
+    <value>请等待操作完成。</value>
+  </data>
+  <data name="MPSA_STATUS_DISCONNECTED" xml:space="preserve">
+    <value>(M)PSA [未连接]</value>
+  </data>
+  <data name="MPSA_STATUS_CONNECTED" xml:space="preserve">
+    <value>(M)PSA [已连接]</value>
+  </data>
+  <data name="MPSA_STATUS_CONNECTING" xml:space="preserve">
+    <value>(M)PSA [正在连接...]</value>
+  </data>
+  <data name="MPSA_STATUS_SENDING" xml:space="preserve">
+    <value>(M)PSA [正在发送...]</value>
+  </data>
+  <data name="MPSA_STATUS_AUTO" xml:space="preserve">
+    <value>(M)PSA [自动]</value>
+  </data>
+  <data name="MPSA_STATUS_STANDBY" xml:space="preserve">
+    <value>(M)PSA [待机]</value>
+  </data>
+  <data name="MPSA_STATUS_REFLOW" xml:space="preserve">
+    <value>(M)PSA [回流焊]</value>
+  </data>
+  <data name="MPSA_TOOLTIP_CONNECTED_PREFIX" xml:space="preserve">
+    <value>(M)PSA 已连接 / </value>
+  </data>
+  <data name="MPSA_TOOLTIP_SENDING_PREFIX" xml:space="preserve">
+    <value>正在发送 (M)PSA 设置 / </value>
+  </data>
+  <data name="MPSA_TOOLTIP_DISCONNECTED_PREFIX" xml:space="preserve">
+    <value>(M)PSA 未连接或发送失败 / </value>
+  </data>
+  <data name="MPSA_STATUS_READ_FAILED" xml:space="preserve">
+    <value>无法读取 (M)PSA 状态。
+请检查设备电源、PSA C# 应用程序以及 TCP/COM 连接。
+
+</value>
+  </data>
+  <data name="MPSA_SEND_STATUS_QUESTION" xml:space="preserve">
+    <value>Moving PSA 当前不处于自动控制状态。
+是否同时发送 Moving PSA 状态命令？</value>
+  </data>
+  <data name="MPSA_SENDING_SETTINGS" xml:space="preserve">
+    <value>正在发送 (M)PSA 设置...</value>
+  </data>
+  <data name="MPSA_SEND_SETTINGS_FAILED" xml:space="preserve">
+    <value>(M)PSA 设置发送失败。
+
+</value>
+  </data>
+  <data name="MPSA_AUTORUN_DISCONNECTED_PROMPT" xml:space="preserve">
+    <value>(M)PSA 选项已启用，但当前未连接。
+自动运行前是否检查 (M)PSA 连接和设置？
+
+</value>
+  </data>
+  <data name="MPSA_CONNECTION_CHECK_TITLE" xml:space="preserve">
+    <value>(M)PSA 连接检查</value>
+  </data>
+  <data name="UseRtsmConnectAlarmTimer" xml:space="preserve">
+    <value>使用 RTSM 连接报警定时器</value>
+  </data>
+  <data name="UseRppmConnectAlarmTimer" xml:space="preserve">
+    <value>使用 RPPM 连接报警定时器</value>
+  </data>
+  <data name="UseRtpmConnectAlarmTimer" xml:space="preserve">
+    <value>使用 RTPM 连接报警定时器</value>
+  </data>
+  <data name="ALARM_GUIDE_ACTION" xml:space="preserve">
+    <value>处理措施</value>
+  </data>
+  <data name="ALARM_GUIDE_ACTIVE_LIST" xml:space="preserve">
+    <value>报警列表</value>
+  </data>
+  <data name="ALARM_GUIDE_BUTTON" xml:space="preserve">
+    <value>报警信息</value>
+  </data>
+  <data name="ALARM_GUIDE_CAUSE" xml:space="preserve">
+    <value>发生原因</value>
+  </data>
+  <data name="ALARM_GUIDE_CLOSE" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="ALARM_GUIDE_CLOSE_CONFIRM" xml:space="preserve">
+    <value>是否不保存修改内容并关闭？</value>
+  </data>
+  <data name="ALARM_GUIDE_LIBRARY_TITLE" xml:space="preserve">
+    <value>编辑报警信息</value>
+  </data>
+  <data name="ALARM_GUIDE_MESSAGE" xml:space="preserve">
+    <value>报警内容</value>
+  </data>
+  <data name="ALARM_GUIDE_NOT_REGISTERED" xml:space="preserve">
+    <value>尚未登记报警原因及处理措施。</value>
+  </data>
+  <data name="ALARM_GUIDE_NO_ACTIVE_ALARM" xml:space="preserve">
+    <value>当前无报警。</value>
+  </data>
+  <data name="ALARM_GUIDE_RESET" xml:space="preserve">
+    <value>默认值</value>
+  </data>
+  <data name="ALARM_GUIDE_SAVE" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="ALARM_GUIDE_SAVE_COMPLETE" xml:space="preserve">
+    <value>报警原因及处理措施已保存。</value>
+  </data>
+  <data name="ALARM_GUIDE_SELECT_ALARM" xml:space="preserve">
+    <value>请选择要查看的报警。</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_ERROR_CAUSE" xml:space="preserve">
+    <value>与PLC的通信中断时发生。</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_ERROR_ACTION" xml:space="preserve">
+    <value>检查PC串口连接状态和PLC通信状态。</value>
+  </data>
+  <data name="ALARM_CAUSE_001" xml:space="preserve">
+    <value>按下急停开关时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_001" xml:space="preserve">
+    <value>解除急停开关。</value>
+  </data>
+  <data name="ALARM_CAUSE_002" xml:space="preserve">
+    <value>输送机速度超出设定范围时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_002" xml:space="preserve">
+    <value>1. 检查输送机速度设定范围。
+2. 检查是否存在机械负载。
+3. 检查电机运行状态。
+4. 检查输出信号Y406。
+5. 检查齿轮之间是否有异物。
+6. 检查编码器是否故障。</value>
+  </data>
+  <data name="ALARM_CAUSE_003" xml:space="preserve">
+    <value>宽度限位传感器被触发时发生。
+自动调宽时间超过5分钟时发生。
+自动调宽时设备内存在产品时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_003" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_004" xml:space="preserve">
+    <value>防反向输送机触发限位传感器时发生。
+防反向输送机调宽时间超过5分钟时发生。
+防反向输送机调宽时设备内存在产品时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_004" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_005" xml:space="preserve">
+    <value>检测到变频器故障触点或过载继电器（OCR）动作信号时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_005" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_006" xml:space="preserve">
+    <value>PCB被入口传感器检测后，在规定时间内未被出口传感器检测到时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_006" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_007" xml:space="preserve">
+    <value>出口传感器持续被触发并超过设定时间时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_007" xml:space="preserve">
+    <value>从出口传感器位置移除PCB，然后复位报警。</value>
+  </data>
+  <data name="ALARM_CAUSE_008" xml:space="preserve">
+    <value>温度高于设定上限时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_008" xml:space="preserve">
+    <value>检查温度上限设定范围。</value>
+  </data>
+  <data name="ALARM_CAUSE_009" xml:space="preserve">
+    <value>温度低于设定下限时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_009" xml:space="preserve">
+    <value>检查温度下限设定范围。</value>
+  </data>
+  <data name="ALARM_CAUSE_010" xml:space="preserve">
+    <value>CA温度传感器发生异常时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_010" xml:space="preserve">
+    <value>检查CA温度传感器的连接状态，传感器故障时进行更换。</value>
+  </data>
+  <data name="ALARM_CAUSE_011" xml:space="preserve">
+    <value>加热器温度测量值达到390°C或以上时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_011" xml:space="preserve">
+    <value>检查加热器和温度测量状态。</value>
+  </data>
+  <data name="ALARM_CAUSE_012" xml:space="preserve">
+    <value>检测到电机过热信号时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_012" xml:space="preserve">
+    <value>检查电机是否过热以及运行状态。</value>
+  </data>
+  <data name="ALARM_CAUSE_013" xml:space="preserve">
+    <value>加热器运行时烤箱盖板打开会发生。</value>
+  </data>
+  <data name="ALARM_ACTION_013" xml:space="preserve">
+    <value>关闭烤箱盖板，并检查盖板检测传感器状态。</value>
+  </data>
+  <data name="ALARM_CAUSE_014" xml:space="preserve">
+    <value>PCB掉落报警持续并超过设定时间，导致加热器被强制停止时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_014" xml:space="preserve">
+    <value>检查设备内部是否有PCB掉落，并检查输送机传送状态。</value>
+  </data>
+  <data name="ALARM_CAUSE_015" xml:space="preserve">
+    <value>温度上限报警持续并超过设定时间，导致加热器被强制停止时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_015" xml:space="preserve">
+    <value>检查加热器状态和温度上限设定范围。</value>
+  </data>
+  <data name="ALARM_CAUSE_016" xml:space="preserve">
+    <value>收到火灾探测器的火灾检测信号时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_016" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_017" xml:space="preserve">
+    <value>外部供应的氮气压力低于设定值时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_017" xml:space="preserve">
+    <value>检查氮气供应压力和供应管路状态。</value>
+  </data>
+  <data name="ALARM_CAUSE_018" xml:space="preserve">
+    <value>外部供应的空气压力低于设定值时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_018" xml:space="preserve">
+    <value>检查空气供应压力和供应管路状态。</value>
+  </data>
+  <data name="ALARM_CAUSE_019" xml:space="preserve">
+    <value>氧气浓度超出允许范围时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_019" xml:space="preserve">
+    <value>检查氧气浓度允许范围和氮气供应流量。</value>
+  </data>
+  <data name="ALARM_CAUSE_020" xml:space="preserve">
+    <value>收到安全控制器的异常检测信号时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_020" xml:space="preserve">
+    <value>1. 关闭蜂鸣器。
+2. 检查急停按钮。
+3. 检查烤箱盖板打开检测传感器。
+4. 检查加热器过热检测传感器。</value>
+  </data>
+  <data name="ALARM_CAUSE_021" xml:space="preserve">
+    <value>检测到排气风扇或冷却风扇的停止信号时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_021" xml:space="preserve">
+    <value>检查排气风扇和冷却风扇的运行状态。</value>
+  </data>
+  <data name="ALARM_CAUSE_022" xml:space="preserve">
+    <value>RPPM测量值超出设定规格范围时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_022" xml:space="preserve">
+    <value>检查氧气浓度和RPPM设定范围。</value>
+  </data>
+  <data name="ALARM_CAUSE_023" xml:space="preserve">
+    <value>输送机宽度超出设定允许范围时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_023" xml:space="preserve">
+    <value>检查输送机宽度设定范围，然后重新执行调宽。</value>
+  </data>
+  <data name="ALARM_CAUSE_024" xml:space="preserve">
+    <value>在设定时间内未收到RS485通信响应时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_024" xml:space="preserve">
+    <value>检查RS485通信接线、通信设置以及连接设备的运行状态。</value>
+  </data>
+  <data name="ALARM_CAUSE_025" xml:space="preserve">
+    <value>变频器运行值超出设定允许范围时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_025" xml:space="preserve">
+    <value>检查变频器设定范围和当前运行值。</value>
+  </data>
+  <data name="ALARM_CAUSE_026" xml:space="preserve">
+    <value>RTPM测量值超出规格时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_026" xml:space="preserve">
+    <value>RTPM测量值恢复到SPEC IN范围后报警解除。</value>
+  </data>
+  <data name="ALARM_CAUSE_027" xml:space="preserve">
+    <value>FMS Flux接近传感器保持触发并达到设定时间时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_027" xml:space="preserve">
+    <value>拆下FMS Drain Box后清洁内部。</value>
+  </data>
+  <data name="ALARM_CAUSE_028" xml:space="preserve">
+    <value>当前温度超过设定的警告上限值时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_028" xml:space="preserve">
+    <value>检查温度警告上限设定值和当前温度。</value>
+  </data>
+  <data name="ALARM_CAUSE_029" xml:space="preserve">
+    <value>当前温度低于设定的警告下限值时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_029" xml:space="preserve">
+    <value>检查温度警告下限设定值和当前温度。</value>
+  </data>
+  <data name="ALARM_CAUSE_030" xml:space="preserve">
+    <value>链条油检测传感器未检测到油时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_030" xml:space="preserve">
+    <value>检查链条油余量，不足时进行补充。</value>
+  </data>
+  <data name="ALARM_CAUSE_031" xml:space="preserve">
+    <value>收到冷水机的错误信号时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_031" xml:space="preserve">
+    <value>检查冷水机的报警内容和运行状态。</value>
+  </data>
+  <data name="ALARM_CAUSE_032" xml:space="preserve">
+    <value>氮气流量低于30 L/min并持续120秒时发生。</value>
+  </data>
+  <data name="ALARM_ACTION_032" xml:space="preserve">
+    <value>1. 检查氮气流量计是否正常工作。
+2. 如果流量计工作正常，请在PV日志中检查氮气流量值。
+3. 如果氮气流量值没有变化，请切断流量计电源后重新通电。</value>
+  </data>
+  <data name="ALARM_CAUSE_033" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_033" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_034" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_034" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_035" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_035" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_036" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_036" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_037" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_037" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_038" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_038" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_039" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_039" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_040" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_040" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_041" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_041" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_042" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_042" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_043" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_043" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_044" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_044" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_045" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_045" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_046" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_046" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_047" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_047" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_048" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_048" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_049" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_049" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_050" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_050" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_051" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_051" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_052" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_052" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_053" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_053" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_054" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_054" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_055" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_055" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_056" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_056" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_057" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_057" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_058" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_058" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_059" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_059" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_060" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_060" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_061" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_061" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_062" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_062" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_063" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_063" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_064" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_064" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_065" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_065" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_066" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_066" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_GUIDE_IMAGE" xml:space="preserve">
+    <value>报警图片</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_ADD" xml:space="preserve">
+    <value>添加图片</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_CHANGED" xml:space="preserve">
+    <value>点击保存按钮后，图片更改将生效。</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_COUNT" xml:space="preserve">
+    <value>图片 {0} / {1}</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_DELETE" xml:space="preserve">
+    <value>删除图片</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_DELETE_CONFIRM" xml:space="preserve">
+    <value>是否删除所选图片？</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_FILE_NOT_FOUND" xml:space="preserve">
+    <value>找不到图片文件。</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_INVALID_FORMAT" xml:space="preserve">
+    <value>仅支持PNG、JPG、JPEG、BMP格式。</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_LOAD_FAILED" xml:space="preserve">
+    <value>无法加载图片文件。</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_MAX_COUNT" xml:space="preserve">
+    <value>每个报警最多可登记3张图片。</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_NEXT" xml:space="preserve">
+    <value>下一张</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_NONE" xml:space="preserve">
+    <value>没有已登记的图片。</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_PREVIOUS" xml:space="preserve">
+    <value>上一张</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_REPLACE" xml:space="preserve">
+    <value>更换图片</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_SAVE_FAILED" xml:space="preserve">
+    <value>无法保存报警图片。</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_SELECT" xml:space="preserve">
+    <value>选择报警图片</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_SIZE_LIMIT" xml:space="preserve">
+    <value>图片文件大小不能超过5MB。</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_ZOOM" xml:space="preserve">
+    <value>放大查看</value>
+  </data>
+  <data name="ALARM_GUIDE_EDIT_ENABLE" xml:space="preserve">
+    <value>启用编辑</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_AIR_INFO_PRODUCT_INPUT_O2_INTERLOCK_SETTING" xml:space="preserve">
+    <value>产品投入 O₂ 限值(Hi/Low)</value>
+  </data>
+  <data name="DongAElectricPartsModelName" xml:space="preserve">
+    <value>Model Name</value>
+  </data>
+  <data name="DktEmergencyStopLocation1" xml:space="preserve">
+    <value>进料口右侧</value>
+  </data>
+  <data name="DktEmergencyStopLocation2" xml:space="preserve">
+    <value>进料口左侧</value>
+  </data>
+  <data name="DktEmergencyStopLocation3" xml:space="preserve">
+    <value>出料口左侧</value>
+  </data>
+  <data name="DktEmergencyStopLocation4" xml:space="preserve">
+    <value>出料口右侧</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="N2Balance" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="AirO2SvNotImplemented" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="N2PressureLimitNotImplemented" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="CurrentPasswordIncorrect" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="PleaseSwitchToManualMode" xml:space="preserve">
+    <value>请切换到手动模式。</value>
+  </data>
+  <data name="HeaterOverHeatAlarm" xml:space="preserve">
+    <value>加热器过热报警</value>
+  </data>
+  <data name="AL67" xml:space="preserve">
+    <value>加热器过热报警</value>
+  </data>
+  <data name="AL68" xml:space="preserve">
+    <value>盖板手柄限位传感器报警</value>
+  </data>
+  <data name="AL69" xml:space="preserve">
+    <value>盖板气缸压力报警</value>
+  </data>
+  <data name="AL70" xml:space="preserve">
+    <value>Alarm5_03</value>
+  </data>
+  <data name="AL71" xml:space="preserve">
+    <value>Alarm5_04</value>
+  </data>
+  <data name="AL72" xml:space="preserve">
+    <value>Alarm5_05</value>
+  </data>
+  <data name="AL73" xml:space="preserve">
+    <value>Alarm5_06</value>
+  </data>
+  <data name="AL74" xml:space="preserve">
+    <value>Alarm5_07</value>
+  </data>
+  <data name="AL75" xml:space="preserve">
+    <value>Alarm5_08</value>
+  </data>
+  <data name="AL76" xml:space="preserve">
+    <value>Alarm5_09</value>
+  </data>
+  <data name="AL77" xml:space="preserve">
+    <value>Alarm5_10</value>
+  </data>
+  <data name="AL78" xml:space="preserve">
+    <value>Alarm5_11</value>
+  </data>
+  <data name="AL79" xml:space="preserve">
+    <value>Alarm5_12</value>
+  </data>
+  <data name="AL80" xml:space="preserve">
+    <value>Alarm5_13</value>
+  </data>
+  <data name="AL81" xml:space="preserve">
+    <value>Alarm5_14</value>
+  </data>
+  <data name="AL82" xml:space="preserve">
+    <value>Alarm5_15</value>
+  </data>
+  <data name="MESSAGE_STATUS_ERROR2" xml:space="preserve">
+    <value>出现错误2</value>
+  </data>
+  <data name="OIL_LUBRICATION_STARTED" xml:space="preserve">
+    <value>润滑油供油已结束。</value>
+  </data>
+  <data name="OIL_LUBRICATION_ENDED" xml:space="preserve">
+    <value>润滑油供油已开始。</value>
+  </data>
+</root>

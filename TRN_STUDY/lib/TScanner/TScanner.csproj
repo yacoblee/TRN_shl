@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E82EF891-99C4-4192-BC8A-83773F8B9BBC}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>TScanner</RootNamespace>
+    <AssemblyName>TScanner</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="0 Main\CFG.cs" />
+    <Compile Include="0 Main\TScanner.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\KeyenceHandScanner\KeyenceHandScanner.csproj">
+      <Project>{e11524dc-27c2-4c7e-a5ca-2c522067521d}</Project>
+      <Name>KeyenceHandScanner</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Keyence\KeyenceIOEthernet.csproj">
+      <Project>{e69b7bbc-f3aa-4130-815e-2eafa5b30a0a}</Project>
+      <Name>KeyenceIOEthernet</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ScannerBanner\BannerScanner.csproj">
+      <Project>{cb9b154e-b5c9-4b77-bf98-150a41bc3ef3}</Project>
+      <Name>BannerScanner</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ScannerCognex\CognexScanner.csproj">
+      <Project>{bc13e58d-2177-4b25-b45f-102f6798a28c}</Project>
+      <Name>CognexScanner</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ScannerKeyence\KeyenceCommandEthernet.csproj">
+      <Project>{26c4cfb5-5a33-446c-9511-1c802f01fa1b}</Project>
+      <Name>KeyenceCommandEthernet</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ScannerMatrix\ScannerMatrix.csproj">
+      <Project>{fc56a761-1f95-4a1f-8020-a0317d78671c}</Project>
+      <Name>ScannerMatrix</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ScannerMicroscan\MicroscanScanner.csproj">
+      <Project>{53b76713-44ca-4841-9339-5c20c43c232c}</Project>
+      <Name>MicroscanScanner</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\TsmReference\TsmReference.csproj">
+      <Project>{e5b220a9-5147-4f19-ad4a-d40ef04dbc59}</Project>
+      <Name>TsmReference</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

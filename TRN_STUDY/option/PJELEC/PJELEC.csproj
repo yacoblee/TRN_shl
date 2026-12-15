@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{9D32AD8B-4595-49FF-BA84-823903D2BF6F}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>PJELEC</RootNamespace>
+    <AssemblyName>PJELEC</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.WindowsAPICodePack, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\WindowsAPICodePack-Core.1.1.1\lib\Microsoft.WindowsAPICodePack.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack.Shell, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\WindowsAPICodePack-Shell.1.1.1\lib\Microsoft.WindowsAPICodePack.Shell.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="MESSAGE_FORMAT\RW_BC_READ1.cs" />
+    <Compile Include="MESSAGE_FORMAT\RW_FINISH_RESULT1.cs" />
+    <Compile Include="SETTING_DIALOG\BcdSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SETTING_DIALOG\BcdSettingDialog.Designer.cs">
+      <DependentUpon>BcdSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SETTING_DIALOG\MesSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SETTING_DIALOG\MesSettingDialog.Designer.cs">
+      <DependentUpon>MesSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MAIN\SV.cs" />
+    <Compile Include="MAIN\MainProtocol.cs" />
+    <Compile Include="MESSAGE_FORMAT\EQ_ALARM.cs" />
+    <Compile Include="MESSAGE_FORMAT\RW_BC_READ.cs" />
+    <Compile Include="MESSAGE_FORMAT\RW_FINISH_RESULT.cs" />
+    <Compile Include="MESSAGE_FORMAT\EQ_STATUS_CHANGE.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="MAIN\PV.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\lib\TsmReference\TsmReference.csproj">
+      <Project>{e5b220a9-5147-4f19-ad4a-d40ef04dbc59}</Project>
+      <Name>TsmReference</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\lib\TsmSerialPort\TsmSerialPort.csproj">
+      <Project>{78478eb7-f9a3-4815-9740-5903dc08d042}</Project>
+      <Name>TsmSerialPort</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\lib\TSM_TCP\TsmTCP.csproj">
+      <Project>{3044de0c-83cc-4af2-abfa-2f3a9092d3c1}</Project>
+      <Name>TsmTCP</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="SETTING_DIALOG\BcdSettingDialog.resx">
+      <DependentUpon>BcdSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SETTING_DIALOG\MesSettingDialog.resx">
+      <DependentUpon>MesSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

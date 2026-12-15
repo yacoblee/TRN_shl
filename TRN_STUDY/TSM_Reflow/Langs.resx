@@ -1,0 +1,3437 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MT0000" xml:space="preserve">
+    <value>[Info] Please, do the Flux FMS #1 Clean.</value>
+  </data>
+  <data name="MT0001" xml:space="preserve">
+    <value>[Info] Please, do the Flux OVEN Clean.</value>
+  </data>
+  <data name="MT0002" xml:space="preserve">
+    <value>[Info] Please, do the Flux FMS Clean.</value>
+  </data>
+  <data name="MT0003" xml:space="preserve">
+    <value>[Info] Please, do the Flux OVEN Clean.</value>
+  </data>
+  <data name="MT0004" xml:space="preserve">
+    <value>[Info] Please, do the Flux Entry Air Curtain Clean.</value>
+  </data>
+  <data name="MT0005" xml:space="preserve">
+    <value>[Info] Please, do the Flux Exit Air Curtain Clean.</value>
+  </data>
+  <data name="MT0006" xml:space="preserve">
+    <value>T7 Message</value>
+  </data>
+  <data name="MT0007" xml:space="preserve">
+    <value>T8 Message</value>
+  </data>
+  <data name="MT0008" xml:space="preserve">
+    <value>T9 Message</value>
+  </data>
+  <data name="MT0009" xml:space="preserve">
+    <value>T10 Message</value>
+  </data>
+  <data name="MENU_LOGIN" xml:space="preserve">
+    <value>LogIn</value>
+  </data>
+  <data name="MENU_LOGOUT" xml:space="preserve">
+    <value>LogOut</value>
+  </data>
+  <data name="MENU_FILE" xml:space="preserve">
+    <value>File(&amp;F)</value>
+  </data>
+  <data name="MENU_FILE_OPEN" xml:space="preserve">
+    <value>Open(&amp;O)</value>
+  </data>
+  <data name="MENU_FILE_SAVE_AS" xml:space="preserve">
+    <value>Save As(&amp;A)</value>
+  </data>
+  <data name="MENU_FILE_EDIT" xml:space="preserve">
+    <value>Edit(&amp;E)</value>
+  </data>
+  <data name="MENU_FILE_DELETE" xml:space="preserve">
+    <value>Delete(&amp;D)</value>
+  </data>
+  <data name="MENU_FILE_EXIT" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="MENU_RUN" xml:space="preserve">
+    <value>Run(&amp;R)</value>
+  </data>
+  <data name="MENU_RUN_AUTO" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="MENU_RUN_AUTO_STOP" xml:space="preserve">
+    <value>Auto Stop</value>
+  </data>
+  <data name="MENU_RUN_MANUNAL" xml:space="preserve">
+    <value>Manual</value>
+  </data>
+  <data name="MENU_RUN_CLEAN" xml:space="preserve">
+    <value>Clean</value>
+  </data>
+  <data name="MENU_RUN_BYPASS" xml:space="preserve">
+    <value>BY PASS</value>
+  </data>
+  <data name="MENU_RUN_STOP" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="MENU_SETUP" xml:space="preserve">
+    <value>Setup(&amp;S)</value>
+  </data>
+  <data name="MENU_OPERATE" xml:space="preserve">
+    <value>Individual Operation(&amp;O)</value>
+  </data>
+  <data name="MENU_ENVIRONMENT" xml:space="preserve">
+    <value>Environment Settings(&amp;E)</value>
+  </data>
+  <data name="MENU_ENVIRONMENT_ADVANCE" xml:space="preserve">
+    <value>Special Function</value>
+  </data>
+  <data name="MENU_ENVIRONMENT_ALARM_LEVEL_SETUP" xml:space="preserve">
+    <value>Alarm Level Setup</value>
+  </data>
+  <data name="MENU_ENVIRONMENT_MAINTENANCE_SCHEDULE" xml:space="preserve">
+    <value>Maintenance Schedule</value>
+  </data>
+  <data name="MENU_ENVIRONMENT_LUBRICATION" xml:space="preserve">
+    <value>Lubrication</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL" xml:space="preserve">
+    <value>Production Control(&amp;P)</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_USER_SETTINGS" xml:space="preserve">
+    <value>User Setting</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_PVCYCLE" xml:space="preserve">
+    <value>Save Info.</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_ERROR_LOG" xml:space="preserve">
+    <value>Error Log</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_PV_LOG" xml:space="preserve">
+    <value>PV Log</value>
+  </data>
+  <data name="MENU_PRODUCTION_CONTROL_IO_MONITOR" xml:space="preserve">
+    <value>IO Monitor</value>
+  </data>
+  <data name="MENU_HELP" xml:space="preserve">
+    <value>Help(&amp;H)</value>
+  </data>
+  <data name="MENU_VERSION" xml:space="preserve">
+    <value>Version(&amp;V)</value>
+  </data>
+  <data name="MENU_ERROR_LOG_AND_PV_LOG_FILE" xml:space="preserve">
+    <value>File(&amp;F)</value>
+  </data>
+  <data name="MENU_ERROR_LOG_AND_PV_LOG_OPEN" xml:space="preserve">
+    <value>Open(&amp;O)</value>
+  </data>
+  <data name="MENU_ERROR_LOG_AND_PV_LOG_CLOSE" xml:space="preserve">
+    <value>Close(&amp;C)</value>
+  </data>
+  <data name="PRINT" xml:space="preserve">
+    <value>Print</value>
+  </data>
+  <data name="BROWSE" xml:space="preserve">
+    <value>Browse</value>
+  </data>
+  <data name="INFORMATION_BUZZER_ALARM" xml:space="preserve">
+    <value>Alarm</value>
+  </data>
+  <data name="INFORMATION_BUZZER_WARNING" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="INFORMATION_BUZZER_RUN" xml:space="preserve">
+    <value>Run</value>
+  </data>
+  <data name="INFORMATION_MODE_STATUS" xml:space="preserve">
+    <value>Runmode</value>
+  </data>
+  <data name="INFORMATION_FILENAME" xml:space="preserve">
+    <value>Filename</value>
+  </data>
+  <data name="INFORMATION_FILEPATH" xml:space="preserve">
+    <value>Filepath</value>
+  </data>
+  <data name="MESSAGE_STATUS_ERROR" xml:space="preserve">
+    <value>Error Message</value>
+  </data>
+  <data name="MESSAGE_STATUS_MAINTENANCE" xml:space="preserve">
+    <value>Maintenance Message</value>
+  </data>
+  <data name="MESSAGE_STATUS_NOTICE" xml:space="preserve">
+    <value>Notice Message</value>
+  </data>
+  <data name="PCB_INPUT_COUNT" xml:space="preserve">
+    <value>PWB IN</value>
+  </data>
+  <data name="PCB_OUTPUT_COUNT" xml:space="preserve">
+    <value>PWB OUT</value>
+  </data>
+  <data name="ACCUMULATED_RUNTIME" xml:space="preserve">
+    <value>Tot.RunTime</value>
+  </data>
+  <data name="ENERYGY" xml:space="preserve">
+    <value>Energy</value>
+  </data>
+  <data name="FLOWRATE" xml:space="preserve">
+    <value>Flow</value>
+  </data>
+  <data name="TOTAL_AMOUNT" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="INSTANTANEOUS_AMOUNT" xml:space="preserve">
+    <value>Insta.</value>
+  </data>
+  <data name="SECTION" xml:space="preserve">
+    <value>Section</value>
+  </data>
+  <data name="PV" xml:space="preserve">
+    <value>PV</value>
+  </data>
+  <data name="SV" xml:space="preserve">
+    <value>SV</value>
+  </data>
+  <data name="HIDE_INFORMATION" xml:space="preserve">
+    <value>Hide Info</value>
+  </data>
+  <data name="SHOW_INFORMATION" xml:space="preserve">
+    <value>Show Info</value>
+  </data>
+  <data name="THERMOMETER_FRONT_ZONE" xml:space="preserve">
+    <value>FZ</value>
+  </data>
+  <data name="RUN_MODE_STATUS_AUTO" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="RUN_MODE_STATUS_AUTOSTOP" xml:space="preserve">
+    <value>Auto Stop</value>
+  </data>
+  <data name="RUN_MODE_STATUS_CLEAN" xml:space="preserve">
+    <value>Clean</value>
+  </data>
+  <data name="RUN_MODE_STATUS_MANUAL" xml:space="preserve">
+    <value>Manual</value>
+  </data>
+  <data name="RUN_MODE_STATUS_STOP" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="LOGIN_DIALOG_INFORMAITON" xml:space="preserve">
+    <value>Login Information</value>
+  </data>
+  <data name="LOGIN_DIALOG_USER_NAME" xml:space="preserve">
+    <value>Username</value>
+  </data>
+  <data name="LOGIN_DIALOG_PASSWORD" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="LOGIN_DIALOG_GROUPBOX_AFTER_WORKING" xml:space="preserve">
+    <value>After a successful login operation</value>
+  </data>
+  <data name="LOGIN_DIALOG_GROUPBOX_AFTER_WORKING_AUTO_OPEN" xml:space="preserve">
+    <value>Open file</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_AFTER_WORKING_LIST_VIEW" xml:space="preserve">
+    <value>View set list</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_AFTER_WORKING_NO_WORKING" xml:space="preserve">
+    <value>No action</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_MODE_SELECT" xml:space="preserve">
+    <value>Select Mode</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_MODE_SELECT_AUTO_MODE" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="LOGIN_DIALLOG_GROUPBOX_MODE_SELECT_MANUAL_MODE" xml:space="preserve">
+    <value>Manual</value>
+  </data>
+  <data name="BUTTON_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BUTTON_APPLY" xml:space="preserve">
+    <value>APPLY</value>
+  </data>
+  <data name="BUTTON_YES" xml:space="preserve">
+    <value>YES</value>
+  </data>
+  <data name="BUTTON_NO" xml:space="preserve">
+    <value>NO</value>
+  </data>
+  <data name="BUTTON_CANCEL" xml:space="preserve">
+    <value>CANCEL</value>
+  </data>
+  <data name="BUTTON_CLOSE" xml:space="preserve">
+    <value>CLOSE</value>
+  </data>
+  <data name="BUTTON_PARTIAL" xml:space="preserve">
+    <value>Seq. heating</value>
+  </data>
+  <data name="BUTTON_BATCH_RUN" xml:space="preserve">
+    <value>Batch heating</value>
+  </data>
+  <data name="B0001" xml:space="preserve">
+    <value>[W] Auto Run</value>
+  </data>
+  <data name="BUTTON_AUTO_RUN" xml:space="preserve">
+    <value>Auto Run</value>
+  </data>
+  <data name="FILENAME" xml:space="preserve">
+    <value>File name</value>
+  </data>
+  <data name="CVS" xml:space="preserve">
+    <value>C/V Speed</value>
+  </data>
+  <data name="CVW" xml:space="preserve">
+    <value>C/V Width</value>
+  </data>
+  <data name="PWB_STOP" xml:space="preserve">
+    <value>PCB stop error inspection time(sec)</value>
+  </data>
+  <data name="FILE_DIALOG_ONLY_FIRST_FAN_START" xml:space="preserve">
+    <value>Run only the No.1 cooling zone fan</value>
+  </data>
+  <data name="SEMEMA" xml:space="preserve">
+    <value>PCB request signal delay</value>
+  </data>
+  <data name="BLOCKN2" xml:space="preserve">
+    <value>N2 shut off time</value>
+  </data>
+  <data name="MACHINE_TYPE" xml:space="preserve">
+    <value>Machine atmospherre</value>
+  </data>
+  <data name="AMOUNT_OF_OXYGEN" xml:space="preserve">
+    <value>O2 concentration</value>
+  </data>
+  <data name="UNIT" xml:space="preserve">
+    <value>Unit</value>
+  </data>
+  <data name="INVERTER" xml:space="preserve">
+    <value>INVERTER</value>
+  </data>
+  <data name="SET_TEMP" xml:space="preserve">
+    <value>Setting Temp(℃)</value>
+  </data>
+  <data name="TOP" xml:space="preserve">
+    <value>TOP</value>
+  </data>
+  <data name="FRONT" xml:space="preserve">
+    <value>FRONT</value>
+  </data>
+  <data name="BOTTOM" xml:space="preserve">
+    <value>BOT</value>
+  </data>
+  <data name="COOL" xml:space="preserve">
+    <value>COOL</value>
+  </data>
+  <data name="FmsCirculating" xml:space="preserve">
+    <value>FMS Circulating</value>
+  </data>
+  <data name="FmsCooling" xml:space="preserve">
+    <value>FMS Cooling</value>
+  </data>
+  <data name="FMSMotionSensors" xml:space="preserve">
+    <value>FMS Motion Sensors</value>
+  </data>
+  <data name="FMSMotionSensorNo" xml:space="preserve">
+    <value>FMS Motion Sensor No.</value>
+  </data>
+  <data name="BlowMotorStopInfo" xml:space="preserve">
+    <value>Blow Motor Stop Information</value>
+  </data>
+  <data name="ELECTRIC_ENERGY_STATUS" xml:space="preserve">
+    <value>ElectricEnergy Status</value>
+  </data>
+  <data name="FLOW_RATE_STATUS" xml:space="preserve">
+    <value>FlowRate Status</value>
+  </data>
+  <data name="ELECTRICENERGY_USAGE_AND_AGGREGATE" xml:space="preserve">
+    <value>Power Consumption status</value>
+  </data>
+  <data name="MONTHLY_ELECRICITY" xml:space="preserve">
+    <value>Monthly Consumption</value>
+  </data>
+  <data name="DAYS_ELECRICITY" xml:space="preserve">
+    <value>Daily Consumption </value>
+  </data>
+  <data name="FLOWRATE_USAGE_AND_AGGREGATE" xml:space="preserve">
+    <value>Flowrate Status</value>
+  </data>
+  <data name="MONTHLY_FLOW_RATE" xml:space="preserve">
+    <value>Monthly Consumption</value>
+  </data>
+  <data name="DAYS_FLOW_RATE" xml:space="preserve">
+    <value>Days Consumption</value>
+  </data>
+  <data name="THE_AVERGAE_MONTHLY_ELECTRICENERGY" xml:space="preserve">
+    <value>Monthly average consumption</value>
+  </data>
+  <data name="THE_AVERGAE_DAILY_ELECTRICENERGY" xml:space="preserve">
+    <value>Daily average consumption</value>
+  </data>
+  <data name="THE_AVERGAE_MONTHLY_FLOW_RATE" xml:space="preserve">
+    <value>The average monthly</value>
+  </data>
+  <data name="THE_AVERGAE_DAILY_FLOW_RATE" xml:space="preserve">
+    <value>The average daily</value>
+  </data>
+  <data name="THE_YEAR" xml:space="preserve">
+    <value>Y</value>
+  </data>
+  <data name="THE_MONTH" xml:space="preserve">
+    <value>M</value>
+  </data>
+  <data name="TOTAL" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="PCB_DROP_DELAY_TIME" xml:space="preserve">
+    <value>PcbDropDelayTime</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_TEMP_SETTING" xml:space="preserve">
+    <value>Temp</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_TEMP_SETTING_OVEN" xml:space="preserve">
+    <value>Oven</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_TEMP_SETTING_FRONT_ZONE" xml:space="preserve">
+    <value>Entry Zone</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_TEMP_SETTING_COOL_ZONE" xml:space="preserve">
+    <value>Cool Zone</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_BLOWERFAN" xml:space="preserve">
+    <value>Fan Speed</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_BLOWERFAN_BLOWERFAN" xml:space="preserve">
+    <value>Fan</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_BLOWERFAN_COOL" xml:space="preserve">
+    <value>Cooling</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER" xml:space="preserve">
+    <value>Conveyor Speed</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_CVS" xml:space="preserve">
+    <value>Conveyor Speed</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_CVW" xml:space="preserve">
+    <value>C/V Width</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_CVW_BUTTON" xml:space="preserve">
+    <value>C/V Width Test</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP" xml:space="preserve">
+    <value>PCB Stop Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_INSPECTION_TIME" xml:space="preserve">
+    <value>[PWB Error] Inspection Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_BOARD_SIZE" xml:space="preserve">
+    <value>PCB Size X</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_SEC" xml:space="preserve">
+    <value>Sec</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_CVS" xml:space="preserve">
+    <value>C/V Speed</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CONVYER_PCB_STOP_VIRTURE_TIME" xml:space="preserve">
+    <value>Inspect. Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR" xml:space="preserve">
+    <value>N2 / Air</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_AIR_INFO" xml:space="preserve">
+    <value>N2 / Air Info.</value>
+  </data>
+  <data name="N2" xml:space="preserve">
+    <value>N2</value>
+  </data>
+  <data name="AIR" xml:space="preserve">
+    <value>Air</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_AIR_INFO_AIR_DENSITY_SETTING" xml:space="preserve">
+    <value>O2 concentration setup</value>
+  </data>
+  <data name="PPM" xml:space="preserve">
+    <value>ppm</value>
+  </data>
+  <data name="PERCENT" xml:space="preserve">
+    <value>%</value>
+  </data>
+  <data name="ERROR" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_AIR_INFO_N2_BLOCK_TIME" xml:space="preserve">
+    <value>N2 shutoff time </value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_OPTION_SMEMA_TIME" xml:space="preserve">
+    <value>PCB request signal delay</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_OPTION_ONLY_FIRTS_FAN_START" xml:space="preserve">
+    <value>Turn off only the cooling motor of the No.1 cooling zone</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_FLOW_RATE" xml:space="preserve">
+    <value>Eco PSA</value>
+  </data>
+  <data name="NUMBER" xml:space="preserve">
+    <value>Number</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_FLOW_RATE_FLOW_RATE" xml:space="preserve">
+    <value>By Voltage</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_FLOW_RATE_O2" xml:space="preserve">
+    <value>O2</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_FLOW_RATE_BUTTON" xml:space="preserve">
+    <value>Change</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2SUPPLY_GENERAL" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2SUPPLY_FLOW_RATE" xml:space="preserve">
+    <value>FlowRate</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2SUPPLY_GENERAL_AND_FLOWRATE" xml:space="preserve">
+    <value>Genaral &amp;&amp; FlowRate</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN" xml:space="preserve">
+    <value>Cleaning</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING" xml:space="preserve">
+    <value>Usage Setup</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_RUN_TIME" xml:space="preserve">
+    <value>Run time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_RUN_TIME_UNIT" xml:space="preserve">
+    <value>(30 ~ 120min)</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_SETTING" xml:space="preserve">
+    <value>*Setup</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_AFTER_WORK" xml:space="preserve">
+    <value>Change the operation mode after cleaning</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_AFTER_WORK_AUTOSTOP" xml:space="preserve">
+    <value>Auto Stop</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_AFTER_WORK_AUTO" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_CLEAN_USE_SETTING_AFTER_WORK_MANUAL" xml:space="preserve">
+    <value>Manual</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA" xml:space="preserve">
+    <value>PSA</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING" xml:space="preserve">
+    <value>PSA Setup</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_SETTING_TIME" xml:space="preserve">
+    <value>Set Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_SWING_TIME" xml:space="preserve">
+    <value>Swing Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_VENT_TIME" xml:space="preserve">
+    <value>Vent Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_VENT_DELAY_TIME" xml:space="preserve">
+    <value>Vent Delay Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_EQ_TIME" xml:space="preserve">
+    <value>EQ Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_SWING_DELAY_TIME" xml:space="preserve">
+    <value>Swing Delay Time</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_ON_OFF" xml:space="preserve">
+    <value>,</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_BUTTON_DEFAULT" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_PSA_SETTING_BUTTON_TEST" xml:space="preserve">
+    <value>Test</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_OPTION" xml:space="preserve">
+    <value>Option</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2SUPPLY" xml:space="preserve">
+    <value>N2 Supply</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME" xml:space="preserve">
+    <value>Zone Name</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME_TOP_ZONE_NAME" xml:space="preserve">
+    <value>TOP</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME_BOT_ZONE_NAME" xml:space="preserve">
+    <value>BOTTOM</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME_FRONT_ZONE_NAME" xml:space="preserve">
+    <value>FRONT</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_ZONE_NAME_COOL_ZONE_NAME" xml:space="preserve">
+    <value>COOL</value>
+  </data>
+  <data name="OPERATE_DIALOG_HEATER" xml:space="preserve">
+    <value>Heater</value>
+  </data>
+  <data name="OPERATE_DIALOG_BLOWERFAN_INFO" xml:space="preserve">
+    <value>Bloswer Fan Info</value>
+  </data>
+  <data name="OPERATE_DIALOG_CONVEYOR_INFO" xml:space="preserve">
+    <value>Conveyor Info</value>
+  </data>
+  <data name="OPERATE_INTERNAL_PURITY" xml:space="preserve">
+    <value>Internal Purity</value>
+  </data>
+  <data name="ON" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="USE" xml:space="preserve">
+    <value>Use</value>
+  </data>
+  <data name="TOP_ZONE" xml:space="preserve">
+    <value>Top</value>
+  </data>
+  <data name="BOTTOM_ZONE" xml:space="preserve">
+    <value>Bottom</value>
+  </data>
+  <data name="ADVANCE_AUTO_STOP_TIME" xml:space="preserve">
+    <value>AutoStopTime</value>
+  </data>
+  <data name="ADVANCE_AUTO_STOP_TIME_NOTICE" xml:space="preserve">
+    <value>In the Auto Stop mode, the application program stops automatically after the set time has elpased</value>
+  </data>
+  <data name="ADVANCE_PARTIAL" xml:space="preserve">
+    <value>Sequential start</value>
+  </data>
+  <data name="ADVANCE_PARTIAL_STEP_SELECTE" xml:space="preserve">
+    <value>Startup step selection</value>
+  </data>
+  <data name="ADVANCE_PARTIAL_BUTTON_CHANGE" xml:space="preserve">
+    <value>Change</value>
+  </data>
+  <data name="ADVANCE_RESERV" xml:space="preserve">
+    <value>Scheduled Start</value>
+  </data>
+  <data name="ADVANCE_RESERV_WEEK" xml:space="preserve">
+    <value>Day</value>
+  </data>
+  <data name="ADVANCE_RESERV_TIME" xml:space="preserve">
+    <value>Time</value>
+  </data>
+  <data name="ADVANCE_RESERV_MONDAY" xml:space="preserve">
+    <value>MON</value>
+  </data>
+  <data name="ADVANCE_RESERV_TUESDAY" xml:space="preserve">
+    <value>TUE</value>
+  </data>
+  <data name="ADVANCE_RESERV_WEDNESDAY" xml:space="preserve">
+    <value>WED</value>
+  </data>
+  <data name="ADVANCE_RESERV_THURSDAY" xml:space="preserve">
+    <value>THU</value>
+  </data>
+  <data name="ADVANCE_RESERV_FRIDAY" xml:space="preserve">
+    <value>FRI</value>
+  </data>
+  <data name="ADVANCE_RESERV_SATURDAY" xml:space="preserve">
+    <value>SAT</value>
+  </data>
+  <data name="ADVANCE_RESERV_SUNDAY" xml:space="preserve">
+    <value>SUN</value>
+  </data>
+  <data name="ADVANCE_RESERV_NOTICE" xml:space="preserve">
+    <value>When shutting down the reflow in the Auto Stop mode, with power supply remaining turned on, the setup is applied</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP" xml:space="preserve">
+    <value>Heater Stop</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP_PCB_DROP_TIME" xml:space="preserve">
+    <value>Heater stop delay time after the occurrence of a PCB drop error</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP_PCB_DROP_TIME_NOTICE" xml:space="preserve">
+    <value>* The heater will stop after the set time has elapsed when the pcb is considered to have dropped.</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP_TEMP_LIMIT_TIME" xml:space="preserve">
+    <value>Occurrence of the temperature related error.</value>
+  </data>
+  <data name="ADVANCE_HEATER_STOP_TEMP_LIMIT_TIME_NOTICE" xml:space="preserve">
+    <value>* The heater will stop after the set time has elapsed when the temperature related error occurred</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS" xml:space="preserve">
+    <value>Sensor Period / C/V WidthOffset / Other</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SENSOR_PERIOD_DISTANCE" xml:space="preserve">
+    <value>Sensor Period</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SENSOR_PERIOD_OFFSET" xml:space="preserve">
+    <value>Sensor Period Offset</value>
+  </data>
+  <data name="LblCvwSettings" xml:space="preserve">
+    <value>C/V Width Settings</value>
+  </data>
+  <data name="LblCvwTolerance" xml:space="preserve">
+    <value>C/V width tolerance</value>
+  </data>
+  <data name="LblAcwOffset" xml:space="preserve">
+    <value>Anti-conveyor width offset</value>
+  </data>
+  <data name="LblAcwTolerance" xml:space="preserve">
+    <value>Anti-conveyor width tolerance</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SETTING" xml:space="preserve">
+    <value>Other</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SETTING_CVBUZZER" xml:space="preserve">
+    <value>Buzzer against conveyor error</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SETTING_COVERBUZZER" xml:space="preserve">
+    <value>Buzzer against cover opening</value>
+  </data>
+  <data name="ADVANCE_CALIBRATION" xml:space="preserve">
+    <value>Calibration</value>
+  </data>
+  <data name="ADVANCE_TEMPERATURE" xml:space="preserve">
+    <value>Temp.Controller</value>
+  </data>
+  <data name="ADVANCE_N2" xml:space="preserve">
+    <value>O2 Controller</value>
+  </data>
+  <data name="ADVANCE_START" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="ADVANCE_STOP" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="ADVANCE_QUICK_CHARGE" xml:space="preserve">
+    <value>N2 Quick Charge</value>
+  </data>
+  <data name="ADVANCE_SCANNER" xml:space="preserve">
+    <value>Scanner</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_ALARM" xml:space="preserve">
+    <value>Alarm</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_LEVEL" xml:space="preserve">
+    <value>Level</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_LAMP" xml:space="preserve">
+    <value>Warning lamp</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_OPTION" xml:space="preserve">
+    <value>Option</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_EMERGENCY_STOP" xml:space="preserve">
+    <value>Emergency Stop</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_CONVEYOR_SPEED_ERROR" xml:space="preserve">
+    <value>Conveyor speed error</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_CONVEYOR_WIDTH_ERROR" xml:space="preserve">
+    <value>Conveyor width error</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_THERMAL_INTERVAL_ERROR" xml:space="preserve">
+    <value>Thermal inverter error</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_PCB_DROP_ERROR" xml:space="preserve">
+    <value>PCB drop error</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_PCB_STOP_ERROR" xml:space="preserve">
+    <value>PCB stop error</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_TEMPERATURE_UPPER_LIMIT_ERROR" xml:space="preserve">
+    <value>Temperature upper limit error</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_TEMPERATURE_UPPER_LIMIT_ALARM" xml:space="preserve">
+    <value>Temperature upper limit alarm</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_TEMPERATURE_LOWER_LIMIT_ERROR" xml:space="preserve">
+    <value>Temperature lower limit error</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_TEMPERATURE_LOWER_LIMIT_ALARM" xml:space="preserve">
+    <value>Temperature lower limit alarm</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_CA_SENSOR_ERROR" xml:space="preserve">
+    <value>Temp. sensor error</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_BLOWER_FAN_OVER_HEAT" xml:space="preserve">
+    <value>Fan overheating error</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_COVER_OPEN_ERROR" xml:space="preserve">
+    <value>Cover open error</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_N2_PRESURE_ERROR" xml:space="preserve">
+    <value>N2 Presure low error</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_PERCENT_PPM_ERROR" xml:space="preserve">
+    <value>O2 concentration (% or ppm) error</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_CHILLER_ERROR" xml:space="preserve">
+    <value>Cooler error</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_INVERTER_ERROR" xml:space="preserve">
+    <value>Inverter error</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_RTPM_ALARM" xml:space="preserve">
+    <value>RTPM alarm</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_RTPM_ERROR" xml:space="preserve">
+    <value>RTPM error</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_HIGH" xml:space="preserve">
+    <value>High</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_LOW" xml:space="preserve">
+    <value>Low</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_DEFALUT" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND" xml:space="preserve">
+    <value>[Notice] Level description</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND_SHOW_MESSAGE" xml:space="preserve">
+    <value>Show Message</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND_BUZZER" xml:space="preserve">
+    <value>Buzzer</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND_HEATER_STOP" xml:space="preserve">
+    <value>Heater Stop</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_STATUS_LEGEND_CONVEYOR_STOP" xml:space="preserve">
+    <value>BlowerFan, Conveyor Stop</value>
+  </data>
+  <data name="ALARM_LELVEL_SETUP_SMEMA" xml:space="preserve">
+    <value>SMEMA</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE" xml:space="preserve">
+    <value>Maintenance Message(Unit:Day)</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_SETTING" xml:space="preserve">
+    <value>Maintenance Message Setting</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_SET_TIME" xml:space="preserve">
+    <value>Set Period</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_TARGET_TIME" xml:space="preserve">
+    <value>Target Period</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_RESET" xml:space="preserve">
+    <value>RESET</value>
+  </data>
+  <data name="MAINTENANCE_MESSAGE_RESTART" xml:space="preserve">
+    <value>RESUME</value>
+  </data>
+  <data name="LUBRICATION" xml:space="preserve">
+    <value>Lubrication</value>
+  </data>
+  <data name="LUBRICATION_SETTING" xml:space="preserve">
+    <value>Set lubrication schedule</value>
+  </data>
+  <data name="LUBRICATION_HOUR" xml:space="preserve">
+    <value>Hour</value>
+  </data>
+  <data name="LUBRICATION_NOW" xml:space="preserve">
+    <value>Do you want to inject lubricating oil now?</value>
+  </data>
+  <data name="USER_ACCOUNT_NEW" xml:space="preserve">
+    <value>New Account</value>
+  </data>
+  <data name="USER_ACCUUNT_MODIFY" xml:space="preserve">
+    <value>Modify Account</value>
+  </data>
+  <data name="USER_ACCOUNT_DELETE" xml:space="preserve">
+    <value>Delete Account</value>
+  </data>
+  <data name="USER_ACCOUNT_LEVEL" xml:space="preserve">
+    <value>Account Level</value>
+  </data>
+  <data name="USER_ACCOUNT_USER_NAME" xml:space="preserve">
+    <value>User name</value>
+  </data>
+  <data name="USER_ACCOUNT_PASSWORD" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="USER_ACCOUNT_PASSWORD_CONFIRM" xml:space="preserve">
+    <value>Confirm password</value>
+  </data>
+  <data name="USER_ACCOUNT_CURRENT_PASSWORD" xml:space="preserve">
+    <value>Current Password</value>
+  </data>
+  <data name="USER_ACCOUNT_NEW_PASSWORD" xml:space="preserve">
+    <value>New Password</value>
+  </data>
+  <data name="USER_ACCOUNT_BUTTON_REG" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="USER_ACCOUNT_BUTTON_MODIFY" xml:space="preserve">
+    <value>Modify</value>
+  </data>
+  <data name="USER_ACCOUNT_SELECTE_ACCOUNT" xml:space="preserve">
+    <value>Users</value>
+  </data>
+  <data name="USER_ACCOUNT_BUTTON_DELETE" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="PVCYCLE" xml:space="preserve">
+    <value>Info. Saving Cycle</value>
+  </data>
+  <data name="PVCYCLE_USE" xml:space="preserve">
+    <value>Enable PV Log</value>
+  </data>
+  <data name="ERROR_LOG_DATE" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="ERROR_LOG_MESSAGE" xml:space="preserve">
+    <value>Message</value>
+  </data>
+  <data name="ERROR_LOG_STATUS" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="ERROR_LOG_FILENAME" xml:space="preserve">
+    <value>Filename</value>
+  </data>
+  <data name="ERROR_LOG_AND_PV_LOG_BUTTON_RESET" xml:space="preserve">
+    <value>RESET</value>
+  </data>
+  <data name="USER_SETTING_MACHINE" xml:space="preserve">
+    <value>Machine</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_PORT" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_COMPANY" xml:space="preserve">
+    <value>Company</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_TYPE" xml:space="preserve">
+    <value>Model Type</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_BLOWER" xml:space="preserve">
+    <value>Blower</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_CVS" xml:space="preserve">
+    <value>C/V Speed</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_CVW" xml:space="preserve">
+    <value>C/V Width</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_WITDH_ORIGIN" xml:space="preserve">
+    <value>Width Orig</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_LUBRICATION" xml:space="preserve">
+    <value>Lubrication</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_SAVE_LOG" xml:space="preserve">
+    <value>Save Log</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_MAX_TEMP" xml:space="preserve">
+    <value>Max Temp</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_TEMP_OFFSET" xml:space="preserve">
+    <value>Temp Offset</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_USE_TOP_TEMP" xml:space="preserve">
+    <value>Top Temp Use</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_PCBMONITOR" xml:space="preserve">
+    <value>PCB Monitor(CV Rail Count)</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_AUTOSTOP_TIME" xml:space="preserve">
+    <value>AutoStopTime</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_IMAGE_TYPE" xml:space="preserve">
+    <value>Image Type</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_COOL_MOTOR_ON_OFF" xml:space="preserve">
+    <value>CoolMotor ON/OFF</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_LANGUAGE" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_FRONT_ZONE_CHANNEL" xml:space="preserve">
+    <value>InputZone Ch.</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_CV_DIRECTION" xml:space="preserve">
+    <value>C/V Diretion</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_CLEAN_MODE" xml:space="preserve">
+    <value>Clean Mode</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_BLOWER_FAN_UNIT" xml:space="preserve">
+    <value>Blower Unit</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_SPEED_UNIT" xml:space="preserve">
+    <value>Speed Unit</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_ZONE_COUNT" xml:space="preserve">
+    <value>Zone Count</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_COOL_COUNT" xml:space="preserve">
+    <value>Cool Count</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_SMEMA" xml:space="preserve">
+    <value>SMEMA</value>
+  </data>
+  <data name="USER_SETTING_MACHINE_TEMP_CLEARANCE" xml:space="preserve">
+    <value>Temp Clearance</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP" xml:space="preserve">
+    <value>Partial Step</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_SELECT" xml:space="preserve">
+    <value>Step Select</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_2STEP" xml:space="preserve">
+    <value>2 Steps</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_3STEP" xml:space="preserve">
+    <value>3 Steps</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_SETTING_FIRST_RUN" xml:space="preserve">
+    <value>1st Partial Setting</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_SETTING_SECOND_RUN" xml:space="preserve">
+    <value>2nd Partial Setting</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_SETTING_THIRS_RUN" xml:space="preserve">
+    <value>3rd Partial Setting</value>
+  </data>
+  <data name="USER_SETTING_PARTIAL_STEP_NOTICE" xml:space="preserve">
+    <value>*[Error] Please, Select zone</value>
+  </data>
+  <data name="USER_SETTING_RANGE" xml:space="preserve">
+    <value>Range</value>
+  </data>
+  <data name="USER_SETTING_RANGE_TEMP_LIMIT" xml:space="preserve">
+    <value>Temp Limit(℃)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_ALL_APPLY" xml:space="preserve">
+    <value>All Apply</value>
+  </data>
+  <data name="USER_SETTING_RANGE_LOWER" xml:space="preserve">
+    <value>Lower</value>
+  </data>
+  <data name="USER_SETTING_RANGE_UPPER" xml:space="preserve">
+    <value>Upper</value>
+  </data>
+  <data name="USER_SETTING_RANGE_CVS_LIMIT" xml:space="preserve">
+    <value>CVS Limit(cm/min)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_CVW_LIMIT" xml:space="preserve">
+    <value>CVW Limit(mm)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_FAN_LIMIT" xml:space="preserve">
+    <value>Fan Limit(hz)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_PCB_STOP_LIMIT" xml:space="preserve">
+    <value>PcbStop Limit(sec)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_OXGEN_LIMIT" xml:space="preserve">
+    <value>Oxygen Limit</value>
+  </data>
+  <data name="USER_SETTING_RANGE_AUTO_PSA_SWING_TIME_SETVALUE" xml:space="preserve">
+    <value>Auto PSA Swing Time Set Value (ppm or Volt)</value>
+  </data>
+  <data name="USER_SETTING_RANGE_PPM_MIN" xml:space="preserve">
+    <value>ppm[Min]</value>
+  </data>
+  <data name="USER_SETTING_RANGE_PPM_MAX" xml:space="preserve">
+    <value>ppm[Max]</value>
+  </data>
+  <data name="USER_SETTING_RANGE_FLOWRATE" xml:space="preserve">
+    <value>FlowRate[L/min]</value>
+  </data>
+  <data name="USER_SETTING_RANGE_CONTROL_PURITY" xml:space="preserve">
+    <value>Contorl Purity[ppm]</value>
+  </data>
+  <data name="USER_SETTING_MESSAGE" xml:space="preserve">
+    <value>Message</value>
+  </data>
+  <data name="USER_SETTING_MESSAGE_ERROR_ENGLISH" xml:space="preserve">
+    <value>Error English</value>
+  </data>
+  <data name="USER_SETTING_MESSAGE_ERROR_KOREAN" xml:space="preserve">
+    <value>Error Korean</value>
+  </data>
+  <data name="USER_SETTING_MESSAGE_ERROR_MAINTENANCE" xml:space="preserve">
+    <value>Maintenance</value>
+  </data>
+  <data name="USER_SETTING_FLOWRATE" xml:space="preserve">
+    <value>FlowRate Control</value>
+  </data>
+  <data name="USER_SETTING_FLOWRATE_NUMBER" xml:space="preserve">
+    <value>Number</value>
+  </data>
+  <data name="USER_SETTING_FLOWRATE_VOLT" xml:space="preserve">
+    <value>Volt[0~10V]</value>
+  </data>
+  <data name="UNIT_FLOWRATE_L_PER_MIN" xml:space="preserve">
+    <value>L/min</value>
+  </data>
+  <data name="UNIT_FLOWRATE_CUBE_PER_HOUR" xml:space="preserve">
+    <value>㎥/h</value>
+  </data>
+  <data name="UNIT_FLOWRATE_SCFH" xml:space="preserve">
+    <value>SCFH</value>
+  </data>
+  <data name="UNIT_FLOWRATE_O2_PPM" xml:space="preserve">
+    <value>ppm</value>
+  </data>
+  <data name="TEMPERATURE_CALIBRATION" xml:space="preserve">
+    <value>Temperature Calibration</value>
+  </data>
+  <data name="TEMPERATURE_STABILIZATION" xml:space="preserve">
+    <value>Temperature Stabilization</value>
+  </data>
+  <data name="MANAGER" xml:space="preserve">
+    <value>Manager</value>
+  </data>
+  <data name="OPERATOR" xml:space="preserve">
+    <value>Operator</value>
+  </data>
+  <data name="FILE_INFORATION" xml:space="preserve">
+    <value>File Inforamtion</value>
+  </data>
+  <data name="ADVANCE_PARTIAL_COMBO_2STEP" xml:space="preserve">
+    <value>2Steps</value>
+  </data>
+  <data name="ADVANCE_PARTIAL_COMBO_3STEP" xml:space="preserve">
+    <value>3Steps</value>
+  </data>
+  <data name="ADVANCE_DROP_OFFSET_OTHERS_SENSOR_PERIOD_SETTING" xml:space="preserve">
+    <value>Board drop realted setups</value>
+  </data>
+  <data name="LblCvwOffset" xml:space="preserve">
+    <value>C/V Width Offset</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_DISABLE" xml:space="preserve">
+    <value>Disabled</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_NOTIFY" xml:space="preserve">
+    <value>Notify</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_WARNING" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_CRITICAL_WARNING" xml:space="preserve">
+    <value>Critical Warning</value>
+  </data>
+  <data name="ALARM_LEVEL_SETUP_LEVEL_ITEMS_CRITICAL_ALARM" xml:space="preserve">
+    <value>Critical Alarm</value>
+  </data>
+  <data name="SERIAL_PORT" xml:space="preserve">
+    <value>Serial port</value>
+  </data>
+  <data name="OPEN" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="SAVE_AS" xml:space="preserve">
+    <value>Save As</value>
+  </data>
+  <data name="EDIT" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="DELETE" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="AUTO_OPEN" xml:space="preserve">
+    <value>Auto Open</value>
+  </data>
+  <data name="SETUP" xml:space="preserve">
+    <value>Setup</value>
+  </data>
+  <data name="OPERATE" xml:space="preserve">
+    <value>Operate</value>
+  </data>
+  <data name="USE_TEMP_CALB" xml:space="preserve">
+    <value>Use Temperature Calibration</value>
+  </data>
+  <data name="USE_O2_CONTROL_AUTO" xml:space="preserve">
+    <value>Run O2 Control Auto</value>
+  </data>
+  <data name="USE_WEEK_TIMER" xml:space="preserve">
+    <value>Run Weekly Timer</value>
+  </data>
+  <data name="NOT_USE_AUTO_PSA" xml:space="preserve">
+    <value>Not use Auto PSA</value>
+  </data>
+  <data name="USE_AUTO_PSA" xml:space="preserve">
+    <value>Use Auto PSA</value>
+  </data>
+  <data name="MAIN_ZONE_TOP" xml:space="preserve">
+    <value>ZT</value>
+  </data>
+  <data name="MAIN_ZONE_BOT" xml:space="preserve">
+    <value>ZB</value>
+  </data>
+  <data name="HELP" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="TRANSFERRING_DATA" xml:space="preserve">
+    <value>Transferring data...</value>
+  </data>
+  <data name="TOOL_TIP_AUTO" xml:space="preserve">
+    <value>Auto Mode</value>
+  </data>
+  <data name="TOOL_TIP_AUTO_STOP" xml:space="preserve">
+    <value>Auto Stop Mode</value>
+  </data>
+  <data name="TOOL_TIP_MANUAL" xml:space="preserve">
+    <value>Manual Mode</value>
+  </data>
+  <data name="TOOL_TIP_CLEAN" xml:space="preserve">
+    <value>Clean Mode</value>
+  </data>
+  <data name="TOOL_TIP_ERROR_CLEAN" xml:space="preserve">
+    <value>Error Clean</value>
+  </data>
+  <data name="TOOL_TIP_BUZZER_OFF" xml:space="preserve">
+    <value>Buzzer Off</value>
+  </data>
+  <data name="TOOL_TIP_PCB_REMOVE" xml:space="preserve">
+    <value>Pcb Remove</value>
+  </data>
+  <data name="TOOL_TIP_BOARD_COUNT_RESET" xml:space="preserve">
+    <value>Board Count Reset</value>
+  </data>
+  <data name="TOOL_TIP_EXIT" xml:space="preserve">
+    <value>MMI Exit</value>
+  </data>
+  <data name="AUTO_LOGOUT_TIME_SETTING" xml:space="preserve">
+    <value>Automatic logout time</value>
+  </data>
+  <data name="FONT_SIZE" xml:space="preserve">
+    <value>Font Size</value>
+  </data>
+  <data name="N2_VOLUME" xml:space="preserve">
+    <value>Eco PSA</value>
+  </data>
+  <data name="AVERAGE_MONTHLY_CONSUMPTION" xml:space="preserve">
+    <value>Average Monthly Consumption</value>
+  </data>
+  <data name="AVERAGE_DAILY_CONSUMPTION" xml:space="preserve">
+    <value>Average Daily Consumption</value>
+  </data>
+  <data name="AVERAGE_MONTHLY_FLOW_CONSUMPTION" xml:space="preserve">
+    <value>Average Monthly Flow Consumption</value>
+  </data>
+  <data name="AVERAGE_DAILY_FLOW_CONSUMPTION" xml:space="preserve">
+    <value>Average Daily Flow Consumption</value>
+  </data>
+  <data name="LEGEND" xml:space="preserve">
+    <value>Legend</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_MACHINE" xml:space="preserve">
+    <value>Machine</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_HEATEING_STEP" xml:space="preserve">
+    <value>Heating Step</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_LIMIT" xml:space="preserve">
+    <value>Limit</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_MESSAGE" xml:space="preserve">
+    <value>Message</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_FLUX_RATE_CONTROL" xml:space="preserve">
+    <value>Eco PSA</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_MOTOR_SENSOR" xml:space="preserve">
+    <value>Motor Sensor, FlowRate/Voltage</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_IO_MONITORING" xml:space="preserve">
+    <value>IO Monitoring</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_CHANNEL_USE" xml:space="preserve">
+    <value>Cha. Use</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_N2_AIR" xml:space="preserve">
+    <value>N2/Air</value>
+  </data>
+  <data name="SYSTEM_SETTING_TAB_PC_OFF" xml:space="preserve">
+    <value>PC OFF</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PORT_REFLOW" xml:space="preserve">
+    <value>Port(Reflow)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PORT_UPS" xml:space="preserve">
+    <value>Port(UPS)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_FRONT_CHANNEL" xml:space="preserve">
+    <value>Front Zone Cha.</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_COMPANY" xml:space="preserve">
+    <value>Company</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_USE_TOP_TEMP" xml:space="preserve">
+    <value>Use Top Temp</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_SECS_GEM" xml:space="preserve">
+    <value>SECS/GEM</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CONVEYOR_DIRECTION" xml:space="preserve">
+    <value>C/V Direction</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_MODEL_TYPE" xml:space="preserve">
+    <value>Model Type</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_TYPE" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CLEANING_MODE" xml:space="preserve">
+    <value>Clean Mode</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_BLOWER" xml:space="preserve">
+    <value>Blower</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_BLOWER_UNIT" xml:space="preserve">
+    <value>Blower Unit</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CONVEYOR_SPEED" xml:space="preserve">
+    <value>C/V Speed</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_SPEED_UNIT" xml:space="preserve">
+    <value>Speed Unit</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CONVEYOR_WIDTH" xml:space="preserve">
+    <value>C/V Width</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_ZONE_COUNT" xml:space="preserve">
+    <value>Zone Count</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CONVEYOR_ORIGIN" xml:space="preserve">
+    <value>Width Origin</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PCB_MONITOR_CONVEYOR_RAIL_COUNT" xml:space="preserve">
+    <value>PCB Monitor(C/V Rail Count)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_COOLING_COUNT" xml:space="preserve">
+    <value>Cool Count</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_OIL_LUBRICATION" xml:space="preserve">
+    <value>OIL Lubric.</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_AUTO_STOP_TIME" xml:space="preserve">
+    <value>Auto Stop Time</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_LOG" xml:space="preserve">
+    <value>LOG</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_SAVE_CYCLE" xml:space="preserve">
+    <value>Save Cycle</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_N2_QUICK_CHARGE" xml:space="preserve">
+    <value>N2 Q.Charge</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_N2_EXCLUSIVE" xml:space="preserve">
+    <value>N2 Exclusive</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_USE_SCANNER" xml:space="preserve">
+    <value>Scanner Use</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CHANGE" xml:space="preserve">
+    <value>Change</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PSA" xml:space="preserve">
+    <value>PSA</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_MAX_TEMP" xml:space="preserve">
+    <value>Max Temp</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_COOL_MOTOR_ON_OFF" xml:space="preserve">
+    <value>Cool Motor ON/OFF</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_PSA_TUNING_DISPLAY" xml:space="preserve">
+    <value>PSA Tune Disp.</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_TEMP_OFFSET" xml:space="preserve">
+    <value>Temp Offset</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_LANGUAGE" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_SMEMA" xml:space="preserve">
+    <value>SMEMA</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_TEMPERATURE_COLOR" xml:space="preserve">
+    <value>Temp Color</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HEATING_COLOR" xml:space="preserve">
+    <value>Heat Color</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_FRONT_COLOR" xml:space="preserve">
+    <value>Front Color</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_COOLING_COLOR" xml:space="preserve">
+    <value>Cool Color</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_INNER_PURITY" xml:space="preserve">
+    <value>Inner Purity</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_IO_MONITOR" xml:space="preserve">
+    <value>IO Monitor</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_LEGEND" xml:space="preserve">
+    <value>Legend</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_IMAGE_TYPE" xml:space="preserve">
+    <value>Image Type</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_TEMPERATURE_SAMPLE" xml:space="preserve">
+    <value>Temp. Sample</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_ASSIGN" xml:space="preserve">
+    <value>Hardware Channel Assign(1~32)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_TOP" xml:space="preserve">
+    <value>TOP</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_BOT" xml:space="preserve">
+    <value>BOT</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_FRONT" xml:space="preserve">
+    <value>FRONT</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_HARDWARE_CHANNEL_COOLING" xml:space="preserve">
+    <value>COOL</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CHANNEL_NOT_ASSIGN_DEFAULT_TEMP_SETTING" xml:space="preserve">
+    <value>Channel Not Assign, Default Temp Setting</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CHANNEL_NOT_ASSIGN_DEFAULT_TEMP_SETTING_CHANNEL" xml:space="preserve">
+    <value>Cha.</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CHANNEL_NOT_ASSIGN_DEFAULT_TEMP_SETTING_SET_TEMP" xml:space="preserve">
+    <value>SV</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CALIBRATION_TEMP" xml:space="preserve">
+    <value>Calib. Temp(℃)</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CALIBRATION_TEMP_ALL_APPLY" xml:space="preserve">
+    <value>All Apply</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CALIBRATION_TEMP_TOP" xml:space="preserve">
+    <value>TOP</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_CALIBRATION_TEMP_BOTTOM" xml:space="preserve">
+    <value>BOT</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP" xml:space="preserve">
+    <value>Heating Step</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_SELECT_RUN_STEP" xml:space="preserve">
+    <value>Select Heating Step</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_2ND_RUN_STEP" xml:space="preserve">
+    <value>2nd Heating Step</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_3RD_RUN_STEP" xml:space="preserve">
+    <value>3rd Heating Step</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_1ST_RUN_SETTING" xml:space="preserve">
+    <value>1st Run Setting</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_2ND_RUN_SETTING" xml:space="preserve">
+    <value>2nd Run Setting</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_3RD_RUN_SETTING" xml:space="preserve">
+    <value>3rd Run Setting</value>
+  </data>
+  <data name="SYSTEM_SETTING_RUN_STEP_ERROR_SELECT_UNSPECIFIED_ZONE" xml:space="preserve">
+    <value>[Error] Select Unspecified Zone</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_AUTO_PSA_SWING_TIME_SETTING" xml:space="preserve">
+    <value>Auto PSA Swing Time Setting Value (PPM or Voltage)</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_FLOWRATE_L_MIN" xml:space="preserve">
+    <value>FlowRate[L/min]</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_CONTROL_PURITY_PPM" xml:space="preserve">
+    <value>Control Purity[PPM]</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_OIL_LUBRICATION" xml:space="preserve">
+    <value>OIL Lubrication Time</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_OIL_LUBRICATION_MIN" xml:space="preserve">
+    <value>Min(Hour)</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_OIL_LUBRICATION_MAX" xml:space="preserve">
+    <value>Max(Hour)</value>
+  </data>
+  <data name="SYSTEM_SETTING_LIMIT_OIL_LUBRICATION_DEFAULT" xml:space="preserve">
+    <value>Default(Hour)</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_NUMBER" xml:space="preserve">
+    <value>Number</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_VOLT" xml:space="preserve">
+    <value>Volt[0~10V]</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_FLOW_RATE_L_MIN" xml:space="preserve">
+    <value>FlowRate[L/min]</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_FLOW_RATE_M3_H" xml:space="preserve">
+    <value>FlowRate[㎥/h]</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_FLOW_RATE_SCFH" xml:space="preserve">
+    <value>FlowRate[SCFH]</value>
+  </data>
+  <data name="SYSTEM_SETTING_FLOW_RATE_CONTROL_SWINGTIME" xml:space="preserve">
+    <value>SwingTime[Sec]</value>
+  </data>
+  <data name="SYSTEM_SETTING_MACHINE_OPERATE_TYPE" xml:space="preserve">
+    <value>Machine Type</value>
+  </data>
+  <data name="SYSTEM_SETTING_LINE_NUMBER" xml:space="preserve">
+    <value>Line Number</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE" xml:space="preserve">
+    <value>Volt</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_USE_VOLTAGE" xml:space="preserve">
+    <value>Use Volt Disp.</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_USE_FLOWRATE" xml:space="preserve">
+    <value>Use FlowRate Disp.</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_USE_MOTOR_SENSOR" xml:space="preserve">
+    <value>Use Motor Sensor.</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_FLOW_RATE_UNIT" xml:space="preserve">
+    <value>FlowRate Unit</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_TOP" xml:space="preserve">
+    <value>TOP</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_BOTTOM" xml:space="preserve">
+    <value>BOT</value>
+  </data>
+  <data name="SYSTEM_SETTING_MOTOR_SENSOR_AND_FLOW_RATE_VOLTAGE_COOLING" xml:space="preserve">
+    <value>COOL</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_IO_MONITOR_INI_FILE" xml:space="preserve">
+    <value>IO Monitor INI File</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_EXPORT_INI" xml:space="preserve">
+    <value>Export INI</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_INPUT" xml:space="preserve">
+    <value>INPUT</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_OUTPUT" xml:space="preserve">
+    <value>OUTPUT</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_ADDRESS" xml:space="preserve">
+    <value>Address</value>
+  </data>
+  <data name="SYSTEM_SETTING_IO_MONITOR_NAME" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="SYSTEM_SETTING" xml:space="preserve">
+    <value>System Settings</value>
+  </data>
+  <data name="IO_MONITOR_MODULE" xml:space="preserve">
+    <value>Module</value>
+  </data>
+  <data name="IO_MONITOR_SYSTEM" xml:space="preserve">
+    <value>IO Monitoring System</value>
+  </data>
+  <data name="MULTI_TASKING" xml:space="preserve">
+    <value>MultiTasking(&amp;M)</value>
+  </data>
+  <data name="START" xml:space="preserve">
+    <value>START</value>
+  </data>
+  <data name="CLOSE" xml:space="preserve">
+    <value>CLOSE</value>
+  </data>
+  <data name="YURA_SERVER_IP" xml:space="preserve">
+    <value>Server IP</value>
+  </data>
+  <data name="YURA_SERVER_PORT" xml:space="preserve">
+    <value>Server Port</value>
+  </data>
+  <data name="YURA_SERVER_NETWORK_USE" xml:space="preserve">
+    <value>Network Use</value>
+  </data>
+  <data name="YURA_SERVER_MARK_NUMBER" xml:space="preserve">
+    <value>Mark Number</value>
+  </data>
+  <data name="YURA_SERVER_SELECT_CODE" xml:space="preserve">
+    <value>Select Code</value>
+  </data>
+  <data name="YURA_SERVER_INSERT_CODE" xml:space="preserve">
+    <value>Insert Code</value>
+  </data>
+  <data name="YURA_PHASE" xml:space="preserve">
+    <value>Phase Number</value>
+  </data>
+  <data name="YURA_USE_COMPRESS" xml:space="preserve">
+    <value>Use Compress</value>
+  </data>
+  <data name="YURA_INSERT_WHEN_ENTR" xml:space="preserve">
+    <value>Send Insert Data When Come In</value>
+  </data>
+  <data name="YURA_INSERT_WHEN_EXIT" xml:space="preserve">
+    <value>Send Insert Data When Come Out</value>
+  </data>
+  <data name="YURA_PROC_SELECT_CODE" xml:space="preserve">
+    <value>Process Inquiry Code</value>
+  </data>
+  <data name="YURA_PROC_INSERT_CODE" xml:space="preserve">
+    <value>Process Establish Code</value>
+  </data>
+  <data name="YURA_PROC_VALID_NUM" xml:space="preserve">
+    <value>Process Valid Number</value>
+  </data>
+  <data name="YURA_PROC_CHECK" xml:space="preserve">
+    <value>Use Process Check</value>
+  </data>
+  <data name="YURA_EQID" xml:space="preserve">
+    <value>Equipment ID</value>
+  </data>
+  <data name="CompanyLabel_Preference" xml:space="preserve">
+    <value>Company</value>
+  </data>
+  <data name="CFG_BUZZER_DISABLE" xml:space="preserve">
+    <value>Buzzer Disable</value>
+  </data>
+  <data name="CFG_COOL_SV_INVISIBLE" xml:space="preserve">
+    <value>Cool SV Invisible</value>
+  </data>
+  <data name="OPERATOR_EX" xml:space="preserve">
+    <value>Operator Ex</value>
+  </data>
+  <data name="MESSAGE_OPERATOR_EX_LOGIN" xml:space="preserve">
+    <value>Operator Ex login.</value>
+  </data>
+  <data name="TmpErrAlarmSetting" xml:space="preserve">
+    <value>Temperature Error Setting(℃)</value>
+  </data>
+  <data name="TmpUpperLimit" xml:space="preserve">
+    <value>Upper Limit</value>
+  </data>
+  <data name="TmpLowerLimit" xml:space="preserve">
+    <value>Lower Limit</value>
+  </data>
+  <data name="TmpUpperLimit1" xml:space="preserve">
+    <value>Up</value>
+  </data>
+  <data name="TmpLowerLimit1" xml:space="preserve">
+    <value>Low</value>
+  </data>
+  <data name="TmpAllApply" xml:space="preserve">
+    <value>All Apply</value>
+  </data>
+  <data name="AutoAcwTitle" xml:space="preserve">
+    <value>Auto Anti-conveyor Width (mm)</value>
+  </data>
+  <data name="TmpWarnHeat" xml:space="preserve">
+    <value>Heat</value>
+  </data>
+  <data name="TmpWarnEnt" xml:space="preserve">
+    <value>Ent</value>
+  </data>
+  <data name="TmpWarnCool" xml:space="preserve">
+    <value>Cool</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_ERROR" xml:space="preserve">
+    <value>Commnunication Error</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_PORT_OPEN_FAILED" xml:space="preserve">
+    <value>Cause: Serial port open failed</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_PORT_CLOSED" xml:space="preserve">
+    <value>Cause: Serial port is closed</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_NO_RESPONSE" xml:space="preserve">
+    <value>Cause: No response from PLC</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_INVALID_RESPONSE" xml:space="preserve">
+    <value>Cause: Invalid PLC response data</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_PLC_RESPONSE_ERROR" xml:space="preserve">
+    <value>Cause: PLC returned an error response</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_SERIAL_PORT_ERROR" xml:space="preserve">
+    <value>Cause: Serial port error</value>
+  </data>
+  <data name="MESSAGE_WEEKLY_TIMER_IS_IN_OPERATION_CAN_NOT_BE_SHUT_DOWN" xml:space="preserve">
+    <value>Weekly timer is in operation. Can not be shut down.</value>
+  </data>
+  <data name="MESSAGE_MACHINE_IS_WORKING_DO_YOU_WANT_TO_END_WORK" xml:space="preserve">
+    <value>Machine is working! Do you want to end work?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_AUTO_MODE" xml:space="preserve">
+    <value>Change Auto mode?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_AUTO_MODE_WITH_CONVEYOR_WIDTH_ADJUST" xml:space="preserve">
+    <value>Conveyor width settings and current values ​​are different. Change Auto mode?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_AUTOSTOP_MODE" xml:space="preserve">
+    <value>Do you want to change to the 'Auto Stop' mode?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_MANUAL_MODE" xml:space="preserve">
+    <value>Do you want to change to the 'Manual' mode?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_CLEAN_MODE" xml:space="preserve">
+    <value>Do you want to change to the 'Clean' mode?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_STOP_MODE" xml:space="preserve">
+    <value>Do you want to change to the 'Stop' mode?</value>
+  </data>
+  <data name="MESSAGE_Q_CHANGE_BYPASS_MODE" xml:space="preserve">
+    <value>Change BY PASS Mode?</value>
+  </data>
+  <data name="MESSAGE_STOP_OF_OPERATION_CAN_STRESS_THE_EQUIPMENT_REALLY_SURE_YOU_WANT_TO_STOP" xml:space="preserve">
+    <value>Stop of operation can stress the equipment. Really sure you want to stop?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_REMOVE_PCB" xml:space="preserve">
+    <value>Do you want to remove PCB?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_INITIALIZE_THE_QUANTITY_PCB_PRODUCTION" xml:space="preserve">
+    <value>Do you want to initialize the quantity PCB production?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_INITIALIZE_THE_DATA" xml:space="preserve">
+    <value>Do you want to initialize the data?</value>
+  </data>
+  <data name="MESSAGE_AUTOMATIC_LOGIN" xml:space="preserve">
+    <value>Automatic login.</value>
+  </data>
+  <data name="MESSAGE_LOGIN_REQUIRED" xml:space="preserve">
+    <value>Login is Required.</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_1_DIEFFERS_FROM_THE_SET_VALUE" xml:space="preserve">
+    <value>Conveyor 1 width Differs from the set value.</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_2_DIEFFERS_FROM_THE_SET_VALUE" xml:space="preserve">
+    <value>Conveyor 2 width Differs from the set value.</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_1_WIDTH_CHANGE" xml:space="preserve">
+    <value>Conveyor 1 witdh change.</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_2_WIDTH_CHANGE" xml:space="preserve">
+    <value>Conveyor 2 witdh change.</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_1_WIDTH_WAS_A_COMPLETE_CHANGE" xml:space="preserve">
+    <value>Conveyor 1 width was a complete change.</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_2_WIDTH_WAS_A_COMPLETE_CHANGE" xml:space="preserve">
+    <value>Conveyor 2 width was a complete change.</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_1_WIDTH_CHANGE" xml:space="preserve">
+    <value>Anti-Conveyor 1 witdh change.</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_2_WIDTH_CHANGE" xml:space="preserve">
+    <value>Anti-Conveyor 2 witdh change.</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_1_WIDTH_WAS_A_COMPLETE_CHANGE" xml:space="preserve">
+    <value>Anti-Conveyor 1 width was a complete change.</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_2_WIDTH_WAS_A_COMPLETE_CHANGE" xml:space="preserve">
+    <value>Anti-Conveyor 2 width was a complete change.</value>
+  </data>
+  <data name="MESSAGE_TEMPERATURE_STABILIZATION_HAS_BEEN_COMPLETED" xml:space="preserve">
+    <value>Temperature stabilization has been completed.</value>
+  </data>
+  <data name="MESSAGE_TEMPERATURE_SETTING_CAHNGE_AND_STABILIZTION" xml:space="preserve">
+    <value>Temperature setting change and stabilization.</value>
+  </data>
+  <data name="MESSAGE_CLEAN_IS_COMPLETE" xml:space="preserve">
+    <value>Clean is complete.</value>
+  </data>
+  <data name="MESSAGE_ADMINISTRATOR_LOGIN" xml:space="preserve">
+    <value>Administrator login.</value>
+  </data>
+  <data name="MESSAGE_OPERATOR_LOGIN" xml:space="preserve">
+    <value>Operator login.</value>
+  </data>
+  <data name="MESSAGE_CHANGE_AUTO_MODE" xml:space="preserve">
+    <value>Change Auto mode.</value>
+  </data>
+  <data name="MESSAGE_CHANGE_AUTOSTOP_MODE" xml:space="preserve">
+    <value>Change Auto Stop mode.</value>
+  </data>
+  <data name="MESSAGE_CHANGE_MANUAL_MODE" xml:space="preserve">
+    <value>Change Manual mode.</value>
+  </data>
+  <data name="MESSAGE_CHANGE_CLEAN_MODE" xml:space="preserve">
+    <value>Change Clean mode.</value>
+  </data>
+  <data name="MESSAGE_CHANGE_STOP_MODE" xml:space="preserve">
+    <value>Change Stop mode.</value>
+  </data>
+  <data name="MESSAGE_CHANGE_BYPASS_MODE" xml:space="preserve">
+    <value>Change BY PASS mode.</value>
+  </data>
+  <data name="MESSAGE_FILE_NOTICE_N2BLOCKTIME" xml:space="preserve">
+    <value>*N2 block time : Board not detected when the set time has elapsed after the nitrogen blocking</value>
+  </data>
+  <data name="MESSAGE_PASSWORD_IS_INCORRECT" xml:space="preserve">
+    <value>Password is incorrect.</value>
+  </data>
+  <data name="MESSAGE_USER_NAME_DOES_NOT_EXIST" xml:space="preserve">
+    <value>User name dows not exist.</value>
+  </data>
+  <data name="MESSAGE_FILE_DELETE" xml:space="preserve">
+    <value>Do you want to Delete?</value>
+  </data>
+  <data name="MESSAGE_FILE_EDIT" xml:space="preserve">
+    <value>Do you want to Edit?</value>
+  </data>
+  <data name="MESSAGE_FILE_OPEN" xml:space="preserve">
+    <value>Do you want to Open?</value>
+  </data>
+  <data name="MESSAGE_FILE_SAVE" xml:space="preserve">
+    <value>Do you want to Save?</value>
+  </data>
+  <data name="MESSAGE_THE_SAME_FILE_NAE_ALREADY_EXISTS_DO_YOU_WANT_TO_OVERWRITE_IT" xml:space="preserve">
+    <value>The same file name already exists. Do you want to overwrite it?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_DELETE_FILE" xml:space="preserve">
+    <value>Do you want to delete file?</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_WIDTH_ADJUST" xml:space="preserve">
+    <value>Conveyor width adjust?</value>
+  </data>
+  <data name="MESSAGE_ANTI_CONVEYOR_WIDTH_ADJUST" xml:space="preserve">
+    <value>Would you want to adjust the anti-conveyor width?</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_WIDTH_ADJUST_WHEN_DIFFERENCE_SV_WITH_PV" xml:space="preserve">
+    <value>Conveyor width settings and current values ​​are different. Conveyor width adjust?</value>
+  </data>
+  <data name="M0001" xml:space="preserve">
+    <value>The SV and PV of the anti-conveyor width are different.</value>
+  </data>
+  <data name="M0002" xml:space="preserve">
+    <value>Would you adjust the anti-conveyor width?</value>
+  </data>
+  <data name="M0003" xml:space="preserve">
+    <value>Would you change the auto mode?</value>
+  </data>
+  <data name="MESSAGE_SET_VALUE_IS_INCORRECT_PLEASE_RE_ENTER" xml:space="preserve">
+    <value>Set value is incorrect. Please re-enter</value>
+  </data>
+  <data name="MESSAGE_CONVEYOR_DOES_NOT_WORK_CONVEYOR_TO_OPERATE" xml:space="preserve">
+    <value>Conveyor does not work.Conveyor to operate?</value>
+  </data>
+  <data name="MESSAGE_LUBRICATION_IS_NOT_TO_STOP_THE_CONVEYOR" xml:space="preserve">
+    <value>Lubrication is not to stop the conveyor.</value>
+  </data>
+  <data name="MESSAGE_MODIFIED_COMPLETE" xml:space="preserve">
+    <value>Modified complete.</value>
+  </data>
+  <data name="MESSAGE_REALLY_WANT_TO_EDIT_IT" xml:space="preserve">
+    <value>Really want to edit it?</value>
+  </data>
+  <data name="MESSAGE_PLEASE_ENTER_THE_ID" xml:space="preserve">
+    <value>Please enter the ID</value>
+  </data>
+  <data name="MESSAGE_ITS_NAME_IS_NOT_REGISTERED" xml:space="preserve">
+    <value>Its name is not registered</value>
+  </data>
+  <data name="MESSAGE_PASSWORD_YOU_ENTERED_DO_NOT_MATCH_PLEASE_CHECK" xml:space="preserve">
+    <value>Password you entered do not match please check.</value>
+  </data>
+  <data name="MESSAGE_USERNAME_OR_PASSWORD_IS_NOT_CORRECT" xml:space="preserve">
+    <value>Username or Passwrod is not correct.</value>
+  </data>
+  <data name="MESSAGE_ADD_MANAGER_TO_COMPLEATE" xml:space="preserve">
+    <value>Add Manager to complete.</value>
+  </data>
+  <data name="MESSAGE_THE_SAME_USER_NAME_ALREADY_EXISTS" xml:space="preserve">
+    <value>The same user name Already exists.</value>
+  </data>
+  <data name="MESSAGE_ADD_OPERATOR_TO_COMPLEATE" xml:space="preserve">
+    <value>Add Operator to complete.</value>
+  </data>
+  <data name="MESSAGE_REALLY_WANT_TO_DELETE_IT" xml:space="preserve">
+    <value>Really want to delete it?</value>
+  </data>
+  <data name="MESSAGE_DELETE_TO_COMPLETE" xml:space="preserve">
+    <value>Delete to complete.</value>
+  </data>
+  <data name="MESSAGE_DELETE_THE_DATA_SAVED_TODAY" xml:space="preserve">
+    <value>Delete the data saved today, continue?</value>
+  </data>
+  <data name="MESSAGE_APPLY" xml:space="preserve">
+    <value>Do you want to Apply?</value>
+  </data>
+  <data name="MESSAGE_NEED_32_CHANNEL" xml:space="preserve">
+    <value>More than 32 channels are required.</value>
+  </data>
+  <data name="MESSAGE_YOU_CAN_NOT_USE_MORE_THAN_32_CHANNELS" xml:space="preserve">
+    <value>You can not use more than 32 channels.</value>
+  </data>
+  <data name="MESSAGE_CAN_NOT_BE_OPENED" xml:space="preserve">
+    <value>can not be opened.</value>
+  </data>
+  <data name="MESSAGE_PSA_TO_OPERATE" xml:space="preserve">
+    <value>PSA Machine to operate?</value>
+  </data>
+  <data name="MESSAGE_PSA_ON_WHEN_AUTO_CLEAN_MODE_TO_CHANGED" xml:space="preserve">
+    <value>* Operate the PSA when changing the cleaning modes(Auto, Cleaning)</value>
+  </data>
+  <data name="MESSAGE_PSA_OFF_WHEN_AUTOSTOP_STOP_MODE_TO_CHANGED" xml:space="preserve">
+    <value>* Stop the PSA when chaning the modes(Auto Stop, Stop)</value>
+  </data>
+  <data name="MESSAGE_START_TEMPERATURE_CALIBRATION" xml:space="preserve">
+    <value>Temperature calibration has been started.</value>
+  </data>
+  <data name="MESSAGE_COMPLETE_TEMPERATURE_CALIBRATION" xml:space="preserve">
+    <value>Temperature calibration has been completed.</value>
+  </data>
+  <data name="MESSAGE_STOP_TEMPERATURE_CALIBRATION" xml:space="preserve">
+    <value>Temperature calibration has been stopped.</value>
+  </data>
+  <data name="MESSAGE_START_N2_CALIBRATION" xml:space="preserve">
+    <value>N2 calibration has been started</value>
+  </data>
+  <data name="MESSAGE_COMPLETE_N2_CALIBRATION" xml:space="preserve">
+    <value>N2 calibration has been completed</value>
+  </data>
+  <data name="MESSAGE_STOP_N2_CALIBRATION" xml:space="preserve">
+    <value>N2 calibration has been stopped</value>
+  </data>
+  <data name="MESSAGE_NOTE_OXYGEN_AND_THERMOMETER_CALIBRATION_CONCURRENT_OPERATIONS" xml:space="preserve">
+    <value>Note: The oxygen and Temperature controllers cannot be calibrated simultaneously.</value>
+  </data>
+  <data name="MESSAGE_PLEASE_COMPLETE_OR_STOP_BY_AFTER_WORK_ONE_DEVICE" xml:space="preserve">
+    <value>Perform calibration after finishing or stopping calibration of one of them.</value>
+  </data>
+  <data name="MESSAGE_IS_GETTING_READY_TO_START_THE_CALIBRATION_REMINDING_TIME" xml:space="preserve">
+    <value>Is getting ready to start the calibration.Remaining time</value>
+  </data>
+  <data name="MESSAGE_INI_FILE_INVALID" xml:space="preserve">
+    <value>INI File is Invalid!</value>
+  </data>
+  <data name="MESSAGE_PCB_WAS_NOT_DETECTED_N2_IS_BLOCKED" xml:space="preserve">
+    <value>PCB was not detected. N2 is blocking.</value>
+  </data>
+  <data name="MESSAGE_PCB_WAS_DETECTED_N2_SUPPLY_TO_START" xml:space="preserve">
+    <value>PCB was detected. N2 supply to start.</value>
+  </data>
+  <data name="MESSAGE_INI_FILE_VERSION_DOES_NOT_MATCH" xml:space="preserve">
+    <value>INI File version does not match.</value>
+  </data>
+  <data name="MESSAGE_SSMC_SERVER_PORT_IS_IN_USE" xml:space="preserve">
+    <value>SSMC Server Port is in Use.</value>
+  </data>
+  <data name="AL0001" xml:space="preserve">
+    <value>[X008] Emergency Stop</value>
+  </data>
+  <data name="AL0002" xml:space="preserve">
+    <value>Conveyor Speed Error</value>
+  </data>
+  <data name="AL0003" xml:space="preserve">
+    <value>[X109] Conveyor Width Limit Over</value>
+  </data>
+  <data name="AL0004" xml:space="preserve">
+    <value>[X309] Anti Conveyor Width Limit Over</value>
+  </data>
+  <data name="AL0005" xml:space="preserve">
+    <value>[X011] Overload Alarm - Inverter Relay/Overload Circuit Breaker(OCR) Run</value>
+  </data>
+  <data name="AL0006" xml:space="preserve">
+    <value>PCB Drop Error</value>
+  </data>
+  <data name="AL0007" xml:space="preserve">
+    <value>[X006_X002_X004_X015] PCB Stop Error</value>
+  </data>
+  <data name="AL0008" xml:space="preserve">
+    <value>Temperature Upper Limit Error</value>
+  </data>
+  <data name="AL0009" xml:space="preserve">
+    <value>Temperature Lower Limit Error</value>
+  </data>
+  <data name="AL0010" xml:space="preserve">
+    <value>Temperature Sensor Error</value>
+  </data>
+  <data name="AL0011" xml:space="preserve">
+    <value>[X215] High Temperature Error</value>
+  </data>
+  <data name="AL0012" xml:space="preserve">
+    <value>[X115] BM/Motor Overheat Indicator Error</value>
+  </data>
+  <data name="AL0013" xml:space="preserve">
+    <value>[X300] Cover Open Error</value>
+  </data>
+  <data name="AL0014" xml:space="preserve">
+    <value>PCB Drop Timer Over</value>
+  </data>
+  <data name="AL0015" xml:space="preserve">
+    <value>Temperature Upper Limit Timer Over</value>
+  </data>
+  <data name="AL0016" xml:space="preserve">
+    <value>[X000] Fire Alarm Error</value>
+  </data>
+  <data name="AL0017" xml:space="preserve">
+    <value>[X208] Low N2 Pressure</value>
+  </data>
+  <data name="AL0018" xml:space="preserve">
+    <value>[X204] Low Air Pressure</value>
+  </data>
+  <data name="AL0019" xml:space="preserve">
+    <value>PPM Error</value>
+  </data>
+  <data name="AL0020" xml:space="preserve">
+    <value>[X010] Safty Controller Error</value>
+  </data>
+  <data name="AL0021" xml:space="preserve">
+    <value>[X311] Exhaust Stop Error | [X012 (N70B92SD)] Exhaust Stop Error</value>
+  </data>
+  <data name="AL0022" xml:space="preserve">
+    <value>RPPM Spec Out</value>
+  </data>
+  <data name="AL0023" xml:space="preserve">
+    <value>Conveyor Width Tolerance Over</value>
+  </data>
+  <data name="AL0024" xml:space="preserve">
+    <value>RS485C Timeout</value>
+  </data>
+  <data name="AL0025" xml:space="preserve">
+    <value>Inverter Alarm - Upper/Lower Limit Over</value>
+  </data>
+  <data name="AL0026" xml:space="preserve">
+    <value>RTPM Spec Out</value>
+  </data>
+  <data name="AL0027" xml:space="preserve">
+    <value>[X205] Flux Upper Limit Over | N2 Flowrate Error | Chiller Error</value>
+  </data>
+  <data name="AL0028" xml:space="preserve">
+    <value>Temperature Upper Warning</value>
+  </data>
+  <data name="AL0029" xml:space="preserve">
+    <value>Temperature Lower Warning</value>
+  </data>
+  <data name="AL0030" xml:space="preserve">
+    <value>[X012] Chain Oil Lower Limit Error | [X204 (N70B92SD)] N2 Block Error (above 5 minutes)</value>
+  </data>
+  <data name="AL0031" xml:space="preserve">
+    <value>[X205] Black Out | [X304 (N70B92SD)] N2 Supply Error (above 30 minutes)</value>
+  </data>
+  <data name="AL0032" xml:space="preserve">
+    <value>[X510] O2 Analyzer Flowrate Error (under 150 L) | Chiller Error | [X305 (N70B92SD)] O2 Analyzer Error (under 300 mV)</value>
+  </data>
+  <data name="AL0033" xml:space="preserve">
+    <value>Motor Stop Error</value>
+  </data>
+  <data name="AL0034" xml:space="preserve">
+    <value>Scanner Error</value>
+  </data>
+  <data name="AL0035" xml:space="preserve">
+    <value>[SSMD] No PGM exists</value>
+  </data>
+  <data name="AL0036" xml:space="preserve">
+    <value>[SSMD] ADC Host Error</value>
+  </data>
+  <data name="AL0037" xml:space="preserve">
+    <value>Anti-conveyor Width Tolerance Over</value>
+  </data>
+  <data name="AL0038" xml:space="preserve">
+    <value>Anti-conveyor Width Limit Over</value>
+  </data>
+  <data name="AL0039" xml:space="preserve">
+    <value>Suction Tolerance Over</value>
+  </data>
+  <data name="AL0040" xml:space="preserve">
+    <value>[RPMS] COM Error</value>
+  </data>
+  <data name="AL0041" xml:space="preserve">
+    <value>[RPMS] RPM Error</value>
+  </data>
+  <data name="AL0042" xml:space="preserve">
+    <value>MES Disconnection | [PJ] MES Timeout</value>
+  </data>
+  <data name="AL0043" xml:space="preserve">
+    <value>1L Barcode Error | RTPM Disconnection | [PJ] Barcode Error</value>
+  </data>
+  <data name="AL0044" xml:space="preserve">
+    <value>2L Barcode Error | FMS Temperature Error</value>
+  </data>
+  <data name="AL0045" xml:space="preserve">
+    <value>3L Barcode Error</value>
+  </data>
+  <data name="AL0046" xml:space="preserve">
+    <value>4L Barcode Error</value>
+  </data>
+  <data name="AL0047" xml:space="preserve">
+    <value>1L Scanner Error</value>
+  </data>
+  <data name="AL0048" xml:space="preserve">
+    <value>2L Scanner Error</value>
+  </data>
+  <data name="AL0049" xml:space="preserve">
+    <value>3L Scanner Error</value>
+  </data>
+  <data name="AL0050" xml:space="preserve">
+    <value>4L Scanner Error</value>
+  </data>
+  <data name="MESSAGE_OPERATOR_01" xml:space="preserve">
+    <value>All the blower Motors have not checked. Please, check all the blower Motors.</value>
+  </data>
+  <data name="MESSAGE_OPERATOR_02" xml:space="preserve">
+    <value>All the blower Motors have not checked. If you want to turn on the heaters, you have to check all the blower motors.</value>
+  </data>
+  <data name="M1000" xml:space="preserve">
+    <value>The production is NOT completed yet! Please wait for minute.</value>
+  </data>
+  <data name="MOBIS_MENU" xml:space="preserve">
+    <value>MOBIS</value>
+  </data>
+  <data name="MOBIS_SETTING" xml:space="preserve">
+    <value>Setting</value>
+  </data>
+  <data name="MOBIS_LOG" xml:space="preserve">
+    <value>Log</value>
+  </data>
+  <data name="MOBIS_EFFICIENCY" xml:space="preserve">
+    <value>Efficiency</value>
+  </data>
+  <data name="AutoStopDisable" xml:space="preserve">
+    <value>You can change to AUTO STOP after producting will be completed.</value>
+  </data>
+  <data name="SleepModeInterval" xml:space="preserve">
+    <value>Interval (hour:minute:second)</value>
+  </data>
+  <data name="SleepModeAutoExe" xml:space="preserve">
+    <value>Whether Execute Automatically</value>
+  </data>
+  <data name="SleepModeLv1" xml:space="preserve">
+    <value>Sleep Mode Lv 1</value>
+  </data>
+  <data name="SleepModeLv2" xml:space="preserve">
+    <value>Sleep Mode Lv 2</value>
+  </data>
+  <data name="WakeupMode" xml:space="preserve">
+    <value>Wake Up Mode</value>
+  </data>
+  <data name="SleepMode" xml:space="preserve">
+    <value>Sleep Mode</value>
+  </data>
+  <data name="SleepModeEnabled" xml:space="preserve">
+    <value>Sleep Mode Enabled</value>
+  </data>
+  <data name="UseMonitoringOfFmsCirculationTemperature" xml:space="preserve">
+    <value>Use Monitoring of FMS Circulation Temperature</value>
+  </data>
+  <data name="EnabledFlashingUI" xml:space="preserve">
+    <value>Enabled not to flash UI when be standby</value>
+  </data>
+  <data name="Enabled display out of range" xml:space="preserve">
+    <value>Enable the display of out of range</value>
+  </data>
+  <data name="EnableDisplay_TC" xml:space="preserve">
+    <value>Enable the display of the TC stabilization</value>
+  </data>
+  <data name="EnableDisplay_SMEMA" xml:space="preserve">
+    <value>Enable the display of the SMEMA</value>
+  </data>
+  <data name="EnableDisplay_N2" xml:space="preserve">
+    <value>Enable the display of the N2 stabilization</value>
+  </data>
+  <data name="RPMS_chkHideUI" xml:space="preserve">
+    <value>Hide UI</value>
+  </data>
+  <data name="ChkUseRPMS" xml:space="preserve">
+    <value>Use RPMS</value>
+  </data>
+  <data name="RPMS_Tab" xml:space="preserve">
+    <value>RPMS Monitor</value>
+  </data>
+  <data name="RPMS_Sets" xml:space="preserve">
+    <value>Setting Values</value>
+  </data>
+  <data name="RPMS_Ucls" xml:space="preserve">
+    <value>Upper Limit Values (rpm)</value>
+  </data>
+  <data name="RPMS_Lcls" xml:space="preserve">
+    <value>Lower Limit Values (rpm)</value>
+  </data>
+  <data name="RPMS_enableCoolMotors" xml:space="preserve">
+    <value>Use Cooling Motors</value>
+  </data>
+  <data name="RPMS_HideValues" xml:space="preserve">
+    <value>Hide Values</value>
+  </data>
+  <data name="RPMS_ChkUseBot" xml:space="preserve">
+    <value>Use Bottom</value>
+  </data>
+  <data name="EnableHoMonitor" xml:space="preserve">
+    <value>Use Heater Output Monitor</value>
+  </data>
+  <data name="HOMonitorOption" xml:space="preserve">
+    <value>HO Monitor Option</value>
+  </data>
+  <data name="HOMonitor" xml:space="preserve">
+    <value>HO Monitor</value>
+  </data>
+  <data name="AutoCleanMode" xml:space="preserve">
+    <value>CLEANING</value>
+  </data>
+  <data name="TabAutoClean" xml:space="preserve">
+    <value>AutoClean</value>
+  </data>
+  <data name="AcmLblOption" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="AcmLblUptime" xml:space="preserve">
+    <value>Auto Clean Uptime (Hour:minute:second)</value>
+  </data>
+  <data name="MessageBox_AcmSetAgain" xml:space="preserve">
+    <value>settings are incorrect. Please set again.</value>
+  </data>
+  <data name="AcmGrpModeAfterCleaning" xml:space="preserve">
+    <value>Mode after cleaning</value>
+  </data>
+  <data name="AcmRdoChangeAutoStopMode" xml:space="preserve">
+    <value>Change to auto stop mode</value>
+  </data>
+  <data name="AcmRdoChangeAutoRunMode" xml:space="preserve">
+    <value>Change to auto run mode</value>
+  </data>
+  <data name="AcmRdoChangeManualRunMode" xml:space="preserve">
+    <value>Change to manual run mode</value>
+  </data>
+  <data name="LblDistancePerRotation" xml:space="preserve">
+    <value>Encoder Distance</value>
+  </data>
+  <data name="LblPulsePerRotation" xml:space="preserve">
+    <value>Encoder Pulse</value>
+  </data>
+  <data name="LblConveyorLength" xml:space="preserve">
+    <value>Conveyor Length</value>
+  </data>
+  <data name="AL51" xml:space="preserve">
+    <value>[X900] Cover Cooling Fan Overheat Error</value>
+  </data>
+  <data name="AL52" xml:space="preserve">
+    <value>[X313] Door Open Error</value>
+  </data>
+  <data name="AL53" xml:space="preserve">
+    <value>Temperature Stabilization Delay Error</value>
+  </data>
+  <data name="AL54" xml:space="preserve">
+    <value>[X1106_X1107] Entrance &amp; Exit Exaust Motor Operation Error</value>
+  </data>
+  <data name="AL55" xml:space="preserve">
+    <value>[X1006] Heater Overcurrent (OCR) Alarm</value>
+  </data>
+  <data name="AL56" xml:space="preserve">
+    <value>[X100] Transformer Overheat Error</value>
+  </data>
+  <data name="AL57" xml:space="preserve">
+    <value>[X315] UISYS Error</value>
+  </data>
+  <data name="AL58" xml:space="preserve">
+    <value>[X1200] Hand Valve Pressure Error</value>
+  </data>
+  <data name="AL59" xml:space="preserve">
+    <value>FAMECS Cooling Buffer Communication Error</value>
+  </data>
+  <data name="AL60" xml:space="preserve">
+    <value>Communication Error : PLC 2</value>
+  </data>
+  <data name="AL61" xml:space="preserve">
+    <value>Communication Error : Step Motor for Exhaust Duct Control</value>
+  </data>
+  <data name="AL62" xml:space="preserve">
+    <value>MES Alarm Occurred</value>
+  </data>
+  <data name="AL63" xml:space="preserve">
+    <value>N2 Flow Rate Controler Error</value>
+  </data>
+  <data name="AL64" xml:space="preserve">
+    <value>N2 Flowmeter Error</value>
+  </data>
+  <data name="AL65" xml:space="preserve">
+    <value>Regulator Pressure Error</value>
+  </data>
+  <data name="AL66" xml:space="preserve">
+    <value>Exhaust Duct Pressure Error</value>
+  </data>
+  <data name="btnTurnOffTowerLampInManualMode1" xml:space="preserve">
+    <value>Lamp OFF</value>
+  </data>
+  <data name="chkUseTurningOffTowerLampInManualMode" xml:space="preserve">
+    <value>Use turning off tower lamp in manual mode</value>
+  </data>
+  <data name="btnTurnOffTowerLampInManualModeClickMessage1" xml:space="preserve">
+    <value>Would you like to turn off tower lamp?</value>
+  </data>
+  <data name="btnTurnOffTowerLampInManualModeClickMessage2" xml:space="preserve">
+    <value>Would you like to turn on tower lamp?</value>
+  </data>
+  <data name="btnTurnOffTowerLampInManualMode2" xml:space="preserve">
+    <value>Lamp ON</value>
+  </data>
+  <data name="FTD_MenuShowSettings" xml:space="preserve">
+    <value>FMS Monitor</value>
+  </data>
+  <data name="FMSTemperatureMonitorSettingDialog" xml:space="preserve">
+    <value>FMS Temperature Monitoring Settings</value>
+  </data>
+  <data name="LblFmsTemperatureUpLoAlarmSetting" xml:space="preserve">
+    <value>Upper/Lower Limit Settings</value>
+  </data>
+  <data name="GrpUpperLimit" xml:space="preserve">
+    <value>Upper Limit(Alarm occurs when exceeding)</value>
+  </data>
+  <data name="GrpLowerLimit" xml:space="preserve">
+    <value>Lower Limit(Alarm occurs when less than)</value>
+  </data>
+  <data name="FmsTmpMntSettingOkConfirm" xml:space="preserve">
+    <value>Would you apply this settings?</value>
+  </data>
+  <data name="LblSensorCount" xml:space="preserve">
+    <value>Sensor Count</value>
+  </data>
+  <data name="LblExitZone" xml:space="preserve">
+    <value>Exit Zone</value>
+  </data>
+  <data name="TmpWarnExit" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="AutoClean" xml:space="preserve">
+    <value>Auto Clean</value>
+  </data>
+  <data name="AutoCleanSettings" xml:space="preserve">
+    <value>Auto Clean Settings</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Apply</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="WouldYouLikeToApply" xml:space="preserve">
+    <value>Would you like to apply?</value>
+  </data>
+  <data name="minutes" xml:space="preserve">
+    <value>minutes</value>
+  </data>
+  <data name="seconds" xml:space="preserve">
+    <value>seconds</value>
+  </data>
+  <data name="hours" xml:space="preserve">
+    <value>hours</value>
+  </data>
+  <data name="ThisFileDoesNotExist" xml:space="preserve">
+    <value>This file does not exist.</value>
+  </data>
+  <data name="RecipeChangeFailed" xml:space="preserve">
+    <value>Recipe Change Failed</value>
+  </data>
+  <data name="AutoCleaning" xml:space="preserve">
+    <value>Auto Cleaning</value>
+  </data>
+  <data name="UseEntry" xml:space="preserve">
+    <value>Use Entry</value>
+  </data>
+  <data name="UseExit" xml:space="preserve">
+    <value>Use Exit</value>
+  </data>
+  <data name="WeeklyTimer01" xml:space="preserve">
+    <value>[Weekly Timer Start (1)] Reflow has been loged in with the last information.</value>
+  </data>
+  <data name="WeeklyTimer02" xml:space="preserve">
+    <value>[Weekly Timer Start (2)] Reflow has been changed to Manual Mode.</value>
+  </data>
+  <data name="WeeklyTimer03" xml:space="preserve">
+    <value>[Weekly Timer Start (3)] Reflow has been opened to the last saved recipe.</value>
+  </data>
+  <data name="WeeklyTimer04" xml:space="preserve">
+    <value>[Weekly Timer Start (4)] Reflow has been changed to Auto Mode.</value>
+  </data>
+  <data name="UseEcMonitor" xml:space="preserve">
+    <value>Use EC Monitor</value>
+  </data>
+  <data name="EcMonitor" xml:space="preserve">
+    <value>EC Monitor</value>
+  </data>
+  <data name="EcMonitorOption" xml:space="preserve">
+    <value>EC Monitor Option</value>
+  </data>
+  <data name="LblLogInterval" xml:space="preserve">
+    <value>Log Interval (seconds)</value>
+  </data>
+  <data name="ChkEnabledPlc2" xml:space="preserve">
+    <value>Use PLC 2</value>
+  </data>
+  <data name="ChkEnabledFlowrateMonitor" xml:space="preserve">
+    <value>Use N2 Flowrate Monitor</value>
+  </data>
+  <data name="ChkEnabledDuctMonitor" xml:space="preserve">
+    <value>Use Duct Monitor</value>
+  </data>
+  <data name="ChkEnabledRegulatorMonitor" xml:space="preserve">
+    <value>Use Regulator Monitor</value>
+  </data>
+  <data name="ThereIsNoID" xml:space="preserve">
+    <value>There is no the registered manager ID. Please register and retry.</value>
+  </data>
+  <data name="Error01" xml:space="preserve">
+    <value>It is being produced in the lane 1. The conveyor width will not be applied.</value>
+  </data>
+  <data name="Error02" xml:space="preserve">
+    <value>It is being produced in the lane 2. The conveyor width will not be applied.</value>
+  </data>
+  <data name="Error03" xml:space="preserve">
+    <value>It is being produced in the lane 1. The anti conveyor width will not be applied.</value>
+  </data>
+  <data name="Error04" xml:space="preserve">
+    <value>It is being produced in the lane 2. The anti conveyor width will not be applied.</value>
+  </data>
+  <data name="LblTemperatureStabilizationDelayCheckTime" xml:space="preserve">
+    <value>Temperature Stabilization Delay Alarm Time</value>
+  </data>
+  <data name="EmergencyForm_Title1" xml:space="preserve">
+    <value>Emergency Stop</value>
+  </data>
+  <data name="EmergencyForm_Title2" xml:space="preserve">
+    <value>WARNING</value>
+  </data>
+  <data name="EmergencyForm_Title3" xml:space="preserve">
+    <value>EMERGENCY STOP SITUATION</value>
+  </data>
+  <data name="WarningForm_Title1" xml:space="preserve">
+    <value>LOTO Key SW Operating</value>
+  </data>
+  <data name="WarningForm_Title2" xml:space="preserve">
+    <value>DO NOT OPERATE</value>
+  </data>
+  <data name="WarningForm_Title3" xml:space="preserve">
+    <value>ABNORMAL OPERATING</value>
+  </data>
+  <data name="CoverOpen" xml:space="preserve">
+    <value>COVER OPEN</value>
+  </data>
+  <data name="CoverOpenSituation" xml:space="preserve">
+    <value>COVER OPEN SITUATION</value>
+  </data>
+  <data name="UseConfirmationMessage" xml:space="preserve">
+    <value>Use confirmation message</value>
+  </data>
+  <data name="STABILIZATION_TIME" xml:space="preserve">
+    <value>Stabilization Time</value>
+  </data>
+  <data name="MESSAGE_HEATER_POWER_TIME_OUT_ALARM" xml:space="preserve">
+    <value>Heater Power Time out Alarm</value>
+  </data>
+  <data name="STD_TSM_DLL_ERROR" xml:space="preserve">
+    <value>An error occurred while initializing the barcode scanner module.
+Please restart the PC and try again.
+If the problem persists, contact the administrator.</value>
+  </data>
+  <data name="STOP" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="PleaseSetTheN2Supply" xml:space="preserve">
+    <value>Please set the N2 supply.</value>
+  </data>
+  <data name="O2AnalyzerSupply" xml:space="preserve">
+    <value>Supply</value>
+  </data>
+  <data name="O2AnalyzerReflow" xml:space="preserve">
+    <value>Reflow</value>
+  </data>
+  <data name="O2Analyzer" xml:space="preserve">
+    <value>O2 Analyzer</value>
+  </data>
+  <data name="N2FlowRate" xml:space="preserve">
+    <value>N2 Flow Rate</value>
+  </data>
+  <data name="FrontCurtainZone" xml:space="preserve">
+    <value>Front Zone</value>
+  </data>
+  <data name="ExitCurtainZone" xml:space="preserve">
+    <value>Exit Zone</value>
+  </data>
+  <data name="CYCLE_TIME_AUTO" xml:space="preserve">
+    <value>Cycle Time Auto</value>
+  </data>
+  <data name="AutoStartInProgress" xml:space="preserve">
+    <value>Auto Start in progress.</value>
+  </data>
+  <data name="AUTO" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="N2Pressure" xml:space="preserve">
+    <value>N2 Pressure</value>
+  </data>
+  <data name="Enery_Sleep_Mode_Title" xml:space="preserve">
+    <value>Please select an energy efficiency level.</value>
+  </data>
+  <data name="Energy_Sleep_Run_Message" xml:space="preserve">
+    <value>Do you want to apply the selected energy save mode?</value>
+  </data>
+  <data name="Is_N2Mode_Message" xml:space="preserve">
+    <value>N2 mode is not active.</value>
+  </data>
+  <data name="Energy_SaveMode_Modifiy_Text" xml:space="preserve">
+    <value>Modify</value>
+  </data>
+  <data name="Energy_SaveMode_Password_Text" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="PasswordIncorrect" xml:space="preserve">
+    <value>The password is incorrect.</value>
+  </data>
+  <data name="NotConnectedToMES" xml:space="preserve">
+    <value>Not connected to MES</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2_MODE_NAME" xml:space="preserve">
+    <value>N2 Mode Name</value>
+  </data>
+  <data name="MPSA_MENU_CONNECTION_SETTINGS" xml:space="preserve">
+    <value>Connection Settings</value>
+  </data>
+  <data name="MPSA_PASSWORD" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="MPSA_PASSWORD_INCORRECT" xml:space="preserve">
+    <value>The password is incorrect.</value>
+  </data>
+  <data name="MPSA_MENU_LOG" xml:space="preserve">
+    <value>Log</value>
+  </data>
+  <data name="MPSA_TANK_VALVE" xml:space="preserve">
+    <value>(M)PSA Tank Valve</value>
+  </data>
+  <data name="MPSA_SETUP" xml:space="preserve">
+    <value>(M)PSA Setup</value>
+  </data>
+  <data name="MPSA_SET_TIME" xml:space="preserve">
+    <value>Set Time</value>
+  </data>
+  <data name="MPSA_SWING_TIME" xml:space="preserve">
+    <value>Swing Time</value>
+  </data>
+  <data name="MPSA_VENT_TIME" xml:space="preserve">
+    <value>Vent Time</value>
+  </data>
+  <data name="MPSA_AUTO_CALCULATE_VENT" xml:space="preserve">
+    <value>Calculate Vent Time automatically</value>
+  </data>
+  <data name="MPSA_VENT_DELAY_TIME" xml:space="preserve">
+    <value>Vent Delay Time</value>
+  </data>
+  <data name="MPSA_EQ_TIME" xml:space="preserve">
+    <value>EQ Time</value>
+  </data>
+  <data name="MPSA_SWING_DELAY_TIME" xml:space="preserve">
+    <value>Swing Delay Time</value>
+  </data>
+  <data name="MPSA_CHECKING_STATUS" xml:space="preserve">
+    <value>Checking (M)PSA status...</value>
+  </data>
+  <data name="MPSA_PROCESSING" xml:space="preserve">
+    <value>(M)PSA is processing...</value>
+  </data>
+  <data name="MPSA_CONNECTION_SETTINGS_TITLE" xml:space="preserve">
+    <value>(M)PSA Connection Settings</value>
+  </data>
+  <data name="MPSA_CONNECTION_LOG_INTERVAL" xml:space="preserve">
+    <value>Connection / Log Interval</value>
+  </data>
+  <data name="MPSA_CONNECTION" xml:space="preserve">
+    <value>Connection</value>
+  </data>
+  <data name="MPSA_PORT_NAME" xml:space="preserve">
+    <value>Port Name</value>
+  </data>
+  <data name="MPSA_REFRESH" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="MPSA_CONNECT" xml:space="preserve">
+    <value>Connect</value>
+  </data>
+  <data name="MPSA_ENABLE_LOG" xml:space="preserve">
+    <value>Enable log recording</value>
+  </data>
+  <data name="MPSA_AUTORUN_PROMPT" xml:space="preserve">
+    <value>Show the (M)PSA setup prompt before Auto Run</value>
+  </data>
+  <data name="MPSA_LOG_INTERVAL" xml:space="preserve">
+    <value>Log interval</value>
+  </data>
+  <data name="MPSA_SECONDS" xml:space="preserve">
+    <value>sec</value>
+  </data>
+  <data name="MPSA_DIRECT_COM" xml:space="preserve">
+    <value>Direct COM port connection</value>
+  </data>
+  <data name="MPSA_TCP_CONVERTER" xml:space="preserve">
+    <value>TCP connection (via C# converter)</value>
+  </data>
+  <data name="MPSA_NO_COM" xml:space="preserve">
+    <value>No COM port is connected. Use TCP, or connect a port and select Refresh.</value>
+  </data>
+  <data name="MPSA_SAVED_COM_RETAINED" xml:space="preserve">
+    <value>The saved COM port is retained. If it is not visible, connect it and select Refresh.</value>
+  </data>
+  <data name="MPSA_DIRECT_COM_DESCRIPTION" xml:space="preserve">
+    <value>Direct COM: uses the saved port first, then switches to TCP if the port is busy.</value>
+  </data>
+  <data name="MPSA_TCP_DESCRIPTION" xml:space="preserve">
+    <value>TCP: uses the C# converter first, then switches to the saved COM port if TCP disconnects.</value>
+  </data>
+  <data name="MPSA_CHECKING_CONNECTION" xml:space="preserve">
+    <value>Checking the (M)PSA connection...</value>
+  </data>
+  <data name="MPSA_LOG_TITLE" xml:space="preserve">
+    <value>(M)PSA Log</value>
+  </data>
+  <data name="MPSA_MENU_FILE" xml:space="preserve">
+    <value>File(&amp;F)</value>
+  </data>
+  <data name="MPSA_MENU_OPEN" xml:space="preserve">
+    <value>Open...(&amp;O)</value>
+  </data>
+  <data name="MPSA_MENU_CLOSE" xml:space="preserve">
+    <value>Close(&amp;C)</value>
+  </data>
+  <data name="MPSA_COLUMN_TIME" xml:space="preserve">
+    <value>Time</value>
+  </data>
+  <data name="MPSA_COLUMN_SWING" xml:space="preserve">
+    <value>Swing</value>
+  </data>
+  <data name="MPSA_COLUMN_VENT" xml:space="preserve">
+    <value>Vent</value>
+  </data>
+  <data name="MPSA_COLUMN_VENT_DELAY" xml:space="preserve">
+    <value>Vent Delay</value>
+  </data>
+  <data name="MPSA_COLUMN_EQ" xml:space="preserve">
+    <value>EQ</value>
+  </data>
+  <data name="MPSA_COLUMN_SWING_DELAY" xml:space="preserve">
+    <value>Swing Delay</value>
+  </data>
+  <data name="MPSA_COLUMN_N2_PRESSURE" xml:space="preserve">
+    <value>N2 Pressure</value>
+  </data>
+  <data name="MPSA_COLUMN_AIR_PRESSURE" xml:space="preserve">
+    <value>AIR Pressure</value>
+  </data>
+  <data name="MPSA_COLUMN_N2_FLOW" xml:space="preserve">
+    <value>N2 Flow</value>
+  </data>
+  <data name="MPSA_LOG_FILTER" xml:space="preserve">
+    <value>(M)PSA log files (*.log)|*.log|All files (*.*)|*.*</value>
+  </data>
+  <data name="MPSA_LOG_OPEN_ERROR" xml:space="preserve">
+    <value>The log file could not be opened.</value>
+  </data>
+  <data name="MPSA_RUNNING" xml:space="preserve">
+    <value>(M)PSA is running...</value>
+  </data>
+  <data name="MPSA_WAIT_COMPLETE" xml:space="preserve">
+    <value>Please wait while the operation is completed.</value>
+  </data>
+  <data name="MPSA_STATUS_DISCONNECTED" xml:space="preserve">
+    <value>(M)PSA [Disconnected]</value>
+  </data>
+  <data name="MPSA_STATUS_CONNECTED" xml:space="preserve">
+    <value>(M)PSA [Connected]</value>
+  </data>
+  <data name="MPSA_STATUS_CONNECTING" xml:space="preserve">
+    <value>(M)PSA [Connecting...]</value>
+  </data>
+  <data name="MPSA_STATUS_SENDING" xml:space="preserve">
+    <value>(M)PSA [Sending...]</value>
+  </data>
+  <data name="MPSA_STATUS_AUTO" xml:space="preserve">
+    <value>(M)PSA [Auto]</value>
+  </data>
+  <data name="MPSA_STATUS_STANDBY" xml:space="preserve">
+    <value>(M)PSA [Standby]</value>
+  </data>
+  <data name="MPSA_STATUS_REFLOW" xml:space="preserve">
+    <value>(M)PSA [Reflow]</value>
+  </data>
+  <data name="MPSA_TOOLTIP_CONNECTED_PREFIX" xml:space="preserve">
+    <value>(M)PSA connected / </value>
+  </data>
+  <data name="MPSA_TOOLTIP_SENDING_PREFIX" xml:space="preserve">
+    <value>Sending (M)PSA settings / </value>
+  </data>
+  <data name="MPSA_TOOLTIP_DISCONNECTED_PREFIX" xml:space="preserve">
+    <value>(M)PSA disconnected or send failed / </value>
+  </data>
+  <data name="MPSA_STATUS_READ_FAILED" xml:space="preserve">
+    <value>The (M)PSA status could not be read.
+Check the equipment power, PSA C# app, and TCP/COM connection.
+
+</value>
+  </data>
+  <data name="MPSA_SEND_STATUS_QUESTION" xml:space="preserve">
+    <value>Moving PSA is not currently under Auto control.
+Send the Moving PSA status command as well?</value>
+  </data>
+  <data name="MPSA_SENDING_SETTINGS" xml:space="preserve">
+    <value>Sending (M)PSA settings...</value>
+  </data>
+  <data name="MPSA_SEND_SETTINGS_FAILED" xml:space="preserve">
+    <value>Failed to send the (M)PSA settings.
+
+</value>
+  </data>
+  <data name="MPSA_AUTORUN_DISCONNECTED_PROMPT" xml:space="preserve">
+    <value>The (M)PSA option is enabled, but it is currently disconnected.
+Check the (M)PSA connection and settings before Auto Run?
+
+</value>
+  </data>
+  <data name="MPSA_CONNECTION_CHECK_TITLE" xml:space="preserve">
+    <value>(M)PSA Connection Check</value>
+  </data>
+  <data name="UseRtsmConnectAlarmTimer" xml:space="preserve">
+    <value>Use RTSM Connect Alarm Timer</value>
+  </data>
+  <data name="UseRppmConnectAlarmTimer" xml:space="preserve">
+    <value>Use RPPM Connect Alarm Timer</value>
+  </data>
+  <data name="UseRtpmConnectAlarmTimer" xml:space="preserve">
+    <value>Use RTPM Connect Alarm Timer</value>
+  </data>
+  <data name="ALARM_GUIDE_ACTION" xml:space="preserve">
+    <value>Corrective Action</value>
+  </data>
+  <data name="ALARM_GUIDE_ACTIVE_LIST" xml:space="preserve">
+    <value>Alarm List</value>
+  </data>
+  <data name="ALARM_GUIDE_BUTTON" xml:space="preserve">
+    <value>Alarm Info</value>
+  </data>
+  <data name="ALARM_GUIDE_CAUSE" xml:space="preserve">
+    <value>Cause</value>
+  </data>
+  <data name="ALARM_GUIDE_CLOSE" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="ALARM_GUIDE_CLOSE_CONFIRM" xml:space="preserve">
+    <value>Close without saving your changes?</value>
+  </data>
+  <data name="ALARM_GUIDE_LIBRARY_TITLE" xml:space="preserve">
+    <value>Edit Alarm Info</value>
+  </data>
+  <data name="ALARM_GUIDE_MESSAGE" xml:space="preserve">
+    <value>Alarm Details</value>
+  </data>
+  <data name="ALARM_GUIDE_NOT_REGISTERED" xml:space="preserve">
+    <value>No cause or corrective action has been registered.</value>
+  </data>
+  <data name="ALARM_GUIDE_NO_ACTIVE_ALARM" xml:space="preserve">
+    <value>No active alarms.</value>
+  </data>
+  <data name="ALARM_GUIDE_RESET" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="ALARM_GUIDE_SAVE" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="ALARM_GUIDE_SAVE_COMPLETE" xml:space="preserve">
+    <value>The cause and corrective action have been saved.</value>
+  </data>
+  <data name="ALARM_GUIDE_SELECT_ALARM" xml:space="preserve">
+    <value>Select an alarm to view.</value>
+  </data>
+  <data name="ALARM_GUIDE_TITLE" xml:space="preserve">
+    <value>Alarm Causes and Corrective Actions</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_ERROR_CAUSE" xml:space="preserve">
+    <value>Occurs when communication with the PLC is lost.</value>
+  </data>
+  <data name="MESSAGE_COMMUNICATION_ERROR_ACTION" xml:space="preserve">
+    <value>Check the PC serial port connection and PLC communication status.</value>
+  </data>
+  <data name="ALARM_CAUSE_001" xml:space="preserve">
+    <value>Occurs when the emergency stop switch is pressed.</value>
+  </data>
+  <data name="ALARM_ACTION_001" xml:space="preserve">
+    <value>Release the emergency stop switch.</value>
+  </data>
+  <data name="ALARM_CAUSE_002" xml:space="preserve">
+    <value>Occurs when the conveyor speed is outside the configured range.</value>
+  </data>
+  <data name="ALARM_ACTION_002" xml:space="preserve">
+    <value>1. Check the conveyor speed setting range.
+2. Check for mechanical load.
+3. Check the motor operating status.
+4. Check output signal Y406.
+5. Check for foreign material between the gears.
+6. Check the encoder for failure.</value>
+  </data>
+  <data name="ALARM_CAUSE_003" xml:space="preserve">
+    <value>Occurs when the width limit sensor is activated.
+Occurs when automatic width adjustment exceeds 5 minutes.
+Occurs when a product is present during automatic width adjustment.</value>
+  </data>
+  <data name="ALARM_ACTION_003" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_004" xml:space="preserve">
+    <value>Occurs when the anti-conveyor activates the limit sensor.
+Occurs when anti-conveyor width adjustment exceeds 5 minutes.
+Occurs when a product is present during anti-conveyor width adjustment.</value>
+  </data>
+  <data name="ALARM_ACTION_004" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_005" xml:space="preserve">
+    <value>Occurs when an inverter fault contact or overload relay (OCR) operating signal is detected.</value>
+  </data>
+  <data name="ALARM_ACTION_005" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_006" xml:space="preserve">
+    <value>Occurs when a PCB is detected by the entrance sensor but is not detected by the exit sensor within the specified time.</value>
+  </data>
+  <data name="ALARM_ACTION_006" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_007" xml:space="preserve">
+    <value>Occurs when the exit sensor remains activated longer than the configured time.</value>
+  </data>
+  <data name="ALARM_ACTION_007" xml:space="preserve">
+    <value>Remove the PCB from the exit sensor position, then reset the alarm.</value>
+  </data>
+  <data name="ALARM_CAUSE_008" xml:space="preserve">
+    <value>Occurs when the temperature exceeds the configured upper limit.</value>
+  </data>
+  <data name="ALARM_ACTION_008" xml:space="preserve">
+    <value>Check the upper temperature limit setting.</value>
+  </data>
+  <data name="ALARM_CAUSE_009" xml:space="preserve">
+    <value>Occurs when the temperature falls below the configured lower limit.</value>
+  </data>
+  <data name="ALARM_ACTION_009" xml:space="preserve">
+    <value>Check the lower temperature limit setting.</value>
+  </data>
+  <data name="ALARM_CAUSE_010" xml:space="preserve">
+    <value>Occurs when a fault occurs in the CA temperature sensor.</value>
+  </data>
+  <data name="ALARM_ACTION_010" xml:space="preserve">
+    <value>Check the CA temperature sensor connection and replace the sensor if it is faulty.</value>
+  </data>
+  <data name="ALARM_CAUSE_011" xml:space="preserve">
+    <value>Occurs when the heater temperature is measured at 390°C or higher.</value>
+  </data>
+  <data name="ALARM_ACTION_011" xml:space="preserve">
+    <value>Check the heater and temperature measurement status.</value>
+  </data>
+  <data name="ALARM_CAUSE_012" xml:space="preserve">
+    <value>Occurs when a motor overheat signal is detected.</value>
+  </data>
+  <data name="ALARM_ACTION_012" xml:space="preserve">
+    <value>Check the motor for overheating and verify its operating status.</value>
+  </data>
+  <data name="ALARM_CAUSE_013" xml:space="preserve">
+    <value>Occurs when the oven cover is opened while the heater is operating.</value>
+  </data>
+  <data name="ALARM_ACTION_013" xml:space="preserve">
+    <value>Close the oven cover and check the cover detection sensor status.</value>
+  </data>
+  <data name="ALARM_CAUSE_014" xml:space="preserve">
+    <value>Occurs when the configured time is exceeded while a PCB drop error is active, causing the heater to stop forcibly.</value>
+  </data>
+  <data name="ALARM_ACTION_014" xml:space="preserve">
+    <value>Check for a dropped PCB inside the equipment and inspect the conveyor transfer status.</value>
+  </data>
+  <data name="ALARM_CAUSE_015" xml:space="preserve">
+    <value>Occurs when the configured time is exceeded while an upper temperature limit error is active, causing the heater to stop forcibly.</value>
+  </data>
+  <data name="ALARM_ACTION_015" xml:space="preserve">
+    <value>Check the heater condition and upper temperature limit setting range.</value>
+  </data>
+  <data name="ALARM_CAUSE_016" xml:space="preserve">
+    <value>Occurs when a fire detection signal is received from the fire detector.</value>
+  </data>
+  <data name="ALARM_ACTION_016" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_017" xml:space="preserve">
+    <value>Occurs when the externally supplied nitrogen pressure is below the configured value.</value>
+  </data>
+  <data name="ALARM_ACTION_017" xml:space="preserve">
+    <value>Check the nitrogen supply pressure and supply piping.</value>
+  </data>
+  <data name="ALARM_CAUSE_018" xml:space="preserve">
+    <value>Occurs when the externally supplied air pressure is below the configured value.</value>
+  </data>
+  <data name="ALARM_ACTION_018" xml:space="preserve">
+    <value>Check the air supply pressure and supply piping.</value>
+  </data>
+  <data name="ALARM_CAUSE_019" xml:space="preserve">
+    <value>Occurs when the oxygen concentration is outside the configured allowable range.</value>
+  </data>
+  <data name="ALARM_ACTION_019" xml:space="preserve">
+    <value>Check the allowable oxygen concentration range and nitrogen supply flow.</value>
+  </data>
+  <data name="ALARM_CAUSE_020" xml:space="preserve">
+    <value>Occurs when an abnormal detection signal is received from the safety controller.</value>
+  </data>
+  <data name="ALARM_ACTION_020" xml:space="preserve">
+    <value>1. Stop the buzzer.
+2. Check the emergency stop button status.
+3. Check the oven cover-open detection sensor.
+4. Check the heater overheat detection sensor.</value>
+  </data>
+  <data name="ALARM_CAUSE_021" xml:space="preserve">
+    <value>Occurs when a stop signal is detected from the exhaust fan or cooling fan.</value>
+  </data>
+  <data name="ALARM_ACTION_021" xml:space="preserve">
+    <value>Check the operating status of the exhaust and cooling fans.</value>
+  </data>
+  <data name="ALARM_CAUSE_022" xml:space="preserve">
+    <value>Occurs when the RPPM measurement is outside the configured specification range.</value>
+  </data>
+  <data name="ALARM_ACTION_022" xml:space="preserve">
+    <value>Check the oxygen concentration and RPPM setting range.</value>
+  </data>
+  <data name="ALARM_CAUSE_023" xml:space="preserve">
+    <value>Occurs when the conveyor width is outside the configured tolerance.</value>
+  </data>
+  <data name="ALARM_ACTION_023" xml:space="preserve">
+    <value>Check the conveyor width setting range, then run the width adjustment again.</value>
+  </data>
+  <data name="ALARM_CAUSE_024" xml:space="preserve">
+    <value>Occurs when an RS485 response is not received within the configured time.</value>
+  </data>
+  <data name="ALARM_ACTION_024" xml:space="preserve">
+    <value>Check the RS485 wiring, communication settings, and the operating status of connected devices.</value>
+  </data>
+  <data name="ALARM_CAUSE_025" xml:space="preserve">
+    <value>Occurs when the inverter operating value is outside the configured allowable range.</value>
+  </data>
+  <data name="ALARM_ACTION_025" xml:space="preserve">
+    <value>Check the inverter setting range and current operating value.</value>
+  </data>
+  <data name="ALARM_CAUSE_026" xml:space="preserve">
+    <value>Occurs when the RTPM measurement is outside the specification.</value>
+  </data>
+  <data name="ALARM_ACTION_026" xml:space="preserve">
+    <value>The alarm is cleared when the RTPM measurement returns to the SPEC IN range.</value>
+  </data>
+  <data name="ALARM_CAUSE_027" xml:space="preserve">
+    <value>Occurs when the FMS flux proximity sensor remains activated for the configured time.</value>
+  </data>
+  <data name="ALARM_ACTION_027" xml:space="preserve">
+    <value>Remove the FMS Drain Box and clean its interior.</value>
+  </data>
+  <data name="ALARM_CAUSE_028" xml:space="preserve">
+    <value>Occurs when the current temperature exceeds the configured warning upper limit.</value>
+  </data>
+  <data name="ALARM_ACTION_028" xml:space="preserve">
+    <value>Check the temperature warning upper-limit setting and the current temperature.</value>
+  </data>
+  <data name="ALARM_CAUSE_029" xml:space="preserve">
+    <value>Occurs when the current temperature falls below the configured warning lower limit.</value>
+  </data>
+  <data name="ALARM_ACTION_029" xml:space="preserve">
+    <value>Check the temperature warning lower-limit setting and the current temperature.</value>
+  </data>
+  <data name="ALARM_CAUSE_030" xml:space="preserve">
+    <value>Occurs when the chain-oil detection sensor does not detect oil.</value>
+  </data>
+  <data name="ALARM_ACTION_030" xml:space="preserve">
+    <value>Check the remaining chain oil and refill it if insufficient.</value>
+  </data>
+  <data name="ALARM_CAUSE_031" xml:space="preserve">
+    <value>Occurs when an error signal is received from the chiller.</value>
+  </data>
+  <data name="ALARM_ACTION_031" xml:space="preserve">
+    <value>Check the chiller alarm details and operating status.</value>
+  </data>
+  <data name="ALARM_CAUSE_032" xml:space="preserve">
+    <value>Occurs when the nitrogen flow remains below 30 L/min for 120 seconds.</value>
+  </data>
+  <data name="ALARM_ACTION_032" xml:space="preserve">
+    <value>1. Check that the nitrogen flowmeter is operating normally.
+2. If the flowmeter is operating normally, check the nitrogen flow value in the PV log.
+3. If the nitrogen flow value does not change, turn off the flowmeter power and then turn it on again.</value>
+  </data>
+  <data name="ALARM_CAUSE_033" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_033" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_034" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_034" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_035" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_035" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_036" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_036" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_037" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_037" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_038" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_038" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_039" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_039" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_040" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_040" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_041" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_041" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_042" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_042" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_043" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_043" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_044" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_044" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_045" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_045" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_046" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_046" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_047" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_047" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_048" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_048" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_049" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_049" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_050" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_050" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_051" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_051" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_052" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_052" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_053" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_053" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_054" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_054" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_055" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_055" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_056" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_056" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_057" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_057" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_058" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_058" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_059" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_059" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_060" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_060" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_061" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_061" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_062" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_062" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_063" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_063" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_064" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_064" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_065" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_065" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_CAUSE_066" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_ACTION_066" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ALARM_GUIDE_IMAGE" xml:space="preserve">
+    <value>Alarm Image</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_ADD" xml:space="preserve">
+    <value>Add Image</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_CHANGED" xml:space="preserve">
+    <value>Image changes will be applied when you click Save.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_COUNT" xml:space="preserve">
+    <value>Image {0} / {1}</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_DELETE" xml:space="preserve">
+    <value>Delete Image</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_DELETE_CONFIRM" xml:space="preserve">
+    <value>Do you want to delete the selected image?</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_FILE_NOT_FOUND" xml:space="preserve">
+    <value>The image file could not be found.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_INVALID_FORMAT" xml:space="preserve">
+    <value>Only PNG, JPG, JPEG, and BMP formats are supported.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_LOAD_FAILED" xml:space="preserve">
+    <value>The image file could not be loaded.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_MAX_COUNT" xml:space="preserve">
+    <value>Up to 3 images can be registered for each alarm.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_NEXT" xml:space="preserve">
+    <value>Next</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_NONE" xml:space="preserve">
+    <value>No image has been registered.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_PREVIOUS" xml:space="preserve">
+    <value>Previous</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_REPLACE" xml:space="preserve">
+    <value>Replace Image</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_SAVE_FAILED" xml:space="preserve">
+    <value>Failed to save the alarm image.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_SELECT" xml:space="preserve">
+    <value>Select Alarm Image</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_SIZE_LIMIT" xml:space="preserve">
+    <value>The image file size cannot exceed 5 MB.</value>
+  </data>
+  <data name="ALARM_GUIDE_IMAGE_ZOOM" xml:space="preserve">
+    <value>Enlarge</value>
+  </data>
+  <data name="ALARM_GUIDE_EDIT_ENABLE" xml:space="preserve">
+    <value>Enable Editing</value>
+  </data>
+  <data name="OVEN_SETTING_DIALOG_TAB_N2ANDAIR_N2_AIR_INFO_PRODUCT_INPUT_O2_INTERLOCK_SETTING" xml:space="preserve">
+    <value>Product Input O₂ Limit(Hi/Low)</value>
+  </data>
+  <data name="DongAElectricPartsModelName" xml:space="preserve">
+    <value>Model Name</value>
+  </data>
+  <data name="DktEmergencyStopLocation1" xml:space="preserve">
+    <value>Infeed right</value>
+  </data>
+  <data name="DktEmergencyStopLocation2" xml:space="preserve">
+    <value>Infeed left</value>
+  </data>
+  <data name="DktEmergencyStopLocation3" xml:space="preserve">
+    <value>Outfeed left</value>
+  </data>
+  <data name="DktEmergencyStopLocation4" xml:space="preserve">
+    <value>Outfeed right</value>
+  </data>
+  <data name="N2Balance" xml:space="preserve">
+    <value>N₂ Balance</value>
+  </data>
+  <data name="AirO2SvNotImplemented" xml:space="preserve">
+    <value>AIR O₂ SV control is not yet implemented.</value>
+  </data>
+  <data name="N2PressureLimitNotImplemented" xml:space="preserve">
+    <value>N₂ pressure limit settings are not yet implemented.</value>
+  </data>
+  <data name="CurrentPasswordIncorrect" xml:space="preserve">
+    <value>The password is incorrect.</value>
+    <comment>비밀번호가 올바르지 않습니다.</comment>
+  </data>
+  <data name="PleaseSwitchToManualMode" xml:space="preserve">
+    <value>Please Switch To Manual Mode.</value>
+  </data>
+  <data name="HeaterOverHeatAlarm" xml:space="preserve">
+    <value>Heater Overheat Alarm</value>
+  </data>
+  <data name="AL67" xml:space="preserve">
+    <value>Heater Overheat Alarm</value>
+  </data>
+  <data name="AL68" xml:space="preserve">
+    <value>Cover Lever Limit Sensor Alarm</value>
+  </data>
+  <data name="AL69" xml:space="preserve">
+    <value>Cover Cylinder Pressure Alarm</value>
+  </data>
+  <data name="AL70" xml:space="preserve">
+    <value>Alarm5_03</value>
+  </data>
+  <data name="AL71" xml:space="preserve">
+    <value>Alarm5_04</value>
+  </data>
+  <data name="AL72" xml:space="preserve">
+    <value>Alarm5_05</value>
+  </data>
+  <data name="AL73" xml:space="preserve">
+    <value>Alarm5_06</value>
+  </data>
+  <data name="AL74" xml:space="preserve">
+    <value>Alarm5_07</value>
+  </data>
+  <data name="AL75" xml:space="preserve">
+    <value>Alarm5_08</value>
+  </data>
+  <data name="AL76" xml:space="preserve">
+    <value>Alarm5_09</value>
+  </data>
+  <data name="AL77" xml:space="preserve">
+    <value>Alarm5_10</value>
+  </data>
+  <data name="AL78" xml:space="preserve">
+    <value>Alarm5_11</value>
+  </data>
+  <data name="AL79" xml:space="preserve">
+    <value>Alarm5_12</value>
+  </data>
+  <data name="AL80" xml:space="preserve">
+    <value>Alarm5_13</value>
+  </data>
+  <data name="AL81" xml:space="preserve">
+    <value>Alarm5_14</value>
+  </data>
+  <data name="AL82" xml:space="preserve">
+    <value>Alarm5_15</value>
+  </data>
+  <data name="MESSAGE_STATUS_ERROR2" xml:space="preserve">
+    <value>Error Message2</value>
+  </data>
+  <data name="OIL_LUBRICATION_STARTED" xml:space="preserve">
+    <value>Oil lubrication has started.</value>
+  </data>
+  <data name="OIL_LUBRICATION_ENDED" xml:space="preserve">
+    <value>Oil lubrication has ended.</value>
+  </data>
+</root>

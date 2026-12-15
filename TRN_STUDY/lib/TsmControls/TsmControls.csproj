@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{70DC2CC0-79F1-4585-9391-25213FCE25B4}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>TsmControls</RootNamespace>
+    <AssemblyName>TsmControls</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.WindowsAPICodePack, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\WindowsAPICodePack-Core.1.1.1\lib\Microsoft.WindowsAPICodePack.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack.Shell, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\WindowsAPICodePack-Shell.1.1.1\lib\Microsoft.WindowsAPICodePack.Shell.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ClientInformation.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ClientInformation.Designer.cs">
+      <DependentUpon>ClientInformation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SocketStateView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="LabelAndText.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="LabelAndText.Designer.cs">
+      <DependentUpon>LabelAndText.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="TAlarmTextBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TButton2.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TChartControl.cs" />
+    <Compile Include="TFlatButton.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="TFlatButton.Designer.cs">
+      <DependentUpon>TFlatButton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TGroupBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="TGroupBox.Designer.cs">
+      <DependentUpon>TGroupBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TLabel2.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TLabel3.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TTableLayoutPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TTextBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="VertialNameValue.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="VertialNameValue.Designer.cs">
+      <DependentUpon>VertialNameValue.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="ClientInformation.resx">
+      <DependentUpon>ClientInformation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LabelAndText.resx">
+      <DependentUpon>LabelAndText.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TFlatButton.resx">
+      <DependentUpon>TFlatButton.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TGroupBox.resx">
+      <DependentUpon>TGroupBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VertialNameValue.resx">
+      <DependentUpon>VertialNameValue.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+    <None Include="Resources\network01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Conn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Disconn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\TsmReference\TsmReference.csproj">
+      <Project>{e5b220a9-5147-4f19-ad4a-d40ef04dbc59}</Project>
+      <Name>TsmReference</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

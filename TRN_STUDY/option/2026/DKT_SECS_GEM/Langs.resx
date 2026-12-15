@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="MenuTitle" xml:space="preserve"><value>SECS/GEM</value></data>
+  <data name="ShowSettings" xml:space="preserve"><value>Show Settings</value></data>
+  <data name="ShowLogs" xml:space="preserve"><value>Show Logs</value></data>
+  <data name="ShowSecsGemLogs" xml:space="preserve"><value>Show SECS/GEM Logs</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>DKT SECS/GEM Settings</value></data>
+  <data name="SettingsConnection" xml:space="preserve"><value>HSMS Connection</value></data>
+  <data name="SettingsMonitoring" xml:space="preserve"><value>DKT Monitoring</value></data>
+  <data name="ModelName" xml:space="preserve"><value>Model Name</value></data>
+  <data name="CommunicationType" xml:space="preserve"><value>Communication Type</value></data>
+  <data name="Active" xml:space="preserve"><value>Active</value></data>
+  <data name="Passive" xml:space="preserve"><value>Passive</value></data>
+  <data name="IpAddress" xml:space="preserve"><value>IP Address</value></data>
+  <data name="Port" xml:space="preserve"><value>Port</value></data>
+  <data name="DeviceId" xml:space="preserve"><value>Device ID</value></data>
+  <data name="RetryCount" xml:space="preserve"><value>Retry Count</value></data>
+  <data name="LinkTestInterval" xml:space="preserve"><value>Link Test Interval (sec)</value></data>
+  <data name="PeriodicInterval" xml:space="preserve"><value>Periodic Report Interval (min)</value></data>
+  <data name="RtpmResultDirectory" xml:space="preserve"><value>RTPM Result Folder</value></data>
+  <data name="RtpmResultDirectoryHint" xml:space="preserve"><value>Reads existing RTPM results only.</value></data>
+  <data name="RtpmResultDirectoryInvalid" xml:space="preserve"><value>Select an existing, readable folder using its full path.</value></data>
+  <data name="RtpmResultPathNotConfigured" xml:space="preserve"><value>Select the RTPM result folder</value></data>
+  <data name="RtpmProfileWaiting" xml:space="preserve"><value>Waiting for RTPM profile</value></data>
+  <data name="RtpmResultFileWaiting" xml:space="preserve"><value>Waiting for a saved RTPM result</value></data>
+  <data name="RtpmResultFileInvalid" xml:space="preserve"><value>Check the RTPM result file</value></data>
+  <data name="RtpmResultReady" xml:space="preserve"><value>RTPM result ready</value></data>
+  <data name="RtpmResultReferenceChanged" xml:space="preserve"><value>Waiting for a result after profile change</value></data>
+  <data name="RtpmResultBusy" xml:space="preserve"><value>Waiting for RTPM file access</value></data>
+  <data name="RtpmResultPathMissing" xml:space="preserve"><value>Check the RTPM result folder</value></data>
+  <data name="Apply" xml:space="preserve"><value>Apply</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="ConfirmTitle" xml:space="preserve"><value>Apply Settings</value></data>
+  <data name="ConfirmText" xml:space="preserve"><value>Save the settings and restart DKT SECS/GEM?</value></data>
+  <data name="ValidationTitle" xml:space="preserve"><value>Invalid Settings</value></data>
+  <data name="StatePassiveMode" xml:space="preserve"><value>Passive Mode</value></data>
+  <data name="StateIpPort" xml:space="preserve"><value>HSMS IP / Port</value></data>
+  <data name="StateDeviceId" xml:space="preserve"><value>Device ID</value></data>
+  <data name="StateConnected" xml:space="preserve"><value>Connected</value></data>
+  <data name="StateEstablished" xml:space="preserve"><value>Established</value></data>
+  <data name="StateControlState" xml:space="preserve"><value>Control State</value></data>
+  <data name="StateRtpmWaiting" xml:space="preserve"><value>Waiting for RTPM result</value></data>
+  <data name="StateEquipmentConfigurationError" xml:space="preserve"><value>Check DKT equipment settings</value></data>
+  <data name="StateSecsGemRuntimeError" xml:space="preserve"><value>SECS/GEM error</value></data>
+  <data name="StateReportFailed" xml:space="preserve"><value>SECS/GEM send failed</value></data>
+  <data name="StateHostDisconnected" xml:space="preserve"><value>Waiting for SECS/GEM host</value></data>
+  <data name="StateCommunicationWaiting" xml:space="preserve"><value>Waiting for SECS/GEM communication</value></data>
+  <data name="StateControlOffline" xml:space="preserve"><value>Control state is Offline</value></data>
+  <data name="StateOffline" xml:space="preserve"><value>Offline</value></data>
+  <data name="StateLocal" xml:space="preserve"><value>Local</value></data>
+  <data name="StateRestart" xml:space="preserve"><value>Restart [SECS/GEM]</value></data>
+</root>

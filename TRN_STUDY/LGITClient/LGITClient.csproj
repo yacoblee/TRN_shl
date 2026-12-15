@@ -1,0 +1,391 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A2968F0F-FA0D-4DAA-B7F1-B049C4F4151D}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>LgitClient</RootNamespace>
+    <AssemblyName>LgitClient</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>false</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EZGemPlusCS_64, Version=1.0.8173.22286, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\EZGemPlusCS_64.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\WindowsAPICodePack-Core.1.1.1\lib\Microsoft.WindowsAPICodePack.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack.Shell, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\WindowsAPICodePack-Shell.1.1.1\lib\Microsoft.WindowsAPICodePack.Shell.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="01_Main\LocationCfg.cs" />
+    <Compile Include="04_Comm\LocalSocket\LGITClientLocalActiveSocket.cs" />
+    <Compile Include="04_Comm\SECSGEM\SV_Object\UploadRecipeParameterListSv.cs" />
+    <Compile Include="04_Comm\SECSGEM\SV_Object\LotInfoListSv.cs" />
+    <Compile Include="04_Comm\SECSGEM\SV_Object\IdleReasonInfo.cs" />
+    <Compile Include="04_Comm\SECSGEM\SV_Object\LotInfo.cs" />
+    <Compile Include="04_Comm\SECSGEM\SV_Object\OfflineInfo.cs" />
+    <Compile Include="04_Comm\SECSGEM\SV_Object\OperatorCallInfo.cs" />
+    <Compile Include="04_Comm\SECSGEM\SV_Object\PanelProcessingInfo.cs" />
+    <Compile Include="04_Comm\SECSGEM\SV_Object\SubMaterialInfo.cs" />
+    <Compile Include="05_BCR_250520\CoMSBCR\CoMSBCR.cs" />
+    <Compile Include="05_BCR_250520\CoMSBCR\CoMSBCRCfg.cs" />
+    <Compile Include="05_BCR_250520\CoMSBCR\ComsBcrSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05_BCR_250520\CoMSBCR\ComsBcrSettingDialog.Designer.cs">
+      <DependentUpon>ComsBcrSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05_BCR_250520\CoMSBCR\ComsBcrStateViewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05_BCR_250520\CoMSBCR\ComsBcrStateViewer.Designer.cs">
+      <DependentUpon>ComsBcrStateViewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05_BCR_250520\EunilBCR\EunilBCR.cs" />
+    <Compile Include="05_BCR_250520\EunilBCR\EunilBCRCfg.cs" />
+    <Compile Include="04_Comm\SECSGEM\VIDs\ceid.cs" />
+    <Compile Include="04_Comm\SECSGEM\VIDs\ecid.cs" />
+    <Compile Include="04_Comm\SECSGEM\LgitGem_timer_heartbeat.cs" />
+    <Compile Include="04_Comm\SECSGEM\LgitGem_timer_establishTimeout.cs" />
+    <Compile Include="04_Comm\SECSGEM\LgitGem_rcmd.cs" />
+    <Compile Include="04_Comm\SECSGEM\LgitGem_timer_t3Timeout.cs" />
+    <Compile Include="04_Comm\SECSGEM\LgitGem_timer_ConversationTimeout.cs" />
+    <Compile Include="04_Comm\SECSGEM\LgitGem_Ecid.cs" />
+    <Compile Include="04_Comm\SECSGEM\LgitGem_Event.cs" />
+    <Compile Include="04_Comm\SECSGEM\LgitGem_message.cs" />
+    <Compile Include="04_Comm\SECSGEM\LgitGem_ceid.cs" />
+    <Compile Include="04_Comm\SECSGEM\LgitGem_offline.cs" />
+    <Compile Include="04_Comm\SECSGEM\LgitGem_online.cs" />
+    <Compile Include="04_Comm\SECSGEM\LgitGem_SendEventReport.cs" />
+    <Compile Include="04_Comm\SECSGEM\LgitGem_SetSvValue.cs" />
+    <Compile Include="04_Comm\SECSGEM\LgitGem_Alid.cs" />
+    <Compile Include="04_Comm\SECSGEM\LgitGem_Svid.cs" />
+    <Compile Include="04_Comm\SECSGEM\VIDs\svid.cs" />
+    <Compile Include="01_Main\CtData.cs" />
+    <Compile Include="01_Main\Enums.cs" />
+    <Compile Include="01_Main\Recipe.cs" />
+    <Compile Include="03_Dialogs\IdleReasonInputForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03_Dialogs\IdleReasonInputForm.Designer.cs">
+      <DependentUpon>IdleReasonInputForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="04_Comm\SECSGEM\GemEnums.cs" />
+    <Compile Include="01_Main\Pv.cs" />
+    <Compile Include="03_Dialogs\ControlChangeRetryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03_Dialogs\ControlChangeRetryForm.Designer.cs">
+      <DependentUpon>ControlChangeRetryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03_Dialogs\ControlChangeRequestForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03_Dialogs\ControlChangeRequestForm.Designer.cs">
+      <DependentUpon>ControlChangeRequestForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03_Dialogs\LotPauseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03_Dialogs\LotPauseForm.Designer.cs">
+      <DependentUpon>LotPauseForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_Main\IMain.cs" />
+    <Compile Include="01_Main\Main_BCR_250520.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_Main\Main_byOperator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_Main\Main_byHost.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02_Pages\LotSchedulePage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02_Pages\LotSchedulePage.Designer.cs">
+      <DependentUpon>LotSchedulePage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03_Dialogs\LotAbortForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03_Dialogs\LotAbortForm.Designer.cs">
+      <DependentUpon>LotAbortForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03_Dialogs\LotDeleteForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03_Dialogs\LotDeleteForm.Designer.cs">
+      <DependentUpon>LotDeleteForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03_Dialogs\LotPqChangeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03_Dialogs\LotPqChangeForm.Designer.cs">
+      <DependentUpon>LotPqChangeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_Main\Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_Main\Main.Designer.cs">
+      <DependentUpon>Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_Main\Main_GemSocket.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_Main\Main_LocalSocket.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02_Pages\ControlPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02_Pages\ControlPage.Designer.cs">
+      <DependentUpon>ControlPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02_Pages\LogViewPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02_Pages\LogViewPage.Designer.cs">
+      <DependentUpon>LogViewPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02_Pages\ConfigurationPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="02_Pages\ConfigurationPage.Designer.cs">
+      <DependentUpon>ConfigurationPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="04_Comm\SECSGEM\LgitGem.cs" />
+    <Compile Include="01_Main\Cfg.cs" />
+    <Compile Include="05_BCR_250520\EunilBCR\EunilBcrSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05_BCR_250520\EunilBCR\EunilBcrSettingDialog.Designer.cs">
+      <DependentUpon>EunilBcrSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05_BCR_250520\EunilBCR\EunilBcrStateViewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05_BCR_250520\EunilBCR\EunilBcrStateViewer.Designer.cs">
+      <DependentUpon>EunilBcrStateViewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="05_BCR_250520\Interface\IBCR.cs" />
+    <Compile Include="Languages\Langs.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Langs.resx</DependentUpon>
+    </Compile>
+    <Compile Include="03_Dialogs\LotIDReadingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03_Dialogs\LotIDReadingForm.Designer.cs">
+      <DependentUpon>LotIDReadingForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03_Dialogs\RecipeUploadDownloadForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03_Dialogs\RecipeUploadDownloadForm.Designer.cs">
+      <DependentUpon>RecipeUploadDownloadForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03_Dialogs\UserConfirmForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03_Dialogs\UserConfirmForm.Designer.cs">
+      <DependentUpon>UserConfirmForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03_Dialogs\LotCancelForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03_Dialogs\LotCancelForm.Designer.cs">
+      <DependentUpon>LotCancelForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="03_Dialogs\TerminalMessageInputForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03_Dialogs\TerminalMessageInputForm.Designer.cs">
+      <DependentUpon>TerminalMessageInputForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03_Dialogs\TerminalMessageDisplayForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03_Dialogs\TerminalMessageDisplayForm.Designer.cs">
+      <DependentUpon>TerminalMessageDisplayForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="03_Dialogs\ControlChangeRetryForm.resx">
+      <DependentUpon>ControlChangeRetryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03_Dialogs\ControlChangeRequestForm.resx">
+      <DependentUpon>ControlChangeRequestForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03_Dialogs\LotAbortForm.resx">
+      <DependentUpon>LotAbortForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03_Dialogs\LotDeleteForm.resx">
+      <DependentUpon>LotDeleteForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03_Dialogs\LotPauseForm.resx">
+      <DependentUpon>LotPauseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03_Dialogs\LotPqChangeForm.resx">
+      <DependentUpon>LotPqChangeForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03_Dialogs\IdleReasonInputForm.resx">
+      <DependentUpon>IdleReasonInputForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02_Pages\LotSchedulePage.resx">
+      <DependentUpon>LotSchedulePage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_Main\Main.resx">
+      <DependentUpon>Main.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02_Pages\ControlPage.resx">
+      <DependentUpon>ControlPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02_Pages\LogViewPage.resx">
+      <DependentUpon>LogViewPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02_Pages\ConfigurationPage.resx">
+      <DependentUpon>ConfigurationPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05_BCR_250520\CoMSBCR\ComsBcrSettingDialog.resx">
+      <DependentUpon>ComsBcrSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05_BCR_250520\CoMSBCR\ComsBcrStateViewer.resx">
+      <DependentUpon>ComsBcrStateViewer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05_BCR_250520\EunilBCR\EunilBcrSettingDialog.resx">
+      <DependentUpon>EunilBcrSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05_BCR_250520\EunilBCR\EunilBcrStateViewer.resx">
+      <DependentUpon>EunilBcrStateViewer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Languages\Langs.ko-KR.resx" />
+    <EmbeddedResource Include="Languages\Langs.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Langs.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03_Dialogs\LotIDReadingForm.resx">
+      <DependentUpon>LotIDReadingForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03_Dialogs\RecipeUploadDownloadForm.resx">
+      <DependentUpon>RecipeUploadDownloadForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03_Dialogs\UserConfirmForm.resx">
+      <DependentUpon>UserConfirmForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03_Dialogs\LotCancelForm.resx">
+      <DependentUpon>LotCancelForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="03_Dialogs\TerminalMessageInputForm.resx">
+      <DependentUpon>TerminalMessageInputForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03_Dialogs\TerminalMessageDisplayForm.resx">
+      <DependentUpon>TerminalMessageDisplayForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\lib\PLC\MitsubishiPLC\MitsubishiPLC.csproj">
+      <Project>{09a3589b-98d2-4893-b04e-3abf3fcf0ddb}</Project>
+      <Name>MitsubishiPLC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\ScannerKeyence\KeyenceCommandEthernet.csproj">
+      <Project>{26c4cfb5-5a33-446c-9511-1c802f01fa1b}</Project>
+      <Name>KeyenceCommandEthernet</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\TsmReference\TsmReference.csproj">
+      <Project>{e5b220a9-5147-4f19-ad4a-d40ef04dbc59}</Project>
+      <Name>TsmReference</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\TSM_TCP\TsmTCP.csproj">
+      <Project>{3044de0c-83cc-4af2-abfa-2f3a9092d3c1}</Project>
+      <Name>TsmTCP</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\GEM2\GEM2.csproj">
+      <Project>{ebef630e-3f69-43a5-b582-fce0e7b921bd}</Project>
+      <Name>GEM2</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="TSMIcon.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+</Project>

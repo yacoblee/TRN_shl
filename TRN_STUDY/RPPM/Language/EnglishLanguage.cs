@@ -1,0 +1,91 @@
+﻿//using System;
+//using System.Collections.Generic;
+//using System.Linq;
+//using System.Text;
+
+//namespace RPPM.Language {
+//  class EnglishLanguage : LocalLanguage {
+//    public EnglishLanguage() : base() {
+//   }
+
+//    public static string[] getStrings() {
+//      return new string[] {
+//        "SETTING",
+//        "RUN PROFILE",
+//        "VIEW PROFILE",
+//        "EXIT",
+//        "1st Running",
+//        "2nd Running",
+//        "1st FAILED",
+//        "2nd FAILED",
+//        "O2 PLC Port",
+//        "O2 Profiler Port",
+//        "O2 PPM Backup Time (sec)",
+//        "C/V Length(mm)",
+//        "FTP Host IP",
+//        "Port",
+//        "User",
+//        "Password",
+//        "Equipment",
+//        "Not Save RF Temp",
+//        "Not Back Up All",
+//        "TC Data Save",
+//        "FTP Cycle",
+//        "Use Warning Limits",
+//        "Language",
+//        "O2 Sensor NO",
+//        "O2 Sensor FRQ",
+//        "O2 Data Read Time",
+//        "O2 Data Read End Time",
+//        "PCB Sensor NO",
+//        "Pcb Count Sensor & O2 Sensor",
+//        "O2 Sensor & O2 Sensor",
+//        "First O2 Sensor & First Zone",
+//        "Zone Size",
+//        "All Apply",
+//        "Distance (mm)",
+//        "Temperature(℃)",
+//        "Table Zone Name",
+//        "MMI Zone Name",
+//        "MMI Temp(℃)",
+//        "AutoRot",
+//        "Zone Distance",
+//        "SAVE",
+//        "Setting",
+//        "FTP",
+//        "O2 Sensor Setting",
+//        "O2 Sensor Distance",
+//        "Information (Zone)",
+//        "Max PPM",
+//        "Min PPM",
+//        "Right To Left",
+//        "O2 PLC Communication",
+//        "MMI Communication",
+//        "Internal Temperature",
+//        "Channel",
+//        "cm/min",
+//        "ppm",
+//        "Actual PPM",
+//        "Sensor",
+//        "Cycle",
+//        "Time(s)",
+//        "Apply Filter",
+//        "Print Graph",
+//        "Print Screen",
+//        "Insta.",
+//        "Total",
+//        "Zone, Current Temp",
+//        "Open Data File",
+//        "OK",
+//        "APPLY",
+//        "YES",
+//        "NO",
+//        "CANCEL",
+//        "CLOSE",
+//        "Program is working! Do you want to end work?",
+//        "INI File is Invalid!",
+//        "INI File version does not match."
+//      };
+//    }
+//  }
+//}

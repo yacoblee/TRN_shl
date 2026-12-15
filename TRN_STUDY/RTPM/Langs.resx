@@ -1,0 +1,688 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+		Microsoft ResX Schema
+
+		Version 1.3
+
+		The primary goals of this format is to allow a simple XML format 
+		that is mostly human readable. The generation and parsing of the 
+		various data types are done through the TypeConverter classes 
+		associated with the data types.
+
+		Example:
+
+		... ado.net/XML headers & schema ...
+		<resheader name="resmimetype">text/microsoft-resx</resheader>
+		<resheader name="version">1.3</resheader>
+		<resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+		<resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+		<data name="Name1">this is my long string</data>
+		<data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+		<data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+			[base64 mime encoded serialized .NET Framework object]
+		</data>
+		<data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+			[base64 mime encoded string representing a byte array form of the .NET Framework object]
+		</data>
+
+		There are any number of "resheader" rows that contain simple 
+		name/value pairs.
+
+		Each data row contains a name, and value. The row also contains a 
+		type or mimetype. Type corresponds to a .NET class that support 
+		text/value conversion through the TypeConverter architecture. 
+		Classes that don't support this are serialized and stored with the 
+		mimetype set.
+
+		The mimetype is used for serialized objects, and tells the 
+		ResXResourceReader how to depersist the object. This is currently not 
+		extensible. For a given mimetype the value must be set accordingly:
+
+		Note - application/x-microsoft.net.object.binary.base64 is the format 
+		that the ResXResourceWriter will generate, however the reader can 
+		read any of the formats listed below.
+
+		mimetype: application/x-microsoft.net.object.binary.base64
+		value   : The object must be serialized with 
+			: System.Serialization.Formatters.Binary.BinaryFormatter
+			: and then encoded with base64 encoding.
+
+		mimetype: application/x-microsoft.net.object.soap.base64
+		value   : The object must be serialized with 
+			: System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+			: and then encoded with base64 encoding.
+
+		mimetype: application/x-microsoft.net.object.bytearray.base64
+		value   : The object must be serialized into a byte array 
+			: using a System.ComponentModel.TypeConverter
+			: and then encoded with base64 encoding.
+	-->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MAIN_TAB_PAGE_SETTING" xml:space="preserve">
+    <value>SETTING</value>
+  </data>
+  <data name="MAIN_TAB_PAGE_RECIPE" xml:space="preserve">
+    <value>RECIPE</value>
+  </data>
+  <data name="MAIN_TAB_PAGE_HWSTATUS" xml:space="preserve">
+    <value>HW STATUS</value>
+  </data>
+  <data name="MAIN_TAB_PAGE_RUN_PROFILE" xml:space="preserve">
+    <value>RUN PROFILE</value>
+  </data>
+  <data name="MAIN_TAB_PAGE_VIEW_PROFILE" xml:space="preserve">
+    <value>VIEW PROFILE</value>
+  </data>
+  <data name="MAIN_TAB_PAGE_EXIT" xml:space="preserve">
+    <value>EXIT</value>
+  </data>
+  <data name="MAIN_LABEL_1ST_OK" xml:space="preserve">
+    <value>1st OK</value>
+  </data>
+  <data name="MAIN_LABEL_2ND_OK" xml:space="preserve">
+    <value>2nd OK</value>
+  </data>
+  <data name="MAIN_LABEL_1ST_FAILED" xml:space="preserve">
+    <value>1st FAILED</value>
+  </data>
+  <data name="MAIN_LABEL_2ND_FAILED" xml:space="preserve">
+    <value>2nd FAILED</value>
+  </data>
+  <data name="SETTING_TEMP_CONTROLLER_PORT" xml:space="preserve">
+    <value>Temp Controller Port</value>
+  </data>
+  <data name="SETTING_PROFILER_MODEL" xml:space="preserve">
+    <value>Profiler Model</value>
+  </data>
+  <data name="SETTING_START_END_TEMP" xml:space="preserve">
+    <value>Start / End Temp</value>
+  </data>
+  <data name="SETTING_SAMPLING_TIME" xml:space="preserve">
+    <value>Sampling Time</value>
+  </data>
+  <data name="SETTING_PCB_SIZE" xml:space="preserve">
+    <value>PCB Size (mm)</value>
+  </data>
+  <data name="SETTING_CV_LENGTH" xml:space="preserve">
+    <value>C/V Length(mm)</value>
+  </data>
+  <data name="SETTING_FTP_HOST_IP" xml:space="preserve">
+    <value>FTP Host IP</value>
+  </data>
+  <data name="SETTING_FTP_PORT" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="SETTING_FTP_USER" xml:space="preserve">
+    <value>User</value>
+  </data>
+  <data name="SETTING_DATA_SAVE_TIME" xml:space="preserve">
+    <value>Data Save Time (sec)</value>
+  </data>
+  <data name="SETTING_FTP_PASSWORD" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="SETTING_FTP_EQUIPMENT" xml:space="preserve">
+    <value>Equipment</value>
+  </data>
+  <data name="SETTING_FTP_NOT_SAVE_RF_TEMP" xml:space="preserve">
+    <value>Not Save RF Temp</value>
+  </data>
+  <data name="SETTING_FTP_NOT_BACK_UP_ALL" xml:space="preserve">
+    <value>Not Back Up All</value>
+  </data>
+  <data name="SETTING_FTP_TC_DATA_SAVE" xml:space="preserve">
+    <value>TC Data Save</value>
+  </data>
+  <data name="SETTING_FTP_SAVE_CYCLE" xml:space="preserve">
+    <value>FTP Cycle</value>
+  </data>
+  <data name="SETTING_USE_WARNING_LIMITS" xml:space="preserve">
+    <value>Use Warning Limits</value>
+  </data>
+  <data name="SETTING_LANGUAGE" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="SETTING_RECIPE_SAVE_SUBFOLDER" xml:space="preserve">
+    <value>Recipe Save Subfolder</value>
+  </data>
+  <data name="SETTING_TC_CHANNEL_NO" xml:space="preserve">
+    <value>TC Channel NO</value>
+  </data>
+  <data name="SETTING_TEMPERATURE_CON_NO" xml:space="preserve">
+    <value>Temperature Con NO</value>
+  </data>
+  <data name="SETTING_FIRST_TEMPERATURE_CON_ADDR" xml:space="preserve">
+    <value>First Temperature Con Addr</value>
+  </data>
+  <data name="SETTING_PCB_SENSOR_NO" xml:space="preserve">
+    <value>PCB Sensor NO</value>
+  </data>
+  <data name="SETTING_FILTERING_COUNT" xml:space="preserve">
+    <value>Filtering Count</value>
+  </data>
+  <data name="SETTING_USE_SPEC_OUT_CAPTURE" xml:space="preserve">
+    <value>Use Spec Out Capture</value>
+  </data>
+  <data name="SETTING_SENSOR_AND_1ST_TC_DISTANCE" xml:space="preserve">
+    <value>Distance sensor PCB from the 1st TC</value>
+  </data>
+  <data name="SETTING_TC_AND_TC_DISTANCE" xml:space="preserve">
+    <value>The distance between the TC and TC</value>
+  </data>
+  <data name="SETTING_1ST_TC_AND_1ST_ZONE_DISTANCE" xml:space="preserve">
+    <value>1st TC-1st Zone Distance</value>
+  </data>
+  <data name="SETTING_ZONE_SIZE" xml:space="preserve">
+    <value>Zone Size</value>
+  </data>
+  <data name="SETTING_ALL_APPLY" xml:space="preserve">
+    <value>All Apply</value>
+  </data>
+  <data name="SETTING_UNIT_DISTANCE" xml:space="preserve">
+    <value>Distance (mm)</value>
+  </data>
+  <data name="SETTING_UNIT_TEMPERATURE" xml:space="preserve">
+    <value>Temperature(℃)</value>
+  </data>
+  <data name="SETTING_UNIT_CVS" xml:space="preserve">
+    <value>C/V Speed Unit</value>
+  </data>
+  <data name="SETTING_TYPE" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="SETTING_MMI_TEMPERATURE" xml:space="preserve">
+    <value>MMI Temp</value>
+  </data>
+  <data name="SETTING_DISTANCE" xml:space="preserve">
+    <value>Zone Distance</value>
+  </data>
+  <data name="SETTING_SAVE" xml:space="preserve">
+    <value>SAVE</value>
+  </data>
+  <data name="SETTING_GROUP_SETTING" xml:space="preserve">
+    <value>Setting</value>
+  </data>
+  <data name="SETTING_GROUP_FTP" xml:space="preserve">
+    <value>FTP</value>
+  </data>
+  <data name="SETTING_GROUP_TC_COUNT" xml:space="preserve">
+    <value>TC Count</value>
+  </data>
+  <data name="SETTING_GROUP_TC_DISTANCE" xml:space="preserve">
+    <value>TC Distance</value>
+  </data>
+  <data name="SETTING_GROUP_ZONE_SIZE_AND_DISTANCE" xml:space="preserve">
+    <value>Information (Zone)</value>
+  </data>
+  <data name="SETTING_AUTO_VIEW" xml:space="preserve">
+    <value>Auto View</value>
+  </data>
+  <data name="RECIPE_CV_SPEED" xml:space="preserve">
+    <value>C/V Speed</value>
+  </data>
+  <data name="RECIPE_CV_LIMIT" xml:space="preserve">
+    <value>C/V Limit +/-</value>
+  </data>
+  <data name="RECIPE_SOAK_RISING_TEMP" xml:space="preserve">
+    <value>Soak Rising Temp</value>
+  </data>
+  <data name="RECIPE_SOAK_RISING_TIME" xml:space="preserve">
+    <value>Soak Rising Time</value>
+  </data>
+  <data name="RECIPE_SOAK_TEMP" xml:space="preserve">
+    <value>Soak Temp</value>
+  </data>
+  <data name="RECIPE_SOAK_TIME" xml:space="preserve">
+    <value>Soak Time</value>
+  </data>
+  <data name="RECIPE_RAMP_UP_TEMP" xml:space="preserve">
+    <value>Ramp Up Temp</value>
+  </data>
+  <data name="RECIPE_RAMP_UP_TIME" xml:space="preserve">
+    <value>Ramp Up Time</value>
+  </data>
+  <data name="RECIPE_REFLOW_TEMP" xml:space="preserve">
+    <value>Reflow Temp</value>
+  </data>
+  <data name="RECIPE_REFLOW_TIME" xml:space="preserve">
+    <value>Reflow Time</value>
+  </data>
+  <data name="RECIPE_MAX_TEMP" xml:space="preserve">
+    <value>Max Temp</value>
+  </data>
+  <data name="RECIPE_COOL_DOWN_TEMP" xml:space="preserve">
+    <value>Cool Down Temp</value>
+  </data>
+  <data name="RECIPE_COOL_DOWN_TIME" xml:space="preserve">
+    <value>Cool Down Time</value>
+  </data>
+  <data name="RECIPE_UNIT_TEMP" xml:space="preserve">
+    <value>℃</value>
+  </data>
+  <data name="RECIPE_UNIT_TEMP_PER_SEC" xml:space="preserve">
+    <value>℃/s</value>
+  </data>
+  <data name="RECIPE_UNIT_SEC" xml:space="preserve">
+    <value>sec</value>
+  </data>
+  <data name="RECIPE_WARNING_LIMIT" xml:space="preserve">
+    <value>Warning Limit</value>
+  </data>
+  <data name="RECIPE_1ST_WARNING" xml:space="preserve">
+    <value>1st Warning +/-</value>
+  </data>
+  <data name="RECIPE_2ND_WARNING" xml:space="preserve">
+    <value>2nd Warning +/-</value>
+  </data>
+  <data name="RECIPE_DEFAULT_NAME" xml:space="preserve">
+    <value>Dafault Name</value>
+  </data>
+  <data name="RECIPE_MAX_SLOPE_IN_RANGE" xml:space="preserve">
+    <value>Use Max Slope In Range</value>
+  </data>
+  <data name="RECIPE_LIMIT" xml:space="preserve">
+    <value>Limit</value>
+  </data>
+  <data name="RECIPE_USE_TO_REFLOW_TEMP" xml:space="preserve">
+    <value>Use to Reflow Temp</value>
+  </data>
+  <data name="HW_STATUS_CV_SPEED" xml:space="preserve">
+    <value>C/V Speed</value>
+  </data>
+  <data name="HW_STATUS_O2" xml:space="preserve">
+    <value>O2</value>
+  </data>
+  <data name="HW_STATUS_PCB" xml:space="preserve">
+    <value>PCB</value>
+  </data>
+  <data name="HW_STATUS_TEMP_CONTROLLER_COMMUNICATION_1" xml:space="preserve">
+    <value>Temp controller 1 communication</value>
+  </data>
+  <data name="HW_STATUS_TEMP_CONTROLLER_COMMUNICATION_2" xml:space="preserve">
+    <value>Temp controller 2 communication</value>
+  </data>
+  <data name="HW_STATUS_REFLOW_CONTROLLER_COMMUNICATION" xml:space="preserve">
+    <value>Reflow controller Communication</value>
+  </data>
+  <data name="HW_STATUS_INTERNAL_TEMPERATURE" xml:space="preserve">
+    <value>Internal Temperature</value>
+  </data>
+  <data name="HW_STATUS_LIST_VIEW_CHANNER" xml:space="preserve">
+    <value>Channel</value>
+  </data>
+  <data name="HW_STATUS_CV_SPEED_UNIT" xml:space="preserve">
+    <value>cm/min</value>
+  </data>
+  <data name="HW_STATUS_PPM_UNIT" xml:space="preserve">
+    <value>ppm</value>
+  </data>
+  <data name="RUN_PROFILE_OPEN_AND_SAVE" xml:space="preserve">
+    <value>Open &amp;&amp; Save</value>
+  </data>
+  <data name="RUN_PROFILE_CV_SPEED" xml:space="preserve">
+    <value>MMI C/V Speed</value>
+  </data>
+  <data name="RUN_PROFILE_CV_SPEED_UNIT" xml:space="preserve">
+    <value>cm/min</value>
+  </data>
+  <data name="RUN_PROFILE_CV_SPEED_WARNING" xml:space="preserve">
+    <value>C/V SPD Warning</value>
+  </data>
+  <data name="RUN_PROFILE_CV_SPEED_OK" xml:space="preserve">
+    <value>C/V SPD OK</value>
+  </data>
+  <data name="RUN_PROFILE_O2" xml:space="preserve">
+    <value>O2</value>
+  </data>
+  <data name="RUN_PROFILE_O2_UNIT" xml:space="preserve">
+    <value>ppm</value>
+  </data>
+  <data name="RUN_PROFILE_VIEW_ZONE_TEMPS" xml:space="preserve">
+    <value>Zone Temps</value>
+  </data>
+  <data name="RUN_PROFILE_SENSOR_TEMP_VIEW" xml:space="preserve">
+    <value>Rtpms Sensor Temp View</value>
+  </data>
+  <data name="RUN_PROFILE_AUTO_CHANGE" xml:space="preserve">
+    <value>Sync[MMI]</value>
+  </data>
+  <data name="RUN_PROFILE_PROFILER_OPEN" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="RUN_PROFILE_PROFILER_START" xml:space="preserve">
+    <value>Profiler START</value>
+  </data>
+  <data name="RUN_PROFILE_PROFILER_STOP" xml:space="preserve">
+    <value>Profiler STOP</value>
+  </data>
+  <data name="RUN_PROFILE_CALIBRATION" xml:space="preserve">
+    <value>Sensor Temp. Compensation of Base</value>
+  </data>
+  <data name="RUN_PROFILE_PROFILE_SENSOR" xml:space="preserve">
+    <value>Base Profile Sensor Temp. View</value>
+  </data>
+  <data name="RUN_PROFILE_PRINT_GRAPH" xml:space="preserve">
+    <value>Print Graph</value>
+  </data>
+  <data name="RUN_PROFILE_PRINT_SCREEN" xml:space="preserve">
+    <value>Print Screen</value>
+  </data>
+  <data name="RUN_PROFILE_SOAK_RISING_TIME" xml:space="preserve">
+    <value>Soak Rising Time</value>
+  </data>
+  <data name="RUN_PROFILE_SOAK_TIME" xml:space="preserve">
+    <value>Soak Time</value>
+  </data>
+  <data name="RUN_PROFILE_RAMP_UP_TIME" xml:space="preserve">
+    <value>Ramp up Time</value>
+  </data>
+  <data name="RUN_PROFILE_REFLOW_TIME" xml:space="preserve">
+    <value>Reflow Time</value>
+  </data>
+  <data name="RUN_PROFILE_MAX_TEMP" xml:space="preserve">
+    <value>Max Temp</value>
+  </data>
+  <data name="RUN_PROFILE_COOL_DOWN_TIME" xml:space="preserve">
+    <value>Cool Down Time</value>
+  </data>
+  <data name="RUN_PROFILE_PROFILER_MEASURE_DATA" xml:space="preserve">
+    <value>Profiler Measure Data</value>
+  </data>
+  <data name="RUN_PROFILE_RTPMS_CALIBRATION_DATA" xml:space="preserve">
+    <value>RTPM Calibration Data</value>
+  </data>
+  <data name="RUN_PROFILE_FILE_NAME" xml:space="preserve">
+    <value>File Name</value>
+  </data>
+  <data name="RUN_PROFILE_SHOW_OPTION" xml:space="preserve">
+    <value>Show Options</value>
+  </data>
+  <data name="RUN_PROFILE_HIDE_OPTION" xml:space="preserve">
+    <value>Hide Options</value>
+  </data>
+  <data name="VIEW_PROFILE_OPEN_PROFILE_FILE" xml:space="preserve">
+    <value>Open Profile Data</value>
+  </data>
+  <data name="SPC_ADD" xml:space="preserve">
+    <value>ADD</value>
+  </data>
+  <data name="SPC_DELETE" xml:space="preserve">
+    <value>DELETE</value>
+  </data>
+  <data name="VIEW_PROFILE_OPEN_DATA_FILE" xml:space="preserve">
+    <value>Open Result Data</value>
+  </data>
+  <data name="VIEW_PROFILE_LIST_VIEW_CHANNEL" xml:space="preserve">
+    <value>Channel</value>
+  </data>
+  <data name="VIEW_PROFILE_LIST_SOAK_RISING_TIME" xml:space="preserve">
+    <value>Soak Rising Time</value>
+  </data>
+  <data name="VIEW_PROFILE_LIST_SOAK_TIME" xml:space="preserve">
+    <value>Soak time</value>
+  </data>
+  <data name="VIEW_PROFILE_LIST_RAMP_UP_TIME" xml:space="preserve">
+    <value>Ramp up Time</value>
+  </data>
+  <data name="VIEW_PROFILE_LIST_REFLOW_TIME" xml:space="preserve">
+    <value>Reflow Time</value>
+  </data>
+  <data name="VIEW_PROFILE_LIST_MAX_TEMP" xml:space="preserve">
+    <value>Max Temp</value>
+  </data>
+  <data name="VIEW_PROFILE_LIST_COOL_DOWN_TIME" xml:space="preserve">
+    <value>Cool Down Time</value>
+  </data>
+  <data name="VIEW_PROFILE_OPEN_TC_DATA_FILE" xml:space="preserve">
+    <value>Open TC Data</value>
+  </data>
+  <data name="BUTTON_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BUTTON_APPLY" xml:space="preserve">
+    <value>APPLY</value>
+  </data>
+  <data name="BUTTON_YES" xml:space="preserve">
+    <value>YES</value>
+  </data>
+  <data name="BUTTON_NO" xml:space="preserve">
+    <value>NO</value>
+  </data>
+  <data name="BUTTON_CANCEL" xml:space="preserve">
+    <value>CANCEL</value>
+  </data>
+  <data name="BUTTON_CLOSE" xml:space="preserve">
+    <value>CLOSE</value>
+  </data>
+  <data name="RUN_PROFILE_EXCEL_OVEN_NAME" xml:space="preserve">
+    <value>Oven Name</value>
+  </data>
+  <data name="RUN_PROFILE_EXCEL_PRODUCT_NAME" xml:space="preserve">
+    <value>Product Name</value>
+  </data>
+  <data name="RUN_PROFILE_EXCEL_PERSON_IN_CHARGE" xml:space="preserve">
+    <value>Person in charge</value>
+  </data>
+  <data name="RUN_PROFILE_EXCEL_REVIEWER" xml:space="preserve">
+    <value>Reviewer</value>
+  </data>
+  <data name="RUN_PROFILE_EXCEL_APPROVE1" xml:space="preserve">
+    <value>Approve1</value>
+  </data>
+  <data name="RUN_PROFILE_EXCEL_APPROVE2" xml:space="preserve">
+    <value>Approve2</value>
+  </data>
+  <data name="RUN_PROFILE_EXCEL_APPROVE3" xml:space="preserve">
+    <value>Approve3</value>
+  </data>
+  <data name="RUN_PROFILE_EXCEL_ENGINEER" xml:space="preserve">
+    <value>Engineer Name</value>
+  </data>
+  <data name="CALIBRATATION_EDIT_VIEW" xml:space="preserve">
+    <value>VIEW</value>
+  </data>
+  <data name="CALIBRATATION_EDIT_MOVE" xml:space="preserve">
+    <value>MOVE</value>
+  </data>
+  <data name="CALIBRATATION_EDIT_RECIPE_NAME" xml:space="preserve">
+    <value>RecipeName</value>
+  </data>
+  <data name="CALIBRATATION_EDIT_SAVE_DIRECTORY" xml:space="preserve">
+    <value>Save Directory</value>
+  </data>
+  <data name="CALIBRATATION_EDIT_RETURN" xml:space="preserve">
+    <value>Return</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_NAME" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_COLOR" xml:space="preserve">
+    <value>Color</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_FRONT_REAR_SENSOR_VIEW" xml:space="preserve">
+    <value>Front Rear Sensor View</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_RECIPE_RANGE_VIEW" xml:space="preserve">
+    <value>Recipe Range View</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_ZONE" xml:space="preserve">
+    <value>Zone</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_ZONE_TEMP" xml:space="preserve">
+    <value>Zone Temp</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_ZONE_GRID" xml:space="preserve">
+    <value>Zone Grid</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_RTPM_SENSOR" xml:space="preserve">
+    <value>RTPM Sensor</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_RTPM_TEMP" xml:space="preserve">
+    <value>RTPM Temp</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_STANDARD_SENSOR" xml:space="preserve">
+    <value>Standard Sensor</value>
+  </data>
+  <data name="RUN_PROFILE_GENERAL_STANDARD_TEMP" xml:space="preserve">
+    <value>Standard Temp</value>
+  </data>
+  <data name="RUN_PROFILE_SENSOR" xml:space="preserve">
+    <value>Sensor</value>
+  </data>
+  <data name="RUN_PROFILE_SENSOR_OLD" xml:space="preserve">
+    <value>Old</value>
+  </data>
+  <data name="RUN_PROFILE_SENSOR_CURRENT" xml:space="preserve">
+    <value>Current</value>
+  </data>
+  <data name="RUN_PROFILE_SENSOR_DIFF" xml:space="preserve">
+    <value>Diff</value>
+  </data>
+  <data name="RUN_PROFILE_IN_OUT_TEMP" xml:space="preserve">
+    <value>InOut Temp.</value>
+  </data>
+  <data name="RUN_PROFILE_IN_OUT_TEMP_FRONT" xml:space="preserve">
+    <value>Fornt(In)</value>
+  </data>
+  <data name="RUN_PROFILE_IN_OUT_TEMP_REAR" xml:space="preserve">
+    <value>Rear(Out)</value>
+  </data>
+  <data name="RUN_PROFILE_SPEC_OVER_RANGE" xml:space="preserve">
+    <value>OverRange</value>
+  </data>
+  <data name="HW_STATUS_TSM_REAL_TEMPERATURE" xml:space="preserve">
+    <value>TSM_Real Temperature ºC</value>
+  </data>
+  <data name="RECIPE_RANGE" xml:space="preserve">
+    <value>Range 50 ~ 150%</value>
+  </data>
+  <data name="USE_1_CHANNEL" xml:space="preserve">
+    <value>Use 1 Channel</value>
+  </data>
+  <data name="TSM_REAL_PROFILE_SENSOR_COUNT" xml:space="preserve">
+    <value>TSM_Real Profile Sensor Count</value>
+  </data>
+  <data name="MESSAGE_CANT_FIND_JOB_FILE" xml:space="preserve">
+    <value>Can't Find Job File.</value>
+  </data>
+  <data name="MESSAGE_MACHINE_IS_WORKING_DO_YOU_WANT_TO_END_WORK" xml:space="preserve">
+    <value>Machine is working! Do you want to end work?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_SAVE_THE_CURRENT_TEMPERATURE_OF_PROFILER" xml:space="preserve">
+    <value>You want to apply the current Rtpms sensor temperature sensor temperature standards Rtpms?</value>
+  </data>
+  <data name="MESSAGE_THIS_FILE_IS_NOT_ONE_PLEASE_SET_IT_MANUALLY" xml:space="preserve">
+    <value>This file is not one. Please set it Manually.</value>
+  </data>
+  <data name="MESSAGE_CAN_NOT_FINE_THE_FILE_IN_PATH" xml:space="preserve">
+    <value>Cannot find the file in the path</value>
+  </data>
+  <data name="MESSAGE_THERE_IS_SAME_FILE_NAME" xml:space="preserve">
+    <value>There is same file name.</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_TO_OVERWRITE_IT" xml:space="preserve">
+    <value>Do you want to overwrite it?</value>
+  </data>
+  <data name="MESSAGE_INI_FILE_IS_INVALID" xml:space="preserve">
+    <value>INI File is Invalid!</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_RETURN" xml:space="preserve">
+    <value>Do you want return?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_CALIBRATIONS_APPLY" xml:space="preserve">
+    <value>Do you want calibration apply?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_CANCEL" xml:space="preserve">
+    <value>Do you want cancel?</value>
+  </data>
+  <data name="MESSAGE_DO_YOU_WANT_SPC_DATA_DELETE" xml:space="preserve">
+    <value>Do you want delete SPC DATA?</value>
+  </data>
+  <data name="MESSAGE_MAX_DISTANCE_500MM" xml:space="preserve">
+    <value>Max Distance 500mm</value>
+  </data>
+  <data name="MESSAGE_INI_FILE_VERSION_DOES_NOT_MATCH" xml:space="preserve">
+    <value>INI File version does not match.</value>
+  </data>
+  <data name="RUN_PROFILE_ROUND_1_DIGIT" xml:space="preserve">
+    <value>Round off to the second decimal</value>
+  </data>
+  <data name="SET_VIEW_DATA_LOG_ENABLED" xml:space="preserve">
+    <value>Use View Data Log</value>
+  </data>
+  <data name="PROFILE_BOARD_VIEW_NUM" xml:space="preserve">
+    <value>Board View No.</value>
+  </data>
+  <data name="SETTING_RightToLeft" xml:space="preserve">
+    <value>Right To Left</value>
+  </data>
+  <data name="SETTING_ViewDataLogEnabled" xml:space="preserve">
+    <value>Use View Data Log</value>
+  </data>
+  <data name="SETTING_DataLogSavePath" xml:space="preserve">
+    <value>Save Path of Data</value>
+  </data>
+  <data name="SETTING_AnalysisType" xml:space="preserve">
+    <value>Analysis Type</value>
+  </data>
+  <data name="SETTING_Company" xml:space="preserve">
+    <value>Company</value>
+  </data>
+  <data name="SETTING_UseSECSGEM" xml:space="preserve">
+    <value>Use SECS/GEM</value>
+  </data>
+  <data name="TsmRealProfileSensor" xml:space="preserve">
+    <value>TSM Real Temperature (℃)</value>
+  </data>
+  <data name="DisplayTo2ndDecimalPlaces" xml:space="preserve">
+    <value>Display to 1st decimal places</value>
+  </data>
+  <data name="WouldYouLikeToContinue" xml:space="preserve">
+    <value>Would you like to continue?</value>
+  </data>
+  <data name="msg001" xml:space="preserve">
+    <value>Cooling slope range is invalid. Please re-enter.</value>
+  </data>
+</root>

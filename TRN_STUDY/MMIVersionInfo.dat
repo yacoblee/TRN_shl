@@ -1,0 +1,171 @@
+[7.33.42] #261208 jdh
+ - [INFAC ELECS MES] Fixed a bug that sent the PPM value as the SV.
+
+[7.33.41] #261130 jdh
+ - Updated the “[X1615] Cooling Fan Overheat Indicator Error” alarm name.
+ #261130 lkb
+  - Fixed PCB presence status and count reset issues after applying system settings.
+  
+[7.33.40] #261126 lkb
+ - Modified the SamHyun Barcode Logic
+ - Added Scanner Timeout Setting
+ - Increased Maximum Barcode Length from 30 to 60
+ - Added Detailed Barcode Scan Logs
+ 
+[7.33.39] #261120 jdh
+ - Updated the alarm message text (Cover Lever Limit Sensor Alarm).
+ - Updated the alarm message text (Cover Cylinder Pressure Alarm).
+ 
+[7.33.38] #261119 jdh
+ - Updated the DKT code.
+ 
+[7.33.37] #261117 jdh
+ - Updated the alarm logic to suppress RTPM, RPPM, and RTSM disconnection alarms in Auto Stop and Stop states.
+
+[7.33.36] #261112 lkb
+ - Added automatic oil lubrication functionality as a general equipment option.
+ - Added conveyor running status check before automatic lubrication.
+ - Maintained the existing manual lubrication dialog when automatic lubrication is disabled or the conveyor is stopped.
+ - Added oil lubrication output monitoring (D6004.05) with start/end notices and logging.
+
+[7.33.35] #261107 jdh
+ - Add Alarm5
+
+[7.33.34] #261021 lkb
+ - Added N2 Balance functionality for TRN equipment.
+ - Moved PCB counter reset (D32) write commands after D39/D40 to reduce potential PLC read/write response conflicts during recipe changes. #261028 lkb
+
+[7.33.33] #261014 lkb
+ - Added NAMUGA Vina MES integration.
+ - Added barcode scanner integration and lane-based barcode handling for NAMUGA Vina.
+ - Added REFLOW_IN / REFLOW_OUT communication and MES response handling.
+ - Added NAMUGA Vina MES and barcode scanner alarm handling.
+
+[7.33.32] #261002 jdh,lkb
+ - Update HanYangSemiConductor MES
+
+[7.33.31] #260930 jdh
+ - Changed PLC communication alarms to display on a single line.
+ - Added MES integration for Dong-A Electric Parts.
+
+[7.33.30] #260909 lkb
+ - Added a feature to check detailed alarm information.
+ - Added a Poongsan customer option for product input interlock based on the oxygen concentration threshold.
+
+[7.33.29] #260821 jdh
+ - Fixed a bug that allowed recipe selection when LG Innotek Gwangju RMS was set to Level 4.
+
+[7.33.28] #260731 ssy
+ - Improved SK hynix Icheon Request05 handling to prevent overlapping lane cycles.
+ - Prevented delayed barcode and X-GEM responses from granting SMEMA permission after PCB input.
+ - Preserved the existing PassWhenOffline behavior and Request05 timeout setting.
+
+[7.33.27] #260727 jdh
+ - Added alarms when RTSM, RTPM, or RPPM communication is disconnected.
+
+[7.33.26] #260721 lkb
+ - Added SamHyun customer option under the STD_TSM option.
+ - Changed SamHyun log storage from the existing PV log file to a separate SamHyun folder.
+ - Added Eunil equipment conveyor width RS232C communication feature.
+ - Added Eunil communication setting UI and automatic COM port reconnection.
+ - Added OK response monitoring, automatic retry, and communication failure message.
+
+[7.33.25] #260721 jdh
+ - Modify MES XML Saving Function for Iljin Electronics
+ 
+[7.33.24] #260710 ssy
+ - TATA SECS/GEM time acknowledgement and equipment-state reporting stabilized
+
+[7.33.23] #260710 ssy
+ - TATA 섹젬 안정화 버전
+
+[7.33.22] #260630 ssy
+ - Add TATA Option
+
+[7.33.21] #260624 ssy
+ - Fixed SK hynix Icheon delayed Dummy PCB response handling.
+ - Improved Request05 timeout retry to keep the original lane blocked during retry.
+ - Added empty barcode NG handling and stale PCB confirm/barcode data reset before a new barcode request.
+ - Added lane/channel validation to prevent invalid index access.
+ - Prevented PCB insertion permission from remaining open after barcode NG/error path.
+
+[7.33.20] #260602 jdh
+ - Add Sleep Mode Enabled Feature.
+
+[7.33.19] #260601 jdh
+ - Modify the temperature stabilization timeout feature.
+ 
+[7.33.18] #260522 ssy
+ - Added Moving PSA integration option for Reflow auto-run.
+ - Added Moving PSA connection settings for TCP bridge and direct COM communication.
+ - Added Moving PSA timing settings: Swing, Vent, Vent Delay, EQ, and Swing Delay.
+ - Added manual Vent Time setting option and Vent Time auto-calculation option.
+ - Added confirmation prompt before Reflow auto-run when Moving PSA option is enabled.
+ - Added Moving PSA periodic status logging.
+ - Improved External PSA setting UI for Moving PSA operation.
+
+[7.33.17] #260518 jdh
+ - Add setting item to rename N2 Mode
+[7.33.16] #260424 jdh
+ - Add Register Conveyor Count, Anti Conveyor Count
+
+[7.33.15] #260408
+ - Fixed Setting - Zone Name Change Bug
+
+[7.33.14] #260407 jdh
+ - Fixed LGIT Gwangju MES
+ 
+[7.33.13] #260330 jdh
+ - Fixed Iljin Electronics Icheon MES
+ 
+ [7.33.12] #260325 jdh
+ - Fixed LGIT Gwangju MES
+
+[7.33.11] #260320 jdh
+ - Fixed Iljin Electronics Icheon MES
+
+[7.33.10] #260318 jdh
+ - Added O2 analyzer functionality
+ - Added solenoid valve operation functionality
+ - Added SMC functionality
+
+[7.33.9] #260304
+ - New barcode system added for STD_TSM.
+ - Fixed Reflow Setting: Cvw Input TextBox
+
+[7.33.8] #260224
+ - New barcode system added for STD_TSM.
+ - Fixed INFAC MES: Send Reflow Data Async (Testing)
+
+[7.33.7] #260224
+ - Fixed Iljin Electronics Icheon MES (Testing)
+
+[7.33.6] #260130
+ - Fixed OnMmiInitialized Bug
+ - Modified code for Iljin Electronics MES
+ 
+[7.33.5] #260130
+ - Fixed CVS Tolerance Bug
+ - Fixed OnMmiInitialized Bug
+ 
+[7.33.4] #260124
+ - Modified code for SK hynix Icheon
+
+[7.33.3] #260122
+ - Added : Change the default alarm level for the Temperature Stabilization Delay Error to Warning.
+ - Added : Updated ambiguous site/line labels (e.g., "SY OY 2L") to a clear, full name: "Samsung Onyang Line 2".
+ - Added : Hid the Temperature Stabilization Time option under Settings > Advanced (moved out of the general configuration view).
+
+[7.33.0] #251125
+ - Added new communication specification in SK Hynix ICheon.
+ - When the RTSM is disconnected, the value of the related item in FDC write 0.
+ - When the RTSM Link option is disabled, the inverter value in the FDC is updated with the value shown on the main screen.
+ - When the RTSM is disconnected, the inverter value in the FDC is the fixed value on the system settings.
+ - Apllied FDC 2.0 at the N70-F82SW option.
+
+[7.32.3] #251111
+ - Removed the batch run button on the confirmation dialog of the auto run using the step run option.
+ - Added new communication function for LGIT Gumi.
+
+ - Improved the help dialog.
+

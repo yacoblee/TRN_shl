@@ -1,0 +1,12 @@
+Install/*.zip
+Install/*.exe
+
+bin/
+obj/
+packages/
+.vs/
+
+*.bak
+*.opt
+Install\*.7z
+*.7z

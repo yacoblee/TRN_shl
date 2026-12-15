@@ -1,0 +1,331 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+		Microsoft ResX Schema
+
+		Version 1.3
+
+		The primary goals of this format is to allow a simple XML format 
+		that is mostly human readable. The generation and parsing of the 
+		various data types are done through the TypeConverter classes 
+		associated with the data types.
+
+		Example:
+
+		... ado.net/XML headers & schema ...
+		<resheader name="resmimetype">text/microsoft-resx</resheader>
+		<resheader name="version">1.3</resheader>
+		<resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+		<resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+		<data name="Name1">this is my long string</data>
+		<data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+		<data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+			[base64 mime encoded serialized .NET Framework object]
+		</data>
+		<data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+			[base64 mime encoded string representing a byte array form of the .NET Framework object]
+		</data>
+
+		There are any number of "resheader" rows that contain simple 
+		name/value pairs.
+
+		Each data row contains a name, and value. The row also contains a 
+		type or mimetype. Type corresponds to a .NET class that support 
+		text/value conversion through the TypeConverter architecture. 
+		Classes that don't support this are serialized and stored with the 
+		mimetype set.
+
+		The mimetype is used for serialized objects, and tells the 
+		ResXResourceReader how to depersist the object. This is currently not 
+		extensible. For a given mimetype the value must be set accordingly:
+
+		Note - application/x-microsoft.net.object.binary.base64 is the format 
+		that the ResXResourceWriter will generate, however the reader can 
+		read any of the formats listed below.
+
+		mimetype: application/x-microsoft.net.object.binary.base64
+		value   : The object must be serialized with 
+			: System.Serialization.Formatters.Binary.BinaryFormatter
+			: and then encoded with base64 encoding.
+
+		mimetype: application/x-microsoft.net.object.soap.base64
+		value   : The object must be serialized with 
+			: System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+			: and then encoded with base64 encoding.
+
+		mimetype: application/x-microsoft.net.object.bytearray.base64
+		value   : The object must be serialized into a byte array 
+			: using a System.ComponentModel.TypeConverter
+			: and then encoded with base64 encoding.
+	-->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MAIN_TAB_PAGE_SETTING" xml:space="preserve">
+    <value>SETTING</value>
+  </data>
+  <data name="MAIN_TAB_PAGE_RUN_PROFILE" xml:space="preserve">
+    <value>RUN PROFILE</value>
+  </data>
+  <data name="MAIN_TAB_PAGE_VIEW_PROFILE" xml:space="preserve">
+    <value>VIEW PROFILE</value>
+  </data>
+  <data name="MAIN_TAB_PAGE_EXIT" xml:space="preserve">
+    <value>EXIT</value>
+  </data>
+  <data name="MAIN_LABEL_1ST_OK" xml:space="preserve">
+    <value>1st Running</value>
+  </data>
+  <data name="MAIN_LABEL_2ND_OK" xml:space="preserve">
+    <value>2nd Running</value>
+  </data>
+  <data name="MAIN_LABEL_1ST_FAILED" xml:space="preserve">
+    <value>1st FAILED</value>
+  </data>
+  <data name="MAIN_LABEL_2ND_FAILED" xml:space="preserve">
+    <value>2nd FAILED</value>
+  </data>
+  <data name="SETTING_TEMP_CONTROLLER_PORT" xml:space="preserve">
+    <value>O2 PLC Port</value>
+  </data>
+  <data name="SETTING_PROFILER_MODEL" xml:space="preserve">
+    <value>O2 Profiler Port</value>
+  </data>
+  <data name="SETTING_N2_PPM_BACKUP_TIME" xml:space="preserve">
+    <value>O2 PPM Backup Time (sec)</value>
+  </data>
+  <data name="SETTING_CV_LENGTH" xml:space="preserve">
+    <value>C/V Length(mm)</value>
+  </data>
+  <data name="SETTING_FTP_HOST_IP" xml:space="preserve">
+    <value>FTP Host IP</value>
+  </data>
+  <data name="SETTING_FTP_PORT" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="SETTING_FTP_USER" xml:space="preserve">
+    <value>User</value>
+  </data>
+  <data name="SETTING_FTP_PASSWORD" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="SETTING_FTP_EQUIPMENT" xml:space="preserve">
+    <value>Equipment</value>
+  </data>
+  <data name="SETTING_FTP_NOT_SAVE_RF_TEMP" xml:space="preserve">
+    <value>Not Save RF Temp</value>
+  </data>
+  <data name="SETTING_FTP_NOT_BACK_UP_ALL" xml:space="preserve">
+    <value>Not Back Up All</value>
+  </data>
+  <data name="SETTING_FTP_TC_DATA_SAVE" xml:space="preserve">
+    <value>TC Data Save</value>
+  </data>
+  <data name="SETTING_FTP_SAVE_CYCLE" xml:space="preserve">
+    <value>FTP Cycle</value>
+  </data>
+  <data name="SETTING_USE_WARNING_LIMITS" xml:space="preserve">
+    <value>Use Warning Limits</value>
+  </data>
+  <data name="SETTING_LANGUAGE" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="SETTING_N2_SENSOR_NO" xml:space="preserve">
+    <value>O2 Sensor NO</value>
+  </data>
+  <data name="SETTING_N2_SENSOR_FRQ" xml:space="preserve">
+    <value>O2 Sensor FRQ</value>
+  </data>
+  <data name="SETTING_DATA_READ_TIME" xml:space="preserve">
+    <value>O2 Data Read Time</value>
+  </data>
+  <data name="SETTING_DATA_READ_END_TIME" xml:space="preserve">
+    <value>O2 Data Read End Time</value>
+  </data>
+  <data name="SETTING_PCB_SENSOR_NO" xml:space="preserve">
+    <value>PCB Sensor NO</value>
+  </data>
+  <data name="SETTING_PCB_COUNT_SENSOR_N2_SENSOR" xml:space="preserve">
+    <value>Pcb Count Sensor &amp; O2 Sensor</value>
+  </data>
+  <data name="SETTING_N2_SENSOR_AND_N2_SENSOR" xml:space="preserve">
+    <value>O2 Sensor &amp; O2 Sensor</value>
+  </data>
+  <data name="SETTING_1ST_N2_SENSOR_AND_1ST_ZONE" xml:space="preserve">
+    <value>First O2 Sensor &amp; First Zone</value>
+  </data>
+  <data name="SETTING_ZONE_SIZE" xml:space="preserve">
+    <value>Zone Size</value>
+  </data>
+  <data name="SETTING_ALL_APPLY" xml:space="preserve">
+    <value>All Apply</value>
+  </data>
+  <data name="SETTING_UNIT_DISTANCE" xml:space="preserve">
+    <value>Distance (mm)</value>
+  </data>
+  <data name="SETTING_UNIT_TEMPERATURE" xml:space="preserve">
+    <value>Temperature(℃)</value>
+  </data>
+  <data name="SETTING_TABLE_ZONE_NAME" xml:space="preserve">
+    <value>Table Zone Name</value>
+  </data>
+  <data name="SETTING_MMI_ZONE_NAME" xml:space="preserve">
+    <value>MMI Zone Name</value>
+  </data>
+  <data name="SETTING_MMI_TEMPERATURE" xml:space="preserve">
+    <value>MMI Temp(℃)</value>
+  </data>
+  <data name="SETTING_AUTO_ROTATE" xml:space="preserve">
+    <value>AutoRot</value>
+  </data>
+  <data name="SETTING_DISTANCE" xml:space="preserve">
+    <value>Zone Distance</value>
+  </data>
+  <data name="SETTING_SAVE" xml:space="preserve">
+    <value>SAVE</value>
+  </data>
+  <data name="SETTING_GROUP_SETTING" xml:space="preserve">
+    <value>Setting</value>
+  </data>
+  <data name="SETTING_GROUP_FTP" xml:space="preserve">
+    <value>FTP</value>
+  </data>
+  <data name="SETTING_GROUP_N2_SENSOR_SETTING" xml:space="preserve">
+    <value>O2 Sensor Setting</value>
+  </data>
+  <data name="SETTING_GROUP_N2_SENSOR_DISTANCE" xml:space="preserve">
+    <value>O2 Sensor Distance</value>
+  </data>
+  <data name="SETTING_GROUP_INFORMATION_ZONE" xml:space="preserve">
+    <value>Information (Zone)</value>
+  </data>
+  <data name="SETTING_MAX_PPM" xml:space="preserve">
+    <value>Max PPM</value>
+  </data>
+  <data name="SETTING_MIN_PPM" xml:space="preserve">
+    <value>Min PPM</value>
+  </data>
+  <data name="Setting_RightToLeft" xml:space="preserve">
+    <value>Right To Left</value>
+  </data>
+  <data name="RUN_PROFILE_N2_PLC" xml:space="preserve">
+    <value>O2 PLC Communication</value>
+  </data>
+  <data name="RUN_PROFILE_REFLOW_CONTROLLER_COMMUNICATION" xml:space="preserve">
+    <value>MMI Communication</value>
+  </data>
+  <data name="HW_STATUS_INTERNAL_TEMPERATURE" xml:space="preserve">
+    <value>Internal Temperature</value>
+  </data>
+  <data name="HW_STATUS_LIST_VIEW_CHANNER" xml:space="preserve">
+    <value>Channel</value>
+  </data>
+  <data name="HW_STATUS_CV_SPEED_UNIT" xml:space="preserve">
+    <value>cm/min</value>
+  </data>
+  <data name="HW_STATUS_PPM_UNIT" xml:space="preserve">
+    <value>ppm</value>
+  </data>
+  <data name="RUN_PROFILE_VIEW_ZONE_TEMPS" xml:space="preserve">
+    <value>Actual PPM</value>
+  </data>
+  <data name="RUN_PROFILE_SENSOR" xml:space="preserve">
+    <value>Sensor</value>
+  </data>
+  <data name="RUN_PROFILE_GROUPBOX_CYCLE" xml:space="preserve">
+    <value>Cycle</value>
+  </data>
+  <data name="RUN_PROFILE_GROUPBOX_TIME" xml:space="preserve">
+    <value>Time(s)</value>
+  </data>
+  <data name="RUN_PROFILE_APPLY_FILTER" xml:space="preserve">
+    <value>Apply Filter</value>
+  </data>
+  <data name="RUN_PROFILE_PRINT_GRAPH" xml:space="preserve">
+    <value>Print Graph</value>
+  </data>
+  <data name="RUN_PROFILE_PRINT_SCREEN" xml:space="preserve">
+    <value>Print Screen</value>
+  </data>
+  <data name="RUN_PROFILE_CURRENT_PPM" xml:space="preserve">
+    <value>Insta.</value>
+  </data>
+  <data name="RUN_PROFILE_TOTAL_PPM" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="RUN_PROFILE_ZONE_CURRENT_TEMP" xml:space="preserve">
+    <value>Zone, Current Temp</value>
+  </data>
+  <data name="VIEW_PROFILE_OPEN_DATA_FILE" xml:space="preserve">
+    <value>Open Result Data</value>
+  </data>
+  <data name="BUTTON_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BUTTON_APPLY" xml:space="preserve">
+    <value>APPLY</value>
+  </data>
+  <data name="BUTTON_YES" xml:space="preserve">
+    <value>YES</value>
+  </data>
+  <data name="BUTTON_NO" xml:space="preserve">
+    <value>NO</value>
+  </data>
+  <data name="BUTTON_CANCEL" xml:space="preserve">
+    <value>CANCEL</value>
+  </data>
+  <data name="BUTTON_CLOSE" xml:space="preserve">
+    <value>CLOSE</value>
+  </data>
+  <data name="MESSAGE_EXIT" xml:space="preserve">
+    <value>Program is working! Do you want to end work?</value>
+  </data>
+  <data name="MESSAGE_INI_FILE_IS_INVALID" xml:space="preserve">
+    <value>INI File is Invalid!</value>
+  </data>
+  <data name="MESSAGE_INI_FILE_VERSION_DOES_NOT_MATCH" xml:space="preserve">
+    <value>INI File version does not match.</value>
+  </data>
+  <data name="MsgInitializingPcbIcons" xml:space="preserve">
+    <value>The PCB icons will be initialized to change the settings. Would you want to proceed?</value>
+  </data>
+  <data name="WOULD_YOU_WANT_TO_SAVE_THIS_SETTINGS" xml:space="preserve">
+    <value>Would you want to save this settings?</value>
+  </data>
+</root>
