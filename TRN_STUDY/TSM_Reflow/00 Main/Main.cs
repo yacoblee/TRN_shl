@@ -1711,7 +1711,7 @@ namespace TSM_Reflow
         private void MenuBypass_Click(object sender, EventArgs e)
         {
             ChangeBypass();
-            OnBypassButtonClicked();
+            OnBypassButtonClicked(); // 엘지 이노텍 장비로 소켓 통신으로 보냄 (일반적으로 의미없는 코드)
         }
 
         private void MenuOperate_Click(object sender, EventArgs e)
@@ -3298,6 +3298,7 @@ namespace TSM_Reflow
                 }
                 else
                 {
+                    // 온도 안정화 진행중 알림(버튼 깜빡임)
                     btnTempState.Image = global::TSM_Reflow.Properties.Resources.tempadjust;
                     btnTempState.ToolTipText = Langs.TEMPERATURE_CALIBRATION;
                     if (!_IsMessageNotifieds[0])
@@ -3313,11 +3314,13 @@ namespace TSM_Reflow
             }
         }
 
-        private void ShowTowerLamp(bool on)
+        // 타워램프 색상 표기
+        private void ShowTowerLamp(bool on) 
         {
             int lampColor = _AlarmTowerLampState;
             if (lampColor == -1)
             {
+                // 리플로우 가 대기중으로 오토 모드일때 true
                 lampColor = IsAutoRunTowerLampGreen() ? LAMP_G : LAMP_Y;
             }
             if (ShouldForceYellowByInputWaitingForTowerLamp())
@@ -11866,7 +11869,7 @@ namespace TSM_Reflow
                 {
                     try
                     {
-                        var word = hex.Substring(i, 4);
+                        var word = hex.Substring(i, 4); // 4의 배수 로 D000 채널 이동
                         if (word.IsHex())
                         {
                             PLC.Get[ch + c] = word.HexToInt();
@@ -16480,7 +16483,7 @@ namespace TSM_Reflow
 
             var change2Bypass = false;
 
-            if (showMessage)
+            if (showMessage) // BYPASS 최종 진행여부 확인
             {
                 var message = Langs.MESSAGE_Q_CHANGE_BYPASS_MODE;
                 var drst = System.Windows.Forms.MessageBox.Show(message, "TSM Reflow", System.Windows.Forms.MessageBoxButtons.OKCancel, MessageBoxIcon.Asterisk);

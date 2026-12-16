@@ -1213,7 +1213,7 @@
     <Content Include="TSM_logo.ico" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\..\TRN_shl_back\option\BMMonitor\RPMS.csproj">
+    <ProjectReference Include="..\option\BMMonitor\RPMS.csproj">
       <Project>{c3c0e820-6a5a-4b2d-b21a-fde7475ede68}</Project>
       <Name>RPMS</Name>
     </ProjectReference>

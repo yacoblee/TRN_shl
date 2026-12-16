@@ -71,7 +71,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "N2Balance", "N2Balance\N2Ba
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Option", "Option", "{C8D5274F-AC00-46C7-1F8D-E88E81087A52}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RPMS", "..\TRN_shl_back\option\BMMonitor\RPMS.csproj", "{C3C0E820-6A5A-4B2D-B21A-FDE7475EDE68}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RPMS", "option\BMMonitor\RPMS.csproj", "{C3C0E820-6A5A-4B2D-B21A-FDE7475EDE68}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
