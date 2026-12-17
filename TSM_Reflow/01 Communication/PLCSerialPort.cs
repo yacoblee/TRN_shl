@@ -177,7 +177,7 @@ namespace TSM_Reflow
         #endregion
 
         #region Properties
-        public bool SettingOK => !_IsFirst;
+        public bool SettingOK => !_IsFirst; // PLC 와 동기화 여부 확인
         public bool PortOpened { get; set; } = false;
         #endregion
 
@@ -200,7 +200,7 @@ namespace TSM_Reflow
         private object _writeLocker = new object();
         private string _inputData = String.Empty;
         private string _willWriteData;
-        private bool _IsFirst = true;
+        private bool _IsFirst = true; // PLC 통신요청 및 응답이 완료되었을때 false 로 변경
         private bool _IsInitMsgAdded;
         private int _willWriteAddress;
         private int _willWriteCount;

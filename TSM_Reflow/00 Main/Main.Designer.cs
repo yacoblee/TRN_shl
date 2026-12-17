@@ -129,6 +129,7 @@ namespace TSM_Reflow
             this.PnlRegulatorPressureMonitor = new System.Windows.Forms.FlowLayoutPanel();
             this.TabExhaustDuctControlMonitor = new System.Windows.Forms.TabPage();
             this.PnlExhaustDuctControlMonitor = new System.Windows.Forms.FlowLayoutPanel();
+            this.uiExtendableMonitorPanel = new TSM_Reflow.Controls.NGradientPanel();
             this.uiMainToolStrip = new System.Windows.Forms.ToolStrip();
             this.uiMainTop_Btn_Login = new System.Windows.Forms.ToolStripButton();
             this.toolStripSeparator = new System.Windows.Forms.ToolStripSeparator();
@@ -190,7 +191,6 @@ namespace TSM_Reflow
             this.uiMainBot_SECSGEM_Btn_Remote = new System.Windows.Forms.Button();
             this._refreshTimer = new System.Windows.Forms.Timer(this.components);
             this.uiBtn_HideInfo = new System.Windows.Forms.Button();
-            this.uiExtendableMonitorPanel = new TSM_Reflow.Controls.NGradientPanel();
             this.uiMainMenuStrip.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.uiMainMid)).BeginInit();
             this.uiMainMid.Panel1.SuspendLayout();
@@ -250,6 +250,8 @@ namespace TSM_Reflow
             // 
             // uiMenu_LogIn
             // 
+            this.uiMenu_LogIn.Checked = true;
+            this.uiMenu_LogIn.CheckState = System.Windows.Forms.CheckState.Checked;
             this.uiMenu_LogIn.Name = "uiMenu_LogIn";
             this.uiMenu_LogIn.Size = new System.Drawing.Size(49, 20);
             this.uiMenu_LogIn.Text = "LogIn";
@@ -275,7 +277,7 @@ namespace TSM_Reflow
             this.MnuOpenRecipe.Name = "MnuOpenRecipe";
             this.MnuOpenRecipe.ShortcutKeyDisplayString = "Ctrl+F1";
             this.MnuOpenRecipe.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.F1)));
-            this.MnuOpenRecipe.Size = new System.Drawing.Size(179, 22);
+            this.MnuOpenRecipe.Size = new System.Drawing.Size(180, 22);
             this.MnuOpenRecipe.Text = "Open(&O)";
             this.MnuOpenRecipe.Click += new System.EventHandler(this.MenuFile_Open_Click);
             // 
@@ -284,7 +286,7 @@ namespace TSM_Reflow
             this.MnuSaveAsRecipe.Name = "MnuSaveAsRecipe";
             this.MnuSaveAsRecipe.ShortcutKeyDisplayString = "Ctrl+F2";
             this.MnuSaveAsRecipe.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.F2)));
-            this.MnuSaveAsRecipe.Size = new System.Drawing.Size(179, 22);
+            this.MnuSaveAsRecipe.Size = new System.Drawing.Size(180, 22);
             this.MnuSaveAsRecipe.Text = "Save As(&A)";
             this.MnuSaveAsRecipe.Click += new System.EventHandler(this.MenuFile_SaveAs_Click);
             // 
@@ -293,7 +295,7 @@ namespace TSM_Reflow
             this.MnuEditRecipe.Name = "MnuEditRecipe";
             this.MnuEditRecipe.ShortcutKeyDisplayString = "Ctrl+F3";
             this.MnuEditRecipe.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.F3)));
-            this.MnuEditRecipe.Size = new System.Drawing.Size(179, 22);
+            this.MnuEditRecipe.Size = new System.Drawing.Size(180, 22);
             this.MnuEditRecipe.Text = "Edit(&E)";
             this.MnuEditRecipe.Click += new System.EventHandler(this.MenuEdit_Click);
             // 
@@ -302,20 +304,20 @@ namespace TSM_Reflow
             this.MnuDeleteRecipe.Name = "MnuDeleteRecipe";
             this.MnuDeleteRecipe.ShortcutKeyDisplayString = "Ctrl+F4";
             this.MnuDeleteRecipe.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.F4)));
-            this.MnuDeleteRecipe.Size = new System.Drawing.Size(179, 22);
+            this.MnuDeleteRecipe.Size = new System.Drawing.Size(180, 22);
             this.MnuDeleteRecipe.Text = "Delete(&D)";
             this.MnuDeleteRecipe.Click += new System.EventHandler(this.MenuDelete_Click);
             // 
             // toolStripSeparator1
             // 
             this.toolStripSeparator1.Name = "toolStripSeparator1";
-            this.toolStripSeparator1.Size = new System.Drawing.Size(176, 6);
+            this.toolStripSeparator1.Size = new System.Drawing.Size(177, 6);
             // 
             // MnuExitProgram
             // 
             this.MnuExitProgram.Name = "MnuExitProgram";
             this.MnuExitProgram.ShortcutKeys = System.Windows.Forms.Keys.F12;
-            this.MnuExitProgram.Size = new System.Drawing.Size(179, 22);
+            this.MnuExitProgram.Size = new System.Drawing.Size(180, 22);
             this.MnuExitProgram.Text = "Exit";
             this.MnuExitProgram.Click += new System.EventHandler(this.BtnExit_Click);
             // 
@@ -340,7 +342,7 @@ namespace TSM_Reflow
             this.MnuChangeAuto.Name = "MnuChangeAuto";
             this.MnuChangeAuto.ShortcutKeyDisplayString = "F1";
             this.MnuChangeAuto.ShortcutKeys = System.Windows.Forms.Keys.F1;
-            this.MnuChangeAuto.Size = new System.Drawing.Size(180, 22);
+            this.MnuChangeAuto.Size = new System.Drawing.Size(145, 22);
             this.MnuChangeAuto.Text = "Auto";
             this.MnuChangeAuto.Click += new System.EventHandler(this.MenuAutoRun_Click);
             // 
@@ -349,7 +351,7 @@ namespace TSM_Reflow
             this.MnuChangeAutoStop.Name = "MnuChangeAutoStop";
             this.MnuChangeAutoStop.ShortcutKeyDisplayString = "F2";
             this.MnuChangeAutoStop.ShortcutKeys = System.Windows.Forms.Keys.F2;
-            this.MnuChangeAutoStop.Size = new System.Drawing.Size(180, 22);
+            this.MnuChangeAutoStop.Size = new System.Drawing.Size(145, 22);
             this.MnuChangeAutoStop.Text = "AutoStop";
             this.MnuChangeAutoStop.Click += new System.EventHandler(this.MenuAutoStop_Click);
             // 
@@ -358,7 +360,7 @@ namespace TSM_Reflow
             this.MnuChangeManual.Name = "MnuChangeManual";
             this.MnuChangeManual.ShortcutKeyDisplayString = "F3";
             this.MnuChangeManual.ShortcutKeys = System.Windows.Forms.Keys.F3;
-            this.MnuChangeManual.Size = new System.Drawing.Size(180, 22);
+            this.MnuChangeManual.Size = new System.Drawing.Size(145, 22);
             this.MnuChangeManual.Text = "Manual";
             this.MnuChangeManual.Click += new System.EventHandler(this.MenuManualRun_Click);
             // 
@@ -367,33 +369,33 @@ namespace TSM_Reflow
             this.uiMenu_Run_Clean.Name = "uiMenu_Run_Clean";
             this.uiMenu_Run_Clean.ShortcutKeyDisplayString = "F4";
             this.uiMenu_Run_Clean.ShortcutKeys = System.Windows.Forms.Keys.F4;
-            this.uiMenu_Run_Clean.Size = new System.Drawing.Size(180, 22);
+            this.uiMenu_Run_Clean.Size = new System.Drawing.Size(145, 22);
             this.uiMenu_Run_Clean.Text = "세정";
             this.uiMenu_Run_Clean.Click += new System.EventHandler(this.MenuCleanRun_Click);
             // 
             // toolStripSeparator6
             // 
             this.toolStripSeparator6.Name = "toolStripSeparator6";
-            this.toolStripSeparator6.Size = new System.Drawing.Size(177, 6);
+            this.toolStripSeparator6.Size = new System.Drawing.Size(142, 6);
             // 
             // MnuChangeBypass
             // 
             this.MnuChangeBypass.Name = "MnuChangeBypass";
-            this.MnuChangeBypass.Size = new System.Drawing.Size(180, 22);
+            this.MnuChangeBypass.Size = new System.Drawing.Size(145, 22);
             this.MnuChangeBypass.Text = "BY PASS";
             this.MnuChangeBypass.Click += new System.EventHandler(this.MenuBypass_Click);
             // 
             // MnuSleepMode
             // 
             this.MnuSleepMode.Name = "MnuSleepMode";
-            this.MnuSleepMode.Size = new System.Drawing.Size(180, 22);
+            this.MnuSleepMode.Size = new System.Drawing.Size(145, 22);
             this.MnuSleepMode.Text = "Sleep";
             this.MnuSleepMode.Click += new System.EventHandler(this.MnuSleepMode_Click);
             // 
             // MnuChangeStop
             // 
             this.MnuChangeStop.Name = "MnuChangeStop";
-            this.MnuChangeStop.Size = new System.Drawing.Size(180, 22);
+            this.MnuChangeStop.Size = new System.Drawing.Size(145, 22);
             this.MnuChangeStop.Text = "Stop";
             this.MnuChangeStop.Click += new System.EventHandler(this.MenuManualStop_Click);
             // 
@@ -1257,6 +1259,22 @@ namespace TSM_Reflow
             this.PnlExhaustDuctControlMonitor.Size = new System.Drawing.Size(1503, 418);
             this.PnlExhaustDuctControlMonitor.TabIndex = 0;
             // 
+            // uiExtendableMonitorPanel
+            // 
+            this.uiExtendableMonitorPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.uiExtendableMonitorPanel.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.uiExtendableMonitorPanel.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uiExtendableMonitorPanel.EndColor = System.Drawing.Color.White;
+            this.uiExtendableMonitorPanel.GradientMode = System.Drawing.Drawing2D.LinearGradientMode.Vertical;
+            this.uiExtendableMonitorPanel.Location = new System.Drawing.Point(0, 0);
+            this.uiExtendableMonitorPanel.Name = "uiExtendableMonitorPanel";
+            this.uiExtendableMonitorPanel.Opacity = false;
+            this.uiExtendableMonitorPanel.Size = new System.Drawing.Size(1511, 25);
+            this.uiExtendableMonitorPanel.StartColor = System.Drawing.Color.FromArgb(((int)(((byte)(189)))), ((int)(((byte)(189)))), ((int)(((byte)(189)))));
+            this.uiExtendableMonitorPanel.StartPosition = TSM_Reflow.Controls.NGradientPanel.StartPositionType.Left;
+            this.uiExtendableMonitorPanel.TabIndex = 0;
+            this.uiExtendableMonitorPanel.UseGradient = true;
+            // 
             // uiMainToolStrip
             // 
             this.uiMainToolStrip.AutoSize = false;
@@ -1955,22 +1973,6 @@ namespace TSM_Reflow
             this.uiBtn_HideInfo.Text = "정보숨김";
             this.uiBtn_HideInfo.UseVisualStyleBackColor = true;
             this.uiBtn_HideInfo.Click += new System.EventHandler(this.BtnHideInfo_Click);
-            // 
-            // uiExtendableMonitorPanel
-            // 
-            this.uiExtendableMonitorPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.uiExtendableMonitorPanel.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.uiExtendableMonitorPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uiExtendableMonitorPanel.EndColor = System.Drawing.Color.White;
-            this.uiExtendableMonitorPanel.GradientMode = System.Drawing.Drawing2D.LinearGradientMode.Vertical;
-            this.uiExtendableMonitorPanel.Location = new System.Drawing.Point(0, 0);
-            this.uiExtendableMonitorPanel.Name = "uiExtendableMonitorPanel";
-            this.uiExtendableMonitorPanel.Opacity = false;
-            this.uiExtendableMonitorPanel.Size = new System.Drawing.Size(1511, 25);
-            this.uiExtendableMonitorPanel.StartColor = System.Drawing.Color.FromArgb(((int)(((byte)(189)))), ((int)(((byte)(189)))), ((int)(((byte)(189)))));
-            this.uiExtendableMonitorPanel.StartPosition = TSM_Reflow.Controls.NGradientPanel.StartPositionType.Left;
-            this.uiExtendableMonitorPanel.TabIndex = 0;
-            this.uiExtendableMonitorPanel.UseGradient = true;
             // 
             // Main
             // 

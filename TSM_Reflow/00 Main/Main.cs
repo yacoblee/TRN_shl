@@ -1329,7 +1329,9 @@ namespace TSM_Reflow
             _mouseHook.Start();
         }
 
-        private void SetMenusEnabled()
+        // 각 RunState 마다 버튼의 활성화 검증 및 적용
+        // main ui 버튼 및 toolstrip 활성화
+        private void SetMenusEnabled() 
         {
             var enabled = PV.Get.LoginLv == LOGIN_LV.MANAGER && (PV.Get.ReflowMode == REFLOW_MODE.MANUAL || PV.Get.ReflowMode == REFLOW_MODE.STOP);
 
@@ -2520,7 +2522,6 @@ namespace TSM_Reflow
             {
                 OnRunModeChanged(mode);
 
-                MOBIS_OnModeChanged(mode);
 
                 if (PREF2.Get.EnabledFlashingUI && PV.Get.ReflowMode == TsmReference.REFLOW_MODE.AUTO && PV.Get.IsReflowStandby)
                 {
@@ -4247,7 +4248,7 @@ namespace TSM_Reflow
 
                 if (UiMainMid_PnlModeAndTime != null)
                 {
-                    UiMainMid_PnlModeAndTime.SetTimeForeColor(Color.Black);
+                    UiMainMid_PnlModeAndTime.SetTimeForeColor(Color.Gold); // 메인 우측 하단 타이머
                 }
 
                 //if (_runState != RUN_AUTO)
@@ -18489,6 +18490,7 @@ namespace TSM_Reflow
             return true;
         }
 
+        // 히터 없이 컨베이어만 동작하도록 처리하는 함수 
         private bool ChangeBypass(bool showMessage = true)
         {
             Debugs.Get.MMI.Info("The bypass mode change.");
@@ -18521,14 +18523,14 @@ namespace TSM_Reflow
                 _isBypassChanging = true;
                 RUN_BYPASS = true;
 
-                if (_plcPort.SettingOK)
+                if (_plcPort.SettingOK) // PLC 초기 통신에 대한 응답을 마쳤을때 true 
                 {
                     Debugs.Get.MMI.Info("[RS232C] The bypass mode set to PLC.");
                     _plcPort.ChangeBypass();
                 }
                 else
                 {
-                    UpdateRunStateDisplay(RUN_STOP);
+                    UpdateRunStateDisplay(RUN_STOP); // PLC에 쓰지 않고 
                 }
             }
 
@@ -23246,7 +23248,7 @@ namespace TSM_Reflow
 
                         if (btnTurnOffTowerLampInManualMode != null)
                         {
-                            btnTurnOffTowerLampInManualMode.Text = Langs.btnTurnOffTowerLampInManualMode2;
+                            btnTurnOffTowerLampInManualMode.Text = Langs.btnTurnOffTowerLampInManualMode2; //LAMP ON 
                             btnTurnOffTowerLampInManualMode.ForeColor = System.Drawing.Color.Black;
                             btnTurnOffTowerLampInManualMode.BackColor = System.Drawing.Color.Yellow;
                         }
