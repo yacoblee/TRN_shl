@@ -34,7 +34,7 @@ namespace TSM_Reflow
                 this.radioButton_N2_On.Checked = false;
                 this.radioButton_N2_Off.Checked = true;
             }
-            else
+            else 
             {
                 this.radioButton_N2_Off.Checked = false ;
                 this.radioButton_N2_On.Checked = true;

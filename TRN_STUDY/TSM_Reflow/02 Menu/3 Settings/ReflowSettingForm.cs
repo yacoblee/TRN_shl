@@ -93,26 +93,28 @@ namespace TSM_Reflow.Setup
                 pnlCoolZone.Location = pnlEntryZone.Location;
             }
             // Ver.6.4.6.0 (2015-12-17)
-            InitializeTemperatureLimitText(_heatZoneNo, _coolZoneNo);
+            InitializeTemperatureLimitText(_heatZoneNo, _coolZoneNo); // 상,하한 박스 생성 및 패널에 배치
             // Ver.6.4.6.0 (2015-12-17)
-            InitializeTempLimitTexts(main);
+            InitializeTempLimitTexts(main); // 생성 박스에 초기값 채움 -> plc 에서 받은 값을 기준으로 상,하한 에러 값 세팅
 
             InitializeHeatZoneLabels(); // Temp항목의 존 Label을 세팅하고 배치한다.
-            InitializeHeatZoneTexts(); // Temp항목의 각 존에 해당하는 TextBox를 세팅하고 배치한다.
+            InitializeHeatZoneTexts(); // Temp항목의 각 존에 해당하는 TextBox를 세팅 (마우스 올려둘때 뜨는 문구 설정)
 
-            InitializeEntryZoneLabel();
-            InitializeEntryZoneText();
+            InitializeEntryZoneLabel(); // 입구
+            InitializeEntryZoneText(); // 입구
 
-            InitializeCoolZoneLabels();
-            InitializeCoolZoneTexts();
+            InitializeCoolZoneLabels(); // 냉각존 
+            InitializeCoolZoneTexts(); // 냉각존
 
-            InitializeInverterTexts();
+            InitializeInverterTexts();      // 블로워.컨베이어 탭
+
+
             InitializeCoolInverterTexts();
             InitializeConveyorSpeedTexts();
             InitializeConveyorWidthTexts();
             InitializeAntiConveyorWidthControls();
 
-            InitializeZoneAndCleanSettingPanels();
+            InitializeZoneAndCleanSettingPanels(); // 입구,냉각,출구 패널
 
             uiN2ModeOptionRadio.Checked = PREF.Get().SetN2ModeOnly ? true : (!PREF.Get().SetAirMode && PV.Get.D39Readonly[9]);
             uiO2ModeOptionRadio.Checked = !uiN2ModeOptionRadio.Checked;
@@ -259,7 +261,7 @@ namespace TSM_Reflow.Setup
             base.OnShown(e);
         }
 
-        private async void BtnApply_Click(object sender, EventArgs e)
+        private async void BtnApply_Click(object sender, EventArgs e) // 전체 적용
         {
             ApplySettings();
             ApplyTempLimitSettings(); // 2016-05-20, v6.4.9.2
@@ -894,20 +896,20 @@ namespace TSM_Reflow.Setup
             }
         }
 
-        private void InitializeTempLimitTexts(Main data)
+        private void InitializeTempLimitTexts(Main data) // 초기값 생성
         {
             var pref = PREF.Get();
 
             for (int i = 0; i < pref.NumHeatZone; i++)
             {
-                TxtUclHeatZones[i].Text = data.RD2300_TmpErrUcl[i].ToString();
-                TxtLclHeatZones[i].Text = data.RD2400_TmpErrLcl[i].ToString();
+                TxtUclHeatZones[i].Text = data.RD2300_TmpErrUcl[i].ToString(); // 상한 에러 영역
+                TxtLclHeatZones[i].Text = data.RD2400_TmpErrLcl[i].ToString(); // 하한 에러 영역
             }
 
             if (pref.SetFrontZoneUse)
             {
-                TxtUclEntryZone.Text = data.RD2300_TmpErrUcl[pref.IdxEntryZone].ToString();
-                TxtLclEntryZone.Text = data.RD2400_TmpErrLcl[pref.IdxEntryZone].ToString();
+                TxtUclEntryZone.Text = data.RD2300_TmpErrUcl[pref.IdxEntryZone].ToString(); // 상한 에러 영역
+                TxtLclEntryZone.Text = data.RD2400_TmpErrLcl[pref.IdxEntryZone].ToString(); // 하한 에러 영역
             }
 
             if (pref.SetCoolZoneUse)
@@ -1446,6 +1448,7 @@ namespace TSM_Reflow.Setup
             _main.SetAutoCleanBtnEnabled();
 
             // 260408 버그 수정
+            // 존 이름에서 설정한 값
             PREF.Get().SetZoneTopName = uiTopHeatZoneNameText.Text;
             PREF.Get().SetZoneBotName = uiBotHeatZoneNameText.Text;
             PREF.Get().SetZoneFrontName = uiEntryZoneNameText.Text;
@@ -1454,10 +1457,10 @@ namespace TSM_Reflow.Setup
 
             PREF.Set();
 
-            PREF2.Get.UseConfirmationMessageForCvw = uiUseConfirmationMessageForCvw.Checked;
-            PREF2.Get.UseConfirmationMessageForAcw = uiUseConfirmationMessageForAcw.Checked;
-            PREF2.Get.ExitZoneName = TxtExitZoneName.Text;
-            PREF2.Get.IsSmemaIntervalSec = RdoSmemaIntervalSec.Checked;
+            PREF2.Get.UseConfirmationMessageForCvw = uiUseConfirmationMessageForCvw.Checked; // 컨베이어 폭 확인메시지 사용 
+            PREF2.Get.UseConfirmationMessageForAcw = uiUseConfirmationMessageForAcw.Checked; // 컨베이어 자동 방지 확인메시지
+            PREF2.Get.ExitZoneName = TxtExitZoneName.Text; // 출구존 이름 변경
+            PREF2.Get.IsSmemaIntervalSec = RdoSmemaIntervalSec.Checked; // 질소+에어모드 옵션 설정
 
             // 260307 jdh %<->ppm 설정시 MMI에 표시되는 데이터 오류 수정
             PREF2.Get.PpmUnitOption = RdoPpmUnitOption.Checked;

@@ -4889,7 +4889,7 @@ namespace TSM_Reflow
                 SetAutoCleanBtnEnabled();
                 SystemSettings_Applied_AlarmMessages();
                 InitializeGem1();
-                PlcSerialPort_Initial();
+                PlcSerialPort_Initial(); // PLC 연결 및 내부 Begin() 함수를 통해 SV,PV polling 시작
                 InitializeGlobalLanguage(); // this has to be bellow  the RS232C COM creation.
                 UpdateRunStateDisplay(_runState);
                 UpdateJobFilePath(); // this has to be bellow the GEM creation.
@@ -5547,7 +5547,7 @@ namespace TSM_Reflow
 
         private void InitializeHeaterControls()
         {
-            HEAT_NUMBER = PREF.Get().SetZoneNo;
+            HEAT_NUMBER = PREF.Get().SetZoneNo; // 설
             COOL_NUMBER = PREF.Get().SetCoolNo;
 
             GaugeHeatZone = new Thermometer[HEAT_NUMBER * 2];
@@ -12958,12 +12958,12 @@ namespace TSM_Reflow
             }
         }
 
-        private void HandleD0000_CH32(int address, int value)
+        private void HandleD0000_CH32(int address, int value) //PV 
         {
             var tmp = Data.Temperature1.Get();
             var idx = getAddressZone(address);
 
-            if (0 <= idx && idx < uiEntireGuages.Count)
+            if (0 <= idx && idx < uiEntireGuages.Count) // 게이지가 있는 존만 반영 (실제로 사용하는 zone)
             {
                 var val1 = (int)Data.DecimalPointable.Get().DivideTen(value);
                 var val2 = (int)TempOffset.Get.ConvertValueRealToDisplay(idx, val1);
@@ -22194,9 +22194,9 @@ namespace TSM_Reflow
 
             Debugs.Get.MMI.Info("EnergySaveMode_Click");
 
-            if (Pv.Login && Pv.ReflowMode == REFLOW_MODE.MANUAL && !Pv.PcbExistsAll)
+            if (Pv.Login && Pv.ReflowMode == REFLOW_MODE.MANUAL && !Pv.PcbExistsAll) //PCB 기판이 컨베이어에 없음
             {
-                using (var energySleepModeDialog = new EnerySleepModeDialog())
+                using (var energySleepModeDialog = new EnerySleepModeDialog()) // sleep 모드 팝업창
                 {
                     if (energySleepModeDialog.ShowDialog(this) == DialogResult.OK)
                     {
@@ -22207,7 +22207,7 @@ namespace TSM_Reflow
                         PREF2.Set();
                         Debugs.Get.MMI.Info($"Energy save mode selected : {PREF2.Get.energyPercent}%, N2 : {PREF2.Get.isN2Block}");
 
-                        // 여기서 에너지 세이브 모드 실행
+                        // 여기서 에너지 세이브 모드 실행 -> PLC 동작
                         RunEnergySaveMode();
                     }
                 }

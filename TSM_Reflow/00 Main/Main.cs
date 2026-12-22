@@ -1965,7 +1965,6 @@ namespace TSM_Reflow
         private void MenuBypass_Click(object sender, EventArgs e)
         {
             ChangeBypass();
-            OnBypassButtonClicked();
         }
 
         private void MenuOperate_Click(object sender, EventArgs e)
@@ -4372,7 +4371,7 @@ namespace TSM_Reflow
                 UiMainMid_PnlModeAndTime.SetImage(null, RUN_BYPASS ? Langs.MENU_RUN_BYPASS : Langs.RUN_MODE_STATUS_STOP);
             }
 
-            if (txtRunState != null)
+            if (txtRunState != null) // 좌측상단 운전 항목 상태 textbox
             {
                 txtRunState.Text = RUN_BYPASS ? "BY PASS" : Langs.RUN_MODE_STATUS_STOP;
             }

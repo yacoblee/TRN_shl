@@ -25,7 +25,7 @@ namespace TSM_Reflow
             btnOk.Text = Langs.BUTTON_OK;
             btnCancel.Text = Langs.BUTTON_CANCEL;
 
-            Password = PREF2.Get.energySleepModePassword;
+            Password = PREF2.Get.energySleepModePassword; // 에너지슬립모드 패스워드로 PREF2 에 저장된 패스워드와 비교
         }
 
         private void btnOk_Click(object sender, EventArgs e)

@@ -838,14 +838,14 @@ namespace TSM_Reflow
 
                     if (_IsFirst)
                     {
-                        if (!_IsInitMsgAdded)
+                        if (!_IsInitMsgAdded) // 최초 값 false 이기 때문에 바로 진입
                         {
-                            WriteSvRequestMessages();
+                            WriteSvRequestMessages(); // else 일때 _IsInitMsgAdded = true
                         }
 
-                        if (_IsInitMsgAdded)
+                        if (_IsInitMsgAdded) // 최초 진입시 WriteData로 바로수행
                         {
-                            WritePvRequestMessages();
+                            WritePvRequestMessages(); // PLC 에서 PV 값을 읽어오는 위치
                         }
                     }
 
@@ -903,7 +903,7 @@ namespace TSM_Reflow
 
         private void WriteSvRequestMessages()
         {
-            if (_mntMsgsIdx < _readRequests.Count)
+            if (_mntMsgsIdx < _readRequests.Count) // 최초로딩시 13개의 값을 가지고 있음
             {
                 _main.UiProgressBar_AddValue(_firstCommandCount + _mntMsgsIdx);
                 WriteData(_readRequests[_mntMsgsIdx]);
@@ -923,7 +923,7 @@ namespace TSM_Reflow
                 //AddCmd( RD, REF.PLC.D250_10CH_SV_MAINTENANCE_SETTING_TIME, 25 );
                 //AddCmd( RD, 275, 25 );
                 //#endregion
-
+                // AddReadRequestMessages 에서 _readRequests 값 add 처리 -> count값 증가
                 AddReadRequestMessages(RD, DM.D149_SV_AL_N2_UPPER_LIMIT, 11); // 149 ~ 159
                 //AddCmd(RD, REF.PLC.D159_SV_CVW_TOLERANCE, 21); // 159 ~ 179
                 AddReadRequestMessages(RD, DM.D166_SV_AL_BMS_UPPER_LIMIT, 14); // 166 ~ 179
@@ -2261,11 +2261,11 @@ namespace TSM_Reflow
             {
                 if (!_IsFirst && IsCommandMessage(address, isCommandMessage))
                 {
-                    _cmdMsgsIdx++;
+                    _cmdMsgsIdx++; // 쓰기 응답 패킷
                 }
                 else
                 {
-                    _mntMsgsIdx++;
+                    _mntMsgsIdx++; // 읽기 응답 패킷
                 }
             }
             catch (Exception ex)
