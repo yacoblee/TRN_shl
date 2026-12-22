@@ -35,6 +35,7 @@ namespace Hermes_test.Network
 
         public HermesServerBase()
         {
+
         }
 
         public void Start( int port)
@@ -53,7 +54,7 @@ namespace Hermes_test.Network
             _timer.Start();
 
             WriteLog($" 서버 시작 {_port} 대기중 ");
-
+        
 
             _acceptThread = new System.Threading.Thread( () => {AcceptLoop();});
             _acceptThread.IsBackground = true;
@@ -64,28 +65,32 @@ namespace Hermes_test.Network
 
         private void _timer_Elapsed(object sender, ElapsedEventArgs e)
         {
-            throw new NotImplementedException();
+            
+            
+        
+        
         }
 
         public void Stop()
         {
-            if (!IsConnected) return;
-            if(_timer != null)
-            {
-                _timer.Stop();
-                _timer.Dispose();
-                _timer = null;
-
-            }
-
-            CloseClient("서버 정지 요청");
-
+            if (!IsRunning) return;
             try
             {
+                if(_timer != null)
+                {
+                    _timer.Stop();
+                    _timer.Dispose();
+                    _timer = null;
+
+                }
+
+                CloseClient("서버 정지 요청");
+
                 if (_tcpListener != null)
                 {
                     _tcpListener?.Stop();
                     _tcpListener = null;
+                    IsRunning = false;
                 }
             }
             catch
@@ -131,9 +136,9 @@ namespace Hermes_test.Network
 
                 } catch(Exception e)
                 {
-
-
-                    CloseClient($"Error : {e.ToString()}");
+                    if (!IsRunning) break;
+ 
+                    CloseClient($"Server Error : {e.ToString()}");
                 }
             }
         }
@@ -144,6 +149,9 @@ namespace Hermes_test.Network
             while (IsConnected && IsRunning)
             {
 
+
+
+                
             }
         }
 
