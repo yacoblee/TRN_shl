@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 using System.Net;
 using System.Net.Sockets;
 using System.Text;
@@ -13,9 +14,14 @@ namespace Hermes_test.Network
     public class HermesServerBase : IDisposable
     {
 
-        private TcpListener _tcpListener;
+        private List<ClientSessions> _sessions = new List<ClientSessions>();
+        private readonly object _sessionLock = new object();
+
+
         private TcpClient _tcpClient;
         private NetworkStream _stream;
+        
+        private TcpListener _tcpListener;
 
         private Timer _timer;
         private StringBuilder _rxBuffer = new StringBuilder();
@@ -116,9 +122,20 @@ namespace Hermes_test.Network
             while (IsRunning)
             {
                 try {
-
                     TcpClient incoming = _tcpListener.AcceptTcpClient();
                     _stream = _tcpClient.GetStream();
+
+
+
+                    ClientSessions _session = null;
+
+                    _session = new ClientSessions(incoming);
+
+                    lock (_sessionLock) { 
+                        _sessions.Add(_session);
+                    }
+
+
                     _rxBuffer.Clear();
 
 
@@ -137,7 +154,8 @@ namespace Hermes_test.Network
                 } catch(Exception e)
                 {
                     if (!IsRunning) break;
- 
+                    
+                    
                     CloseClient($"Server Error : {e.ToString()}");
                 }
             }
