@@ -688,7 +688,7 @@ namespace TSM_Reflow.Setup
             }
         }
 
-        private void InitializeInverterTexts()
+        private void InitializeInverterTexts() //블로워 설정 초기구성
         {
             if (Main.BMS_NAMES != null && Main.BMS_NAMES.Length != 0)
             {
@@ -713,16 +713,16 @@ namespace TSM_Reflow.Setup
                     uiInverterLabels[i].Location = location;
 
                     var pv = (int)PV.Get.BmsSv[i];// uiMain.ConvertBmsUnit((int)SV.Get.BMS[i]);
-                    var min = _main.ConvertBmsUnit(PREF.Get().SetFanLowerLimit[i] * 100);
-                    var max = _main.ConvertBmsUnit(PREF.Get().SetFanUpperLimit[i] * 100);
+                    var min = _main.ConvertBmsUnit(PREF.Get().SetFanLowerLimit[i] * 100); //최소 세팅값
+                    var max = _main.ConvertBmsUnit(PREF.Get().SetFanUpperLimit[i] * 100); //최대 세팅값
                     var unit = PREF.Get().GetBlowerUnitString();
 
                     TxtValBlowers[i] = new NTextBox(pv, min, max, unit, name);
                     TxtValBlowers[i].Size = size;
                     TxtValBlowers[i].Location = location;
 
-                    uiInverterLabelsPanel.Controls.Add(uiInverterLabels[i]);
-                    uiInverterTextsPanel.Controls.Add(TxtValBlowers[i]);
+                    uiInverterLabelsPanel.Controls.Add(uiInverterLabels[i]);　// 블로워펜 hz 라벨
+                    uiInverterTextsPanel.Controls.Add(TxtValBlowers[i]); // 블로워펜 hz textBox 
                 }
             }
         }
