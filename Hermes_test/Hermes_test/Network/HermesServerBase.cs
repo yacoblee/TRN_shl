@@ -33,6 +33,7 @@ namespace Hermes_test.Network
         public bool IsRunning { get; private set; }
         public bool IsConnected { get; private set; }
 
+
         public event Action<string> OnLog;
         public event Action<bool, string> OnConnectionChanged;
 
@@ -119,22 +120,39 @@ namespace Hermes_test.Network
 
         private void AcceptLoop()
         {
+               
+            TcpListener tcpListener = _tcpListener;
+
             while (IsRunning)
             {
+                TcpClient incoming;
                 try {
-                    TcpClient incoming = _tcpListener.AcceptTcpClient();
-                    _stream = _tcpClient.GetStream();
+                    
+                    incoming = _tcpListener.AcceptTcpClient();
+
+                }
+                catch (Exception e)
+                {
+                    if (!IsRunning) break;
+
+                    continue;
+                    CloseClient($"Server Error : {e.ToString()}");
+                }
+
+                    
+
+                _stream = _tcpClient.GetStream();
+                
+                ClientSessions session = null;
+                try
+                {
 
 
+                    session = new ClientSessions(incoming);
 
-                    ClientSessions _session = null;
+                    lock (_sessionLock) { _sessions.Add(session);}
 
-                    _session = new ClientSessions(incoming);
-
-                    lock (_sessionLock) { 
-                        _sessions.Add(_session);
-                    }
-
+                    WriteLog($"클라이언트 접속됨 ({session.RemoteName}) / 현재 {ClientCount}대");
 
                     _rxBuffer.Clear();
 
@@ -173,6 +191,11 @@ namespace Hermes_test.Network
             }
         }
 
+        public int ClientCount
+        {
+            get { lock (_sessionLock) { return _sessions.Count; } }
+        }
+
         protected void CloseClient(string reason)
         {
             if (!IsConnected && _tcpClient == null) return;
@@ -194,7 +217,11 @@ namespace Hermes_test.Network
             WriteLog($"연결 해제 : {reason}");
         }
 
-        public void WriteLog(string message) { if (OnLog != null) OnLog($"{DateTime.Now:HH:mm:ss} :  {message}\r\n"); }
+        public void WriteLog(string message) {
+            if (OnLog != null) { 
+                OnLog($"{DateTime.Now:HH:mm:ss} :  {message}\r\n"); 
+            }
+        }
 
 
         public void Dispose()
